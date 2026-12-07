@@ -13,7 +13,8 @@ Frontmatter keys
   title*, date* (YYYY-MM-DD), summary*        title_en, summary_en   (EN toggle; falls back to VI)
   tags: [nam-gioi, phu-nu, ...]                source: facebook | vov | original
   external: <url>  + publisher: VOV World      → card links out, no page is generated
-  series: <key> + series_order: <n>            draft: true      cover: /img/blog/x.jpg
+  series: <key> + series_order: <n>            draft: true      cover: /img/blog/x.jpg (infographic posts)
+  photo: /img/blog/covers/<slug>.jpg  (hub cover photo; sources in img/blog/covers/SOURCES.json)
 """
 import html, json, math, re, shutil, sys, unicodedata
 from datetime import date, datetime
@@ -103,7 +104,8 @@ def parse_frontmatter(text):
         if v.startswith("[") and v.endswith("]"):
             v = [x.strip().strip("\"'") for x in v[1:-1].split(",") if x.strip()]
         elif len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
-            v = v[1:-1]
+            q = v[0]; v = v[1:-1]
+            if q == '"': v = v.replace('\\"', '"').replace("\\\\", "\\")
         elif v.lower() in ("true", "false"):
             v = v.lower() == "true"
         meta[k.strip()] = v
@@ -208,7 +210,7 @@ MARK = '<svg class="mark" viewBox="0 0 61 55" aria-hidden="true"><path class="m1
 
 NAV_ITEMS = [("about.html", "Giới thiệu", "About"), ("approach.html", "Phương pháp", "My Approach"),
              ("services.html", "Dịch vụ", "Services"), ("testimonials.html", "Cảm nhận", "Testimonials"),
-             ("blog/", "Bài viết", "Articles"), ("press.html", "Truyền thông &amp; Nghiên cứu", "Press &amp; Research")]
+             ("blog/", "Bài viết", "Articles"), ("press.html", "Truyền thông", "Press")]
 
 def nav_html(p, active):
     """p = link prefix ('' for root pages, '/' for blog pages)."""
@@ -309,11 +311,10 @@ def card(p, prefix="/", big=False):
 </article>"""
 
 def chips(posts, active=None):
-    counts = {k: sum(1 for p in posts if p["cat"] == k) for k in CATEGORIES}
     items = [f'<a href="/blog/" class="chip{" on" if active is None else ""}" data-vi="Tất cả" data-en="All">Tất cả</a>']
     for k, c in CATEGORIES.items():
         on = " on" if k == active else ""
-        items.append(f'<a href="/blog/{k}/" class="chip{on}" style="--cat:{c["color"]}"><span data-vi="{esc(c["vi"])}" data-en="{esc(c["en"])}">{c["vi"]}</span><b>{counts[k]}</b></a>')
+        items.append(f'<a href="/blog/{k}/" class="chip{on}" style="--cat:{c["color"]}"><span data-vi="{esc(c["vi"])}" data-en="{esc(c["en"])}">{c["vi"]}</span></a>')
     return '<nav class="chips" aria-label="Chủ đề">' + "".join(items) + "</nav>"
 
 def grid(posts):
@@ -340,30 +341,132 @@ def head_block(eyebrow, title, lead, color=None, h="h1"):
 </section>"""
 
 # ----------------------------------------------------------------- pages
+
+# ----------------------------------------------------------------- hub (magazine layout, "A5")
+# Topic symbols: one per category, drawn from the logo's two circles. Animated on the hub (style.css).
+P, G = "#F6C98A", "#C58A3A"   # peach (logo accent), gold
+def _svg(inner): return f'<svg class="motif" viewBox="0 0 120 120" aria-hidden="true">{inner}</svg>'
+MOTIF = {
+ # Start – Stay – Switch: three circles on a path
+ "adhd": _svg(f'<path d="M26 88 C44 70 54 70 60 60 S82 40 94 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="3 5"/>'
+              f'<circle cx="26" cy="88" r="13" fill="currentColor"/><circle cx="60" cy="60" r="13" fill="none" stroke="currentColor" stroke-width="5"/>'
+              f'<circle cx="94" cy="32" r="13" fill="{P}"/>'),
+ # sleep: crescent + a star dot
+ "giac-ngu": _svg(f'<path d="M66 22a38 38 0 1 0 34 56a30 30 0 1 1-34-56z" fill="currentColor"/><circle cx="92" cy="30" r="6" fill="{P}"/><circle cx="104" cy="50" r="3" fill="{P}"/>'),
+ # stress & emotions: waves + a sun
+ "cang-thang": _svg(f'<circle cx="86" cy="36" r="16" fill="{P}"/>' + "".join(
+     f'<path d="M10 {y}q12-13 25 0t25 0t25 0t25 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>' for y in (66, 82, 98))),
+ # depression & recovery: a circle mended with a gold seam (kintsugi)
+ "tram-cam": _svg(f'<circle cx="60" cy="62" r="40" fill="currentColor"/><path d="M58 22l-8 18 14 10-12 16 10 12-6 24" fill="none" stroke="{G}" stroke-width="5" stroke-linejoin="round"/>'
+                  f'<path d="M52 66l-22 6" fill="none" stroke="{G}" stroke-width="3.5"/>'),
+ # family: nested circles
+ "gia-dinh": _svg(f'<circle cx="60" cy="60" r="42" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="50" cy="70" r="20" fill="currentColor"/><circle cx="78" cy="62" r="11" fill="{P}"/>'),
+ # relationships: the logo's two overlapping circles
+ "quan-he": _svg(f'<circle cx="48" cy="66" r="30" fill="currentColor"/><circle cx="78" cy="50" r="22" fill="{P}" style="mix-blend-mode:multiply"/>'),
+ # wellness: a sprout
+ "song-khoe": _svg(f'<path d="M60 104V58" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><ellipse cx="44" cy="54" rx="17" ry="9" transform="rotate(-32 44 54)" fill="currentColor"/>'
+                   f'<ellipse cx="77" cy="44" rx="20" ry="10" transform="rotate(-24 77 44)" fill="{P}"/><path d="M30 104h60" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>'),
+ # understanding therapy: two people facing each other, one shared point
+ "tham-van": _svg(f'<circle cx="32" cy="46" r="13" fill="currentColor"/><path d="M12 98a20 22 0 0 1 40 0z" fill="currentColor"/>'
+                  f'<circle cx="88" cy="46" r="13" fill="none" stroke="currentColor" stroke-width="5"/><path d="M68 98a20 22 0 0 1 40 0" fill="none" stroke="currentColor" stroke-width="5"/>'
+                  f'<circle cx="60" cy="66" r="6" fill="{P}"/>'),
+}
+# Light brand wash: keep ~70% of the real photo (slightly muted), blend in ~30% of a soft green/paper duotone.
+
+# Light brand wash on cover photos: ~70% real photo (slightly muted) + ~30% green/paper duotone.
+DUO_FILTER = ('<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="brandduo" color-interpolation-filters="sRGB">'
+              '<feColorMatrix in="SourceGraphic" type="saturate" values="0.75" result="soft"/>'
+              '<feColorMatrix in="SourceGraphic" type="saturate" values="0" result="g"/>'
+              '<feComponentTransfer in="g" result="duo"><feFuncR type="table" tableValues="0.30 0.961"/>'
+              '<feFuncG type="table" tableValues="0.42 0.945"/><feFuncB type="table" tableValues="0.35 0.910"/></feComponentTransfer>'
+              '<feComposite in="soft" in2="duo" operator="arithmetic" k1="0" k2="0.7" k3="0.3" k4="0"/></filter></svg>')
+
+HUB_JS = """<script>
+(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.closest('.a-topic').classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -15% 0px'});
+ document.querySelectorAll('.a-topic[data-k]').forEach(s=>{const h=s.querySelector('.a-topic-h h2');if(!h)return;io.observe(h);
+  h.addEventListener('mouseenter',()=>{s.classList.remove('on');void s.offsetWidth;s.classList.add('on')})});})();
+</script>"""
+
+# A short line from one post, shown between topic sections (only if that post is published).
+HUB_QUOTE = ("2-phut-dau", "Start, trong ADHD, không phải là vấn đề ý chí mà là vấn đề điều kiện.",
+             "In ADHD, starting isn't a matter of willpower — it's a matter of conditions.")
+SERIES_LEAD = {"start-stay-switch": ("Đọc theo thứ tự: vì sao biết mà không làm được, và ba điểm nghẽn — bắt đầu, giữ nhịp, chuyển việc.",
+                                     "Read in order: why knowing isn't doing, and the three sticking points — starting, staying, switching.")}
+
+def hub_cover(p, eager=False):
+    """Cover for hub cards: the post's photo (or infographic) in a true-colour layer under a tinted one;
+    hovering fades the tint. Posts with no image get their topic symbol."""
+    c = CATEGORIES[p["cat"]]; st = f'--cat:{c["color"]}'
+    img = p.get("photo") or p.get("cover")
+    if not img:
+        return f'<div class="cv mo" style="{st}">{MOTIF[p["cat"]]}</div>'
+    ld = "" if eager else ' loading="lazy"'
+    return (f'<div class="cv br-ph" style="{st}"><img class="raw" src="{img}" alt=""{ld}>'
+            f'<img class="tint" src="{img}" alt=""{ld}>{bi("span", c["vi"], c["en"], "pill")}</div>')
+
+def meta_line(p):
+    vi_d, en_d = fmt_date(p["date"])
+    return bi("span", f"{vi_d} · {p['minutes']} phút đọc", f"{en_d} · {p['minutes']} min read", "mins")
+
+def kick(p, vi_extra="", en_extra=""):
+    c = CATEGORIES[p["cat"]]
+    dv, de = ("Bản nháp · ", "Draft · ") if p["draft"] else ("", "")
+    return bi("span", dv + c["vi"] + vi_extra, de + c["en"] + en_extra, "kick")
+
+def hub_title(tag, p, cls="ttl"):
+    return bi(tag, p["title"], p["title_en"], cls)
+
+def topic_section(k, internal):
+    c = CATEGORIES[k]; ps = [p for p in internal if p["cat"] == k][:4]
+    if not ps: return ""
+    cards = "".join(f'<a href="{p["url"]}" style="--cat:{c["color"]}">{hub_cover(p)}{hub_title("h3", p)}{meta_line(p)}</a>' for p in ps)
+    intro_vi = c["intro_vi"] if len(c["intro_vi"]) <= 140 else c["intro_vi"][:130].rsplit(" ", 1)[0] + "…"
+    intro_en = c["intro_en"] if len(c["intro_en"]) <= 140 else c["intro_en"][:130].rsplit(" ", 1)[0] + "…"
+    return (f'<section class="a-topic" data-k="{k}" style="--cat:{c["color"]}"><div class="wrap"><div class="a-topic-h">'
+            f'<h2>{MOTIF[k]}{bi("span", c["vi"], c["en"])}</h2>{bi("p", intro_vi, intro_en)}'
+            + bi("a", "Xem tất cả →", "See all →", "", ' href="/blog/' + k + '/"') + f'</div><div class="a-four">{cards}</div></div></section>')
+
 def build_hub(posts):
     internal = [p for p in posts if not p["external"]]
     external = [p for p in posts if p["external"]]
-    parts = [head_block(("Bài viết", "Articles"),
-                        ("Viết về sức khỏe tinh thần", "Writing on mental health"),
-                        ("Kiến thức tâm lý dễ hiểu, có cơ sở khoa học — về ADHD, giấc ngủ, căng thẳng, trầm cảm, gia đình và các mối quan hệ — từ phòng tham vấn và các buổi chia sẻ của ThS. Quân.",
-                         "Plain-language, evidence-based psychology — on ADHD, sleep, stress, depression, family and relationships — drawn from Mr. Quan's counseling room and talks.")),
-             f'<section class="sec blog-body"><div class="wrap">{chips(posts)}']
+    by_slug = {p["slug"]: p for p in internal}
+    parts = [DUO_FILTER, f"""<section class="a-head"><div class="wrap">
+  {bi('p', 'Bài viết', 'Articles', 'eyebrow')}
+  {bi('h1', 'Viết về sức khỏe tinh thần', 'Writing on mental health')}
+  {bi('p', 'Kiến thức tâm lý dễ hiểu, có cơ sở khoa học — từ phòng tham vấn và các buổi chia sẻ của ThS. Quân.', "Plain-language, evidence-based psychology — from Mr. Quan's counseling room and talks.", 'lead')}
+</div></section>
+<div class="wrap a-chips">{chips(posts)}</div>"""]
     if internal:
-        parts.append('<div class="featured">' + card(internal[0], big=True) + "</div>")
-        rest = internal[1:13]
-        if rest:
-            parts.append(bi("h2", "Bài mới", "Latest", "blog-sub") + grid(rest))
-    for key, (vi, en) in SERIES.items():
-        sp = sorted([p for p in internal if p.get("series") == key], key=lambda p: int(p.get("series_order", 0)))
-        if sp:
-            parts.append(bi("h2", f"Chuỗi bài: {vi}", f"Series: {en}", "blog-sub") + grid(sp))
+        lead, side = internal[0], internal[1:5]
+        rows = "".join(f'<a class="a-row" href="{p["url"]}" style="--cat:{CATEGORIES[p["cat"]]["color"]}"><div>{kick(p)}{hub_title("h3", p)}{meta_line(p)}</div>{hub_cover(p)}</a>' for p in side)
+        side_html = f'<div class="a-side">{bi("p", "Mới đăng", "Just published", "eyebrow")}{rows}</div>' if side else ""
+        parts.append(f"""<div class="wrap"><div class="a-top{' solo' if not side else ''}">
+  <a class="a-lead" href="{lead['url']}" style="--cat:{CATEGORIES[lead['cat']]['color']}">{hub_cover(lead, eager=True)}
+    {kick(lead, ' · Bài mới nhất', ' · Latest')}{hub_title('h2', lead)}{bi('p', lead['summary'], lead['summary_en'], 's')}{meta_line(lead)}</a>
+  {side_html}
+</div></div>""")
+        for key, (vi, en) in SERIES.items():
+            sp = sorted([p for p in internal if p.get("series") == key], key=lambda p: int(p.get("series_order", 0)))
+            if len(sp) < 2: continue
+            lv, le = SERIES_LEAD.get(key, ("", ""))
+            steps = "".join(f'<a href="{p["url"]}">{bi("span", p["title"], p["title_en"], "t")}'
+                            + bi("span", f"{p['minutes']} phút đọc", f"{p['minutes']} min read", "m") + "</a>" for p in sp)
+            parts.append(f"""<section class="a-series"><div class="wrap">{bi('p', 'Chuỗi bài · ' + CATEGORIES[sp[0]['cat']]['vi'], 'Series · ' + CATEGORIES[sp[0]['cat']]['en'], 'eyebrow')}
+  {bi('h2', vi, en)}{bi('p', lv, le, 'lead') if lv else ''}<div class="a-steps">{steps}</div></div></section>""")
+        topics = [k for k in CATEGORIES if any(p["cat"] == k for p in internal)]
+        for i, k in enumerate(topics):
+            parts.append(topic_section(k, internal))
+            if i == 1 and HUB_QUOTE[0] in by_slug:
+                q = by_slug[HUB_QUOTE[0]]
+                parts.append(f'<section class="a-quote"><blockquote>{bi("span", "“" + HUB_QUOTE[1] + "”", "“" + HUB_QUOTE[2] + "”")}</blockquote>'
+                             f'<cite><a href="{q["url"]}" data-vi="Trích · {esc(q["title"])} →" data-en="From · {esc(q["title_en"])} →">Trích · {esc(q["title"])} →</a></cite></section>')
     if external:
-        parts.append(bi("h2", "Đăng trên báo", "Published elsewhere", "blog-sub") +
+        parts.append('<section class="sec blog-body a-ext"><div class="wrap">' + bi("h2", "Đăng trên báo", "Published elsewhere", "blog-sub") +
                      bi("p", "Các bài ThS. Quân viết cho chuyên mục “Doctor at Home” của VOV World (Đài Tiếng nói Việt Nam). Tóm tắt do trang này biên soạn; bản quyền nội dung gốc thuộc đơn vị đăng tải.",
                         "Pieces Mr. Quan wrote for VOV World's “Doctor at Home” column (Voice of Vietnam). Summaries written for this site; original content © the publisher.", "blog-note") +
-                     grid(external))
-    parts.append("</div></section>")
+                     grid(external) + "</div></section>")
     parts.append(CTA)
+    parts.append(HUB_JS)
     write(OUT / "index.html", page("Bài viết · ThS. Vũ Anh Quân",
           "Bài viết về sức khỏe tinh thần của ThS. Vũ Anh Quân: ADHD, giấc ngủ, căng thẳng, trầm cảm, gia đình, các mối quan hệ và hiểu về tham vấn tâm lý.",
           "/blog/", "\n".join(parts)))
