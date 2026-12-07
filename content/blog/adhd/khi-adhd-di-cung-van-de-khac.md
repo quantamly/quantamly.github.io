@@ -3,7 +3,6 @@ title: "Khi ADHD đi cùng vấn đề khác: hiểu sao cho đúng"
 title_en: "When ADHD comes with other conditions"
 date: 2026-01-31
 source: facebook
-draft: true
 summary: "Tuần này, RevoMind tập trung làm rõ một lầm tưởng phổ biến: khi nhiều biểu hiện cùng xuất hiện, chúng không nhất thiết bắt nguồn từ cùng một vấn đề."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); mentions UpMind/RevoMind — reword; check facts/sources
 photo: /img/blog/covers/khi-adhd-di-cung-van-de-khac.jpg

@@ -3,7 +3,6 @@ title: "ADHD ở người lớn: mức độ phổ biến và các biểu hiện
 title_en: "ADHD in adults: how common it is and what screening looks for"
 date: 2026-01-24
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "ADHD không chỉ giới hạn ở trẻ em. Các nghiên cứu tổng hợp và theo dõi dọc cho thấy một tỷ lệ đáng kể trẻ có ADHD tiếp tục mang các biểu hiện này sang tuổi trưởng thành, dù hình thái biểu hiện có thể thay đổi theo thời gian."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; check facts/sources

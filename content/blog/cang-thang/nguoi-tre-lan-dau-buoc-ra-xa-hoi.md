@@ -3,7 +3,6 @@ title: "Người trẻ lần đầu bước ra xã hội"
 title_en: "Young people stepping out into the world for the first time"
 date: 2023-01-14
 source: facebook
-draft: true
 tags: [sinh-vien]
 summary: "Một người trẻ lần đầu bước ra ngoài xã hội từng được ví như một chiến binh đi đánh rồng trong thần thoại."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources

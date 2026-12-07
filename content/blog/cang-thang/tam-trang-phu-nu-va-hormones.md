@@ -3,7 +3,6 @@ title: "Tâm trạng của phụ nữ có phải chỉ là chuyện hormones?"
 title_en: "Is women's mood really just hormones?"
 date: 2026-10-20
 source: facebook
-draft: true
 tags: [phu-nu]
 summary: "Hôm nay là 20/10. Ngay từ chiều hôm qua, văn phòng nào cũng rộn ràng chuyện đặt hoa, đặt bánh, đặt nhà hàng cho các chị em."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

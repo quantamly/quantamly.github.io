@@ -3,7 +3,6 @@ title: "Cuối năm rồi, bạn có ổn không? Nhận diện kiệt sức tro
 title_en: "It's the end of the year — are you okay? Recognising burnout at work"
 date: 2022-12-23
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Dịp cuối năm là lúc tất cả chúng ta đang tất bật với đủ các công việc lớn nhỏ, từ hoàn thành báo cáo tống kết cuối năm tại công ty, tới việc đôn đáo tới lui chuẩn bị cho mâm cỗ Tết được no đủ."
 # REVIEW: imported from the RevoMind page; date APPROXIMATE (Business Suite showed none); some reference URLs are truncated (…) — replace with full links; check facts/sources

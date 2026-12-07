@@ -91,30 +91,91 @@ def fmt_date(d, month_only=False):
     return d.strftime("%d/%m/%Y"), d.strftime("%b %-d, %Y")
 
 # ----------------------------------------------------------------- frontmatter + markdown
+_ESC = {"n": "\n", "t": "\t", '"': '"', "\\": "\\", "/": "/", "0": "\0", " ": " "}
+
+def _unquote(s):
+    """Unquote a YAML scalar written as "…" or '…' (possibly folded over several lines already joined)."""
+    q, s = s[0], s[1:-1]
+    if q == "'":
+        return s.replace("''", "'")
+    def esc(m):
+        c = m.group(1)
+        if c[0] in "uUx": return chr(int(c[1:], 16))
+        return _ESC.get(c, c)
+    return re.sub(r'\\(u[0-9a-fA-F]{4}|U[0-9a-fA-F]{8}|x[0-9a-fA-F]{2}|.)', esc, s)
+
+def _closed(s):
+    """True if s is a complete quoted scalar (the closing quote isn't escaped)."""
+    if len(s) < 2 or s[-1] != s[0]: return False
+    if s[0] == "'": return (len(s[1:]) - len(s[1:].rstrip("'"))) % 2 == 1   # '' is an escaped quote
+    tail = s[1:-1]; bs = len(tail) - len(tail.rstrip("\\"))
+    return bs % 2 == 0
+
+def _scalar(v):
+    v = v.strip()
+    if not v: return ""
+    if v[0] in "\"'": return _unquote(v)
+    if v.startswith("[") and v.endswith("]"):
+        return [_scalar(x) for x in v[1:-1].split(",") if x.strip()]
+    v = re.sub(r"\s+#.*$", "", v)                       # trailing comment
+    if v.lower() in ("true", "false"): return v.lower() == "true"
+    if v in ("~", "null"): return ""
+    return v
+
+def _fold(lines):
+    """YAML folding: single newlines become spaces, blank lines become newlines."""
+    out, buf = [], []
+    for l in lines:
+        if l.strip(): buf.append(l.strip())
+        else: out.append(" ".join(buf)); buf = []
+    out.append(" ".join(buf))
+    return "\n".join(x for x in out if x)
+
 def parse_frontmatter(text):
+    """Read the YAML frontmatter this blog uses — written by hand or by the /admin CMS.
+
+    Handles key: value, quoted values (also spread over several lines), [a, b] and
+    block lists (- a), folded/literal blocks (>-, |), comments and booleans.
+    Dates and numbers stay strings. No dependencies (no PyYAML needed)."""
+    text = text.lstrip("﻿").replace("\r\n", "\n")
     m = re.match(r"^---\s*\n(.*?)\n---\s*\n?(.*)$", text, re.S)
     if not m:
         raise ValueError("missing frontmatter")
-    meta = {}
-    for line in m.group(1).splitlines():
-        if not line.strip() or line.lstrip().startswith("#"):
-            continue
-        k, _, v = line.partition(":")
-        v = v.strip()
-        if v.startswith("[") and v.endswith("]"):
-            v = [x.strip().strip("\"'") for x in v[1:-1].split(",") if x.strip()]
-        elif len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
-            q = v[0]; v = v[1:-1]
-            if q == '"': v = v.replace('\\"', '"').replace("\\\\", "\\")
-        elif v.lower() in ("true", "false"):
-            v = v.lower() == "true"
-        meta[k.strip()] = v
+    lines, meta, i = m.group(1).split("\n"), {}, 0
+    while i < len(lines):
+        line = lines[i]; i += 1
+        km = re.match(r"^([A-Za-z_][\w-]*)\s*:(?:\s+(.*)|\s*)$", line)
+        if not km:
+            continue                                       # blank, comment or stray line
+        k, v = km.group(1), (km.group(2) or "").strip()
+        block = []                                         # following indented / list lines
+        while i < len(lines) and (lines[i].startswith((" ", "\t", "- ")) or lines[i].strip() in ("", "-")):
+            if not lines[i].strip() and (i + 1 >= len(lines) or not lines[i + 1].startswith((" ", "\t"))):
+                break
+            block.append(lines[i]); i += 1
+        if v[:1] in ("|", ">"):                            # block scalar
+            ind = min((len(l) - len(l.lstrip()) for l in block if l.strip()), default=0)
+            body = [l[ind:] for l in block]
+            meta[k] = ("\n".join(body) if v[0] == "|" else _fold(body)).strip("\n")
+        elif not v and any(l.lstrip().startswith("-") for l in block):
+            meta[k] = [_scalar(l.lstrip()[1:]) for l in block if l.lstrip().startswith("-") and l.lstrip()[1:].strip()]
+        elif v[:1] in "\"'" and v and not _closed(v):    # quoted scalar folded over lines
+            meta[k] = _unquote(_fold([v] + block))
+        elif block and not v.startswith("["):              # plain scalar folded over lines
+            meta[k] = _scalar(_fold([v] + block))
+        else:
+            meta[k] = _scalar(v)
     return meta, m.group(2)
 
 def md_inline(s):
+    # Backslash escapes (the /admin editor writes \* \_ \[ …): park them so they aren't read as markup
+    esc = []
+    def park(m):
+        esc.append(html.escape(m.group(1), quote=False)); return f"\x00{len(esc) - 1}\x00"
+    s = re.sub(r"\\([\\`*_{}\[\]()#+\-.!>~|])", park, s.rstrip("\\"))
     s = html.escape(s, quote=False)
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
-    s = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", r'<img src="\2" alt="\1" loading="lazy">', s)
+    s = re.sub(r'!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;[^)]*&quot;|\s+"[^)]*")?\)', r'<img src="\2" alt="\1" loading="lazy">', s)
     def link(m):
         url = m.group(2)
         ext = url.startswith("http") and not url.startswith(SITE)
@@ -123,7 +184,9 @@ def md_inline(s):
     s = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?!\w)", r"<em>\1</em>", s)
-    return s
+    s = re.sub(r"(?<!\w)__(?!\s)(.+?)(?<!\s)__(?!\w)", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<![_\w])_(?!\s)(.+?)(?<!\s)_(?!\w)", r"<em>\1</em>", s)
+    return re.sub(r"\x00(\d+)\x00", lambda m: esc[int(m.group(1))], s)
 
 def md_to_html(text):
     """Small Markdown subset: ## / ### headings, paragraphs, - and 1. lists,
@@ -190,7 +253,7 @@ def load_posts():
                 sys.exit(f"✗ {f.relative_to(ROOT)}: unknown tag '{t}' (add it to TAGS)")
         p = dict(meta)
         p.update(slug=f.stem, cat=cat, tags=tags, src=f,
-                 date=datetime.strptime(meta["date"], "%Y-%m-%d").date(),
+                 date=datetime.strptime(str(meta["date"])[:10], "%Y-%m-%d").date(),
                  external=meta.get("external") or None, draft=bool(meta.get("draft")))
         p["title_en"] = meta.get("title_en") or meta["title"]
         p["summary_en"] = meta.get("summary_en") or meta["summary"]
@@ -442,7 +505,7 @@ def build_hub(posts):
   {side_html}
 </div></div>""")
         for key, (vi, en) in SERIES.items():
-            sp = sorted([p for p in internal if p.get("series") == key], key=lambda p: int(p.get("series_order", 0)))
+            sp = sorted([p for p in internal if p.get("series") == key], key=lambda p: int(p.get("series_order") or 0))
             if len(sp) < 2: continue
             lv, le = SERIES_LEAD.get(key, ("", ""))
             steps = "".join(f'<a href="{p["url"]}">{bi("span", p["title"], p["title_en"], "t")}'
@@ -496,7 +559,7 @@ def build_post(p, posts):
     tags = "".join(f'<a href="/blog/tag/{t}/" class="tag" data-vi="{TAGS[t][0]}" data-en="{TAGS[t][1]}">{TAGS[t][0]}</a>' for t in p["tags"])
     series_box = ""
     if p.get("series") in SERIES:
-        sp = sorted([q for q in posts if q.get("series") == p["series"] and not q["external"]], key=lambda q: int(q.get("series_order", 0)))
+        sp = sorted([q for q in posts if q.get("series") == p["series"] and not q["external"]], key=lambda q: int(q.get("series_order") or 0))
         li = "".join((f'<li class="on">{esc(q["title"])}</li>' if q is p else f'<li><a href="{q["url"]}">{esc(q["title"])}</a></li>') for q in sp)
         series_box = f'<aside class="series-box">{bi("p", "Chuỗi bài: " + SERIES[p["series"]][0], "Series: " + SERIES[p["series"]][1], "eyebrow")}<ol>{li}</ol></aside>'
     related = [q for q in posts if q is not p and q["cat"] == p["cat"]][:3]

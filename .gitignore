@@ -39,3 +39,7 @@ assets/
 !img/blog/
 !img/blog/**/
 !img/blog/**/*.jpg
+!img/blog/**/*.jpeg
+!img/blog/**/*.png
+!img/blog/**/*.webp
+!img/blog/**/*.gif

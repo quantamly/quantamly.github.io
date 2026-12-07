@@ -3,7 +3,6 @@ title: "Năm mới đến rồi, bạn đang có dự định gì?"
 title_en: "A new year — what are you planning?"
 date: 2023-01-03
 source: facebook
-draft: true
 summary: "Năm mới đã đến bên thềm và chắc hẳn giờ đây các bạn đều đang hứng khởi ấp ủ những dự định và kế hoạch cho tương lai?"
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); merged from a 2-part series — smooth the join at “Phần 2”; check facts/sources
 photo: /img/blog/covers/nam-moi-ban-dang-co-du-dinh-gi.jpg

@@ -3,7 +3,6 @@ title: "Người đang hỗ trợ tâm lý trước mắt bạn là ai?"
 title_en: "Who is the person helping you with your mental health?"
 date: 2026-11-26
 source: facebook
-draft: true
 summary: "Việt Nam có khoảng 1 bác sĩ tâm thần cho 100.000 dân. Hiểu các chặng hỗ trợ, từ sơ cứu tâm lý đến trị liệu và coaching, giúp bạn chọn đúng người cho đúng nhu cầu."
 summary_en: "Vietnam has roughly one psychiatrist per 100,000 people. Knowing the stages of support, from mental health first aid to therapy and coaching, helps you find the right person for what you need."
 # REVIEW: confirm date (approximate, from Facebook). Verify: ~1,000 psychiatrists; WHO per-100k figures (US 14.6, AU 13.5, high-income 12); 15 million Vietnamese with a mental disorder; DEP project numbers (1,600+, >70%). Friendship Bench source added — check it.

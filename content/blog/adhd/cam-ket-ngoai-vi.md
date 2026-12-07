@@ -3,7 +3,6 @@ title: "Cam kết ngoại vi: vì sao có người đồng hành giúp hành đ�
 title_en: "External commitment: why a companion helps you keep going"
 date: 2026-02-06
 source: facebook
-draft: true
 summary: "Trong ADHD và các khó khăn về khởi động hành vi, việc giữ mục tiêu trong đầu thường không đủ để duy trì hành động."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; check facts/sources
 photo: /img/blog/covers/cam-ket-ngoai-vi.jpg

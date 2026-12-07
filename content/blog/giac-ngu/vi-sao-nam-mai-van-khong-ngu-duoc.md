@@ -3,7 +3,6 @@ title: Vì sao nằm mãi vẫn không ngủ được?
 title_en: Why can't I fall asleep no matter how long I lie in bed?
 date: 2026-11-04
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: Trong cơ thể có hai chiếc đồng hồ chạy song song — áp lực buồn ngủ và nhịp sinh học. Hiểu cách chúng vận hành, mười khuyến nghị vệ sinh giấc ngủ bỗng trở nên rất logic.
 summary_en: Your body runs two clocks side by side — sleep pressure and the circadian rhythm. Once you see how they work, the usual sleep-hygiene advice suddenly makes sense.

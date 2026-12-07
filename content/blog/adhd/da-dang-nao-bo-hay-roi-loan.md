@@ -3,7 +3,6 @@ title: "ADHD: đa dạng não bộ hay rối loạn?"
 title_en: "ADHD: neurodiversity or disorder?"
 date: 2026-01-12
 source: facebook
-draft: true
 summary: "ADHD ngày càng được nhắc tới như một “rối loạn”. Nhưng trong khoa học thần kinh và tâm lý học hiện đại, ADHD còn được hiểu như một dạng đa dạng não bộ (neurodivergent)."
 # TODO review: date confirmed (RevoMind page, Meta Business Suite); check facts/sources; check client details are anonymised
 photo: /img/blog/covers/da-dang-nao-bo-hay-roi-loan.jpg

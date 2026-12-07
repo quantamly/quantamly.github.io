@@ -3,7 +3,6 @@ title: "“Hiểu rồi mà vẫn không làm được” không phải là ngu�
 title_en: "“I get it, but I still can't do it” is not an excuse"
 date: 2026-01-14
 source: facebook
-draft: true
 series: start-stay-switch
 series_order: 2
 summary: "ADHD không làm suy giảm khả năng hiểu. Não ADHD hay kẹt ở khâu chuyển ý định thành hành động, và nhắc nhở nhiều hơn thường chỉ khiến người ta bỏ cuộc sớm hơn."

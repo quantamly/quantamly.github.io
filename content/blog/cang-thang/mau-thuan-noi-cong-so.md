@@ -3,7 +3,6 @@ title: "Công việc của bạn vẫn ổn chứ? Mâu thuẫn nơi công sở 
 title_en: "Is work going okay? Workplace conflict and your mental health"
 date: 2022-12-24
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Chỉ còn vài ngày ngắn ngủi nữa là một năm cũ lại qua đi với một năm mới đang túc trực sẵn sau cánh gà."
 # REVIEW: imported from the RevoMind page; date APPROXIMATE (Business Suite showed none); merged from a 2-part series — smooth the join at “Phần 2”; check facts/sources

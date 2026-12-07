@@ -3,7 +3,6 @@ title: "Khi con bước vào tuổi nổi loạn"
 title_en: "When your child reaches the rebellious years"
 date: 2023-01-11
 source: facebook
-draft: true
 tags: [phu-huynh]
 summary: "Có lẽ những ai may mắn được nhận thiên chức làm cha làm mẹ trên đời cũng từng một lần cảm thấy không hài lòng với những hành vi cư xử “thiếu suy nghĩ” của con mình."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources

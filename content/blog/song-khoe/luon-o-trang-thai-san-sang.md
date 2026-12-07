@@ -3,7 +3,6 @@ title: "Cách giúp bạn luôn ở trạng thái “sẵn sàng”"
 title_en: "How to stay ready"
 date: 2020-12-11
 source: facebook
-draft: true
 cover: /img/blog/revomind/luon-o-trang-thai-san-sang-1.jpg
 summary: "Bộ não của chúng ta hằng ngày phải xử lý rất nhiều căng thẳng và thường theo những cách cơ bản tương tự nhau như 1 hệ thống mặc định."
 # REVIEW: infographic post imported from the RevoMind (then UpMind) page; date = real publish date (Meta Business Suite); the content is in the images — transcribe the text under each image for search engines and screen readers; check facts

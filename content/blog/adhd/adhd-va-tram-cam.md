@@ -3,7 +3,6 @@ title: "ADHD và trầm cảm: nguyên nhân hay hệ quả?"
 title_en: "ADHD and depression: cause or consequence?"
 date: 2026-01-30
 source: facebook
-draft: true
 summary: "ADHD thường đồng mắc (đi cùng) với trầm cảm."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/adhd-va-tram-cam.jpg

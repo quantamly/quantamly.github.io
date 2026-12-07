@@ -3,7 +3,6 @@ title: "2 phút đầu không phải để làm xong, mà để bắt đầu"
 title_en: "The first two minutes are for starting, not finishing"
 date: 2026-02-14
 source: facebook
-draft: true
 series: start-stay-switch
 series_order: 3
 summary: "Người có ADHD thường không thiếu hiểu biết về việc phải làm, mà không nhìn thấy điểm vào cho hành động. Nguyên tắc “2 phút đầu” giúp hạ ma sát ở chính chỗ đó."

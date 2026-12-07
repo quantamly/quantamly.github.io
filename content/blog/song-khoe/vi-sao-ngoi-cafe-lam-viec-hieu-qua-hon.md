@@ -3,7 +3,6 @@ title: "Vì sao ngồi cafe làm việc lại hiệu quả hơn ở nhà?"
 title_en: "Why do we get more done at a café than at home?"
 date: 2026-11-19
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Chín giờ sáng thứ Hai, quán cafe làm việc trên phố đã kín bàn. Mỗi bàn một chiếc laptop, chẳng ai quen ai nhưng ai cũng cắm cúi làm. Trong đó có Linh, 25 tuổi, ba tháng trước nghỉ việc ở ngân hàng sau bốn năm để ra ngoài làm riêng."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

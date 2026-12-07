@@ -3,7 +3,6 @@ title: "Có những việc không bắt đầu được… cho đến khi bối 
 title_en: "Some tasks won't start… until the context changes"
 date: 2026-02-12
 source: facebook
-draft: true
 summary: "Có những ngày, việc ở đó. Thời gian cũng ở đó. Nhưng cơ thể thì đứng yên. Không phải vì không biết phải làm gì. Cũng không hẳn vì thiếu động lực."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/khi-boi-canh-thay-doi.jpg

@@ -3,7 +3,6 @@ title: "Phương pháp quả cà chua (Pomodoro): bạn đã dùng hiệu quả 
 title_en: "The Pomodoro technique: are you using it well?"
 date: 2020-12-10
 source: facebook
-draft: true
 tags: [sinh-vien]
 cover: /img/blog/revomind/phuong-phap-pomodoro-1.jpg
 summary: "Pomodo hay còn gọi là phương pháp quả cà chua, một phương pháp học tập, làm việc tuyệt vời mà bất cứ ai cũng nên thử áp dụng để đạt được kết quả tối ưu nhất Hãy thử phương pháp mới này và cho Upmind biết hiệu quả nhé"

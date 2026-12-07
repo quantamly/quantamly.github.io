@@ -3,7 +3,6 @@ title: "Lắng nghe bằng tai, bằng mắt và bằng tâm"
 title_en: "Listening with your ears, eyes and heart"
 date: 2023-01-13
 source: facebook
-draft: true
 summary: "Trong chữ Hán phồn thể, từ “lắng nghe” của người Việt được viết là 聽 (Thính), cấu thành bởi sáu bộ là bộ Nhĩ (耳, tai), bộ Vương (王, vua), bộ Thập (十, mười), bộ Mục (目, mắt), bộ Nhất (一, một) và bộ Tâm (心, lòng)."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/lang-nghe-bang-tai-mat-va-tam.jpg

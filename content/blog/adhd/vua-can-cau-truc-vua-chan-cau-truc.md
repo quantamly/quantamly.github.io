@@ -3,7 +3,6 @@ title: "Vừa cần cấu trúc, vừa chán cấu trúc"
 title_en: "Needing structure — and being bored by it"
 date: 2026-01-31
 source: facebook
-draft: true
 summary: "Có những khách hàng nói với Quân rằng họ vừa cần cấu trúc, vừa chán cấu trúc. Có khung thì dễ thở hơn, nhưng nếu khung quá cứng thì lại thấy ngột ngạt."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/vua-can-cau-truc-vua-chan-cau-truc.jpg

@@ -3,7 +3,6 @@ title: "Bạn có thể mong đợi gì từ buổi tham vấn tâm lý đầu t
 title_en: "What to expect from your first counseling session"
 date: 2026-10-07
 source: facebook
-draft: true
 summary: "Hiểu trước quy trình giúp bạn đi xa hơn trong tham vấn. Buổi đầu gồm những gì, trắc nghiệm để làm gì, làm sao biết mình hợp với nhà tham vấn, và nên chuẩn bị gì."
 summary_en: "Knowing the process in advance helps you stay the course. What happens in a first session, why the questionnaires, how to tell if a counselor fits, and what to bring."
 # REVIEW: confirm date (approximate, from Facebook). Verify: SGGP story (removed "11/9 vừa rồi" — add the year if you want it back); Bộ Y tế 29% figure; "discussing duration reduces dropout"; "treatment within 6 months → higher remission". Sources added for dropout, suicide-question and alliance claims — check them.

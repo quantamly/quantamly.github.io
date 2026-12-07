@@ -3,7 +3,6 @@ title: "“Ôi không, Giáng sinh đang đến rồi sao?” Khi kỳ nghỉ l�
 title_en: "“Oh no, is it Christmas already?” When the holidays feel heavy"
 date: 2022-12-22
 source: facebook
-draft: true
 summary: "Những kỳ nghỉ lễ luôn được xem là khoảng thời gian thư giãn, đoàn tụ cùng gia đình, vui chơi với bạn bè, và trao nhau những món quà ý nghĩa."
 # REVIEW: imported from the RevoMind page; date APPROXIMATE (Business Suite showed none); some reference URLs are truncated (…) — replace with full links; check facts/sources
 photo: /img/blog/covers/giang-sinh-va-holiday-blues.jpg

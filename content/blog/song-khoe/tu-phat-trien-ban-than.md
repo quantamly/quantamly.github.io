@@ -3,7 +3,6 @@ title: "“Tự” phát triển bản thân"
 title_en: "Self-development, on your own terms"
 date: 2023-02-01
 source: facebook
-draft: true
 summary: "Những lời khuyên trên đời này chưa bao giờ là thiếu."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/tu-phat-trien-ban-than.jpg

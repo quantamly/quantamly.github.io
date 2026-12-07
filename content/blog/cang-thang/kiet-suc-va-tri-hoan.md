@@ -3,7 +3,6 @@ title: "Khi người từng “gánh team” bắt đầu trì hoãn: kiệt s�
 title_en: "When the team's rock starts procrastinating: burnout or ADHD?"
 date: 2026-02-02
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Mình gặp không ít người từng làm việc rất ổn. Họ quản lý được công việc, chịu được áp lực, thậm chí là người “gánh team”. Rồi sau một giai đoạn quá tải kéo dài, họ bắt đầu kiệt sức."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

@@ -3,7 +3,6 @@ title: "Đừng trách nhầm: nhìn ADHD qua cách não và môi trường tư�
 title_en: "Don't blame the wrong thing: ADHD as brain–environment interaction"
 date: 2026-01-25
 source: facebook
-draft: true
 tags: [phu-huynh]
 summary: "Nhiều khi ta trách nhầm vì nhìn ADHD qua hành vi bề mặt, thay vì nhìn vào cách não và môi trường đang tương tác với nhau. Một số cách tiếp cận giúp ích hơn là:"
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

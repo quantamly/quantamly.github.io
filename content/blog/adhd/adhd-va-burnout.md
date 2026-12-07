@@ -3,7 +3,6 @@ title: "ADHD và burnout: giống nhau ở đâu, khác nhau ở gốc nào?"
 title_en: "ADHD vs burnout: where they overlap and where they differ"
 date: 2026-01-28
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "ADHD và burnout (tình trạng kiệt sức) thường bị nhầm lẫn vì các biểu hiện bề mặt có nhiều điểm tương đồng, như mất tập trung, trì hoãn, giảm hiệu suất, mệt mỏi về thể chất lẫn tinh thần, cảm giác cạn năng lượng và quá tải, đặc biệt trong môi trường…"
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; check facts/sources

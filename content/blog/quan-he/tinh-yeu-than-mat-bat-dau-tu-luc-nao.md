@@ -3,7 +3,6 @@ title: "Tình yêu thân mật bắt đầu từ lúc nào?"
 title_en: "When does intimacy really begin?"
 date: 2026-10-14
 source: facebook
-draft: true
 summary: "Một hãng xét nghiệm ung thư ruột tại nhà ở Anh từng đặt hàng một cuộc khảo sát 2.000 cặp đôi để xem bao lâu thì người ta thôi “giữ kẽ” với nhau. Câu trả lời là khoảng 11 tháng 24 ngày."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/tinh-yeu-than-mat-bat-dau-tu-luc-nao.jpg

@@ -3,7 +3,6 @@ title: "Kintsugi và hành trình “ổn lại”"
 title_en: "Kintsugi and the road to recovery"
 date: 2025-06-20
 source: facebook
-draft: true
 summary: "Kintsugi là một nghệ thuật của Nhật, dùng vàng để nối lại những món đồ gốm bị nứt vỡ. Không giấu đi vết nứt, mà làm cho nó nổi bật – vì nó là một phần thật của lịch sử món đồ."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/kintsugi-va-hanh-trinh-on-lai.jpg

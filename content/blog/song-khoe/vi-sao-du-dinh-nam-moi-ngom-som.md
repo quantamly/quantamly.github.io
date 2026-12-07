@@ -3,7 +3,6 @@ title: "Vì sao những dự định cho năm mới thường “ngỏm” sớm
 title_en: "Why New Year's resolutions die early"
 date: 2026-02-16
 source: facebook
-draft: true
 summary: "Tháng đầu năm, phòng gym đông nghịt. Tới tháng 3, ta lại thấy những gương mặt thân quen dần... biến mất. Chuyện này năm nào cũng lặp lại. Người ta đặt mục tiêu tập thể dục, dậy sớm, đọc sách, học thêm kỹ năng, sống \"heo-tì\" hơn."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/vi-sao-du-dinh-nam-moi-ngom-som.jpg

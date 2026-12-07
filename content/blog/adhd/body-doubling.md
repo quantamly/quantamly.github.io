@@ -3,7 +3,6 @@ title: "Body doubling: vì sao “có người bên cạnh” giúp não dễ b�
 title_en: "Body doubling: why having someone nearby makes it easier to start"
 date: 2026-02-03
 source: facebook
-draft: true
 summary: "Trong ADHD, khó khăn ở giai đoạn Start thường không liên quan tới việc thiếu hiểu biết hay thiếu động lực, mà liên quan tới việc não không nhận đủ tín hiệu kích hoạt để chuyển từ ý định sang hành động."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/body-doubling.jpg

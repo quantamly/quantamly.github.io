@@ -3,7 +3,6 @@ title: "“Em không buồn nữa, nhưng vẫn không bắt tay vào việc đ�
 title_en: "“I'm not sad anymore, but I still can't get started”"
 date: 2026-02-08
 source: facebook
-draft: true
 summary: "Điều trị trầm cảm đã có tác dụng, nhưng sự trì hoãn và khó tổ chức vẫn còn đó. Khi ấy, đáng cân nhắc liệu những khó khăn này có tồn tại từ trước cả trầm cảm hay không."
 summary_en: "Depression treatment has worked, yet procrastination and disorganisation remain. That's when it's worth asking whether these difficulties were there before the depression."
 # REVIEW: confirm date (approximate, from Facebook). Title changed to match the quote in the body — the URL slug still says "khong-thay-song"; rename the file if you want the slug to match.

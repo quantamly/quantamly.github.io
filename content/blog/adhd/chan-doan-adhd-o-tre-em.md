@@ -3,7 +3,6 @@ title: "Không phải cứ nghịch, không tập trung là ADHD"
 title_en: "Not every restless, distracted child has ADHD"
 date: 2026-01-27
 source: facebook
-draft: true
 tags: [phu-huynh]
 summary: "Chẩn đoán ADHD ở trẻ em không dựa vào \"cảm giác\" ở người lớn, mà cũng không dựa vào một biểu hiện đơn lẻ. Trong thực hành lâm sàng, chuyên gia luôn nhìn vào tổng thể:"
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

@@ -3,7 +3,6 @@ title: "Bạn hay điện thoại của bạn đang nắm quyền kiểm soát?"
 title_en: "Who's in charge — you or your phone?"
 date: 2026-10-28
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Chín giờ sáng thứ Hai, bạn mở file báo cáo cần nộp trước trưa, cà phê thì đã pha sẵn, sẵn sàng bắt tay vào làm việc. Nhóm Zalo công việc sáng lên trên màn hình điện thoại, bạn chỉ liếc qua một chút rồi tắt đi."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

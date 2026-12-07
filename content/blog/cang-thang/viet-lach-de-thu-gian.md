@@ -3,7 +3,6 @@ title: "Viết lách để thư giãn"
 title_en: "Writing to unwind"
 date: 2022-12-28
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Chắc hẳn rằng sau khi đã đọc và hiểu hơn về các khái niệm, nguyên nhân, cũng như một số cách thức để đối mặt với hội chứng kiệt sức trong công việc (workplace burnout), các bạn vẫn còn băn khoăn không biết nên bắt đầu từ đâu để duy trì được sức khỏe…"
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); merged from a 2-part series — smooth the join at “Phần 2”; check facts/sources

@@ -3,7 +3,6 @@ title: "Sự “cân bằng” giữa công việc và cuộc sống có tồn t
 title_en: "Does work–life balance really exist?"
 date: 2020-12-05
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 cover: /img/blog/revomind/can-bang-cong-viec-cuoc-song-1.jpg
 summary: "Bạn thường có suy nghĩ, mặc định rằng khía cạnh \"công việc\" luôn bị gắn mác là 1 thứ mệt mỏi, áp lực so với \"cuộc sống\"."

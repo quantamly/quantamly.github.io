@@ -3,7 +3,6 @@ title: "11 mẹo “giải vây” quỹ thời gian cho học sinh, sinh viên"
 title_en: "11 time-management tips for students"
 date: 2020-12-02
 source: facebook
-draft: true
 tags: [sinh-vien]
 cover: /img/blog/revomind/11-meo-quan-ly-thoi-gian-cho-hoc-sinh-sinh-vien-1.jpg
 summary: "Việc quản lý, phân bổ quỹ thời gian thật hợp lý luôn là 1 công việc khó nhằn."

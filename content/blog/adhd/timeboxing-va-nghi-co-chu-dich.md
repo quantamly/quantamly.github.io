@@ -3,7 +3,6 @@ title: "Timeboxing 30–45 phút và nghỉ có chủ đích"
 title_en: "Timeboxing in 30–45 minute blocks, with intentional breaks"
 date: 2026-02-11
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Khả năng duy trì sự tập trung không chỉ phụ thuộc vào động lực mà còn phụ thuộc vào cơ chế sinh lý của sự chú ý."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources

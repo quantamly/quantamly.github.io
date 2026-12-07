@@ -3,7 +3,6 @@ title: "Chẩn đoán ADHD dựa trên những nhóm thông tin nào?"
 title_en: "What information is an ADHD diagnosis based on?"
 date: 2026-01-20
 source: facebook
-draft: true
 summary: "ADHD không được kết luận bằng một xét nghiệm đơn lẻ, mà bằng đánh giá lâm sàng tổng hợp. Trong thực hành, chuyên gia thường dựa trên 4 nhóm thông tin:"
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/chan-doan-adhd-dua-tren-thong-tin-nao.jpg

@@ -3,7 +3,6 @@ title: "Tại sao đang làm việc giữa chừng, tay lại với lấy điệ
 title_en: "Why do we reach for the phone mid-task?"
 date: 2026-02-18
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Không phải vì bạn lười, cũng không hẳn vì bạn “nghiện” điện thoại, mà là vì não vừa rơi khỏi việc."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
