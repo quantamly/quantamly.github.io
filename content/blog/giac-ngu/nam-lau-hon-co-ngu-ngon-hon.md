@@ -3,7 +3,6 @@ title: "Nằm lâu hơn có giúp bạn ngủ ngon hơn?"
 title_en: "Does spending longer in bed help you sleep better?"
 date: 2026-11-12
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Khó ngủ thì lên giường sớm hơn cho có thêm thời gian ngủ: đây là thói quen âm thầm giữ cho mất ngủ kéo dài. Hai cấu phần hiệu quả nhất của CBT-I chỉ ra vì sao."
 summary_en: "Going to bed earlier to make up for poor sleep quietly keeps insomnia going. Two of the most effective parts of CBT-I show why."

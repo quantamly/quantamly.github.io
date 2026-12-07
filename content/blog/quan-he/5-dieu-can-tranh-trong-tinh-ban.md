@@ -3,7 +3,6 @@ title: "5 điều cần tránh trong mối quan hệ bạn bè"
 title_en: "5 things to avoid in a friendship"
 date: 2020-12-13
 source: facebook
-draft: true
 cover: /img/blog/revomind/5-dieu-can-tranh-trong-tinh-ban-1.jpg
 summary: "Dù là bạn bè thân thiết hay xã giao, bạn cũng cần ghi nhớ 5 điều sau đây để có những mối quan hệ tốt đẹp và tránh trường hợp \"đi đường vòng\" nếu nhìn thấy nhau"
 # REVIEW: infographic post imported from the RevoMind (then UpMind) page; date = real publish date (Meta Business Suite); the content is in the images — transcribe the text under each image for search engines and screen readers; check facts

@@ -3,7 +3,6 @@ title: "Vào số: vượt qua điểm tắc ở khoảnh khắc bắt đầu"
 title_en: "Getting into gear: past the sticking point of starting"
 date: 2026-02-08
 source: facebook
-draft: true
 summary: "Có những lúc mọi thứ đã sẵn sàng: thời gian có, kế hoạch đã nghĩ xong, không còn gì gây xao nhãng. Nhưng hành động vẫn không xảy ra."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); mentions UpMind/RevoMind — reword; check facts/sources
 photo: /img/blog/covers/vao-so-vuot-qua-diem-tac.jpg

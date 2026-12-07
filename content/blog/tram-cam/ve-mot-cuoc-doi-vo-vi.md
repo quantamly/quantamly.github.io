@@ -3,7 +3,6 @@ title: "Về một cuộc đời vô vị"
 title_en: "On a life that feels flat"
 date: 2023-02-08
 source: facebook
-draft: true
 summary: "Sự bận rộn trong cuộc sống đôi khi làm cho nhiều người lầm tưởng rằng họ đang thực sự “sống” một cuộc đời ý nghĩa."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/ve-mot-cuoc-doi-vo-vi.jpg

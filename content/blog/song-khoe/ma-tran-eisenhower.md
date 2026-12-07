@@ -3,7 +3,6 @@ title: "Quá tải, “lỡ việc” hằng ngày? Thử ma trận Eisenhower"
 title_en: "Overloaded every day? Try the Eisenhower matrix"
 date: 2020-12-03
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 cover: /img/blog/revomind/ma-tran-eisenhower-1.jpg
 summary: "Bài này giới thiệu mô hình Eissenhower giúp bạn quản lý các công việc 1 cách logic và có thứ tự."

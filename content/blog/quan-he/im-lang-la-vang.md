@@ -3,7 +3,6 @@ title: "Im lặng là vàng?"
 title_en: "Is silence golden?"
 date: 2026-09-09
 source: facebook
-draft: true
 tags: [nam-gioi]
 summary: "Mấy ông bạn ngồi với nhau từ bảy giờ tối tới mười giờ đêm. Nói chuyện bóng đá, chuyện công việc, chuyện thằng nào sắp cưới. Không ai hỏi người kia dạo này có ổn không."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

@@ -3,7 +3,6 @@ title: "Vì sao phản hồi sớm giúp não ADHD “ở lại” với công v
 title_en: "Why early feedback helps the ADHD brain stay on task"
 date: 2026-02-09
 source: facebook
-draft: true
 summary: "Trong ADHD, việc duy trì sự tập trung giữa chừng thường khó không phải vì thiếu động lực, mà vì phản hồi từ công việc đến quá chậm."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/phan-hoi-som-giup-nao-adhd-o-lai.jpg

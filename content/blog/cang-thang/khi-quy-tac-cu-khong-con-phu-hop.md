@@ -3,7 +3,6 @@ title: "Khi những quy tắc cũ không còn phù hợp với thực tại"
 title_en: "When old rules no longer fit your life"
 date: 2026-03-10
 source: facebook
-draft: true
 summary: "Một đứa trẻ lớn lên trong căn nhà vắng bóng bố mẹ vì lịch làm việc bận rộn, ngày ngày làm bạn với máy tính và ti-vi. Ký ức đó vô tình gieo vào tâm trí đứa trẻ một quy tắc ngầm: “khi có việc gì xảy ra, mình phải tự xoay sở.”"
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/khi-quy-tac-cu-khong-con-phu-hop.jpg

@@ -3,7 +3,6 @@ title: "Khi người bên cạnh không ổn, liệu bạn có nhận ra?"
 title_en: "When someone close isn't okay — would you notice?"
 date: 2026-09-16
 source: facebook
-draft: true
 summary: "Bộ Y tế ước tính cứ 8 người thì có 1 người mắc một trong mười rối loạn tâm thần phổ biến, nhiều nhất là lạm dụng rượu bia, rồi tới lo âu và trầm cảm."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/khi-nguoi-ben-canh-khong-on.jpg

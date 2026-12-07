@@ -3,7 +3,6 @@ title: "“Ai mà chẳng có một chút ADHD” — câu nói tưởng chừng
 title_en: "“Everyone's a little ADHD” — a harmless-sounding phrase"
 date: 2026-01-12
 source: facebook
-draft: true
 summary: "Đúng là chúng ai cũng có lúc mất tập trung, trì hoãn, hay quên đồ. Nhưng ADHD không được định nghĩa chỉ qua “vài biểu hiện thấy giống giống”."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/ai-ma-chang-co-mot-chut-adhd.jpg

@@ -3,7 +3,6 @@ title: "“Cha mẹ đặt đâu, con ngồi đấy?”"
 title_en: "Must children always sit where their parents put them?"
 date: 2023-01-18
 source: facebook
-draft: true
 tags: [phu-huynh]
 summary: "Dẫu biết cha mẹ là những người sinh thành, nuôi dưỡng ta lớn lên, nhưng mỗi cá thể trên đời đều có tâm hồn và nhân cách của riêng mình, và chỉ người ấy mới có thể biết được, cuối cùng, bản thân nên ngồi ở vị trí nào mà thôi."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources

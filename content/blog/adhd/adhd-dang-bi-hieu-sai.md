@@ -3,7 +3,6 @@ title: "ADHD đang bị hiểu sai ở Việt Nam như thế nào?"
 title_en: "How ADHD is misunderstood in Vietnam"
 date: 2026-01-06
 source: facebook
-draft: true
 summary: "Rối loạn tăng động giảm chú ý (Attention-Deficit Hyperactivity Disorder, viết tắt là ADHD) đang bị hiểu sai rất nhiều ở Việt Nam. Và những hiểu lầm này làm khổ cả 2 phía."
 # TODO review: date confirmed (RevoMind page, Meta Business Suite); check facts/sources; check client details are anonymised
 photo: /img/blog/covers/adhd-dang-bi-hieu-sai.jpg

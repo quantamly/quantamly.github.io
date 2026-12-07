@@ -3,7 +3,6 @@ title: "Mặt “trái” của sự trì hoãn"
 title_en: "The other side of procrastination"
 date: 2023-01-29
 source: facebook
-draft: true
 summary: "Sự trì hoãn (Procrastination) là tốt hay là xấu còn tùy thuộc vào hoàn cảnh của mỗi người. Một mặt, sự trì hoãn có thể khiến chúng ta chần chừ khi đưa ra những quyết định hay hành động cần thiết để tiến bước trong cuộc sống."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/mat-trai-cua-su-tri-hoan.jpg

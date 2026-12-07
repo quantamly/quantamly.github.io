@@ -3,7 +3,6 @@ title: "“AuDHD”: khi ADHD và rối loạn phổ tự kỷ cùng hiện di�
 title_en: "“AuDHD”: when ADHD and autism occur together"
 date: 2026-01-26
 source: facebook
-draft: true
 summary: "“AuDHD” là cách gọi dân giã để mô tả những trường hợp có ADHD và rối loạn phổ tự kỷ (autism spectrum disorder – ASD) cùng hiện diện, phản ánh sự chồng lấp giữa hai kiểu phát triển thần kinh."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/audhd.jpg

@@ -3,7 +3,6 @@ title: "Điều gì quyết định cảm xúc của bạn?"
 title_en: "What really determines how you feel?"
 date: 2026-09-23
 source: facebook
-draft: true
 summary: "Cùng một bài đăng Facebook, bốn người bạn có bốn cảm xúc khác nhau. Mô hình ABC của Albert Ellis giải thích vì sao, và gợi ý bốn bước để lấy lại bình tĩnh."
 summary_en: "Four friends see the same Facebook post and feel four different things. Albert Ellis's ABC model explains why, and suggests four steps to regain your calm."
 # REVIEW: confirm date (approximate, from Facebook)

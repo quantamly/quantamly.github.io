@@ -3,7 +3,6 @@ title: "Tình bạn ngày càng “nhạt”, “xa cách” thì phải làm g�
 title_en: "What to do when a friendship drifts apart"
 date: 2020-12-12
 source: facebook
-draft: true
 cover: /img/blog/revomind/tinh-ban-ngay-cang-nhat-1.jpg
 summary: "Trong cuộc sống, đôi khi bởi nhiều lý do mà cả bạn và bạn thân của mình bị cuốn theo những guồng quay, ít nói chuyện hay bỗng có nhiều mâu thuẫn về quan điểm,..."
 # REVIEW: infographic post imported from the RevoMind (then UpMind) page; date = real publish date (Meta Business Suite); the content is in the images — transcribe the text under each image for search engines and screen readers; check facts; caption still mentions UpMind/RevoMind — reword

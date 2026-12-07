@@ -3,7 +3,6 @@ title: "ADHD ở trẻ em: nhận diện biểu hiện và hiểu đúng trướ
 title_en: "ADHD in children: recognising the signs before seeking a diagnosis"
 date: 2026-01-22
 source: facebook
-draft: true
 tags: [phu-huynh]
 summary: "ADHD ở trẻ em không chỉ là “nghịch ngợm” hay “khó ngồi yên”. Nhiều biểu hiện có thể trông rất đời thường, nhưng nếu kéo dài, xuất hiện ở nhiều bối cảnh và gây khó khăn thực sự cho trẻ, chúng ta cần xem xét kỹ hơn."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; check facts/sources

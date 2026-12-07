@@ -3,7 +3,6 @@ title: "“Con nhà người ta”: áp lực bị so sánh suốt cuộc đời
 title_en: "“Other people's children”: a lifetime of being compared"
 date: 2023-01-27
 source: facebook
-draft: true
 tags: [phu-huynh]
 summary: "Cái áp lực bị so sánh với bạn bè đồng trang lứa, với các con của “nhà người ta” vẫn luôn ám ảnh mỗi chúng ta suốt những năm tháng cuộc đời: Ngày còn đi học thì bị so sánh điểm số, thành tích; lớn lên rồi lại bị so sánh chuyện lương thưởng, công việc…"
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources

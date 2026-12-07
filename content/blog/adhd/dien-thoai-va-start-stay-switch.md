@@ -3,7 +3,6 @@ title: "Điện thoại phá Start – Stay – Switch như thế nào?"
 title_en: "How your phone breaks Start – Stay – Switch"
 date: 2026-01-22
 source: facebook
-draft: true
 series: start-stay-switch
 series_order: 5
 summary: "Điện thoại không chỉ làm khó bước bắt đầu, mà còn phá nhịp và làm việc chuyển sang việc khác khó hơn. Giải pháp là đặt giới hạn có báo trước, không phải cắt ngang."

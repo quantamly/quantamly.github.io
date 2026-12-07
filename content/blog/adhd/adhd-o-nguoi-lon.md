@@ -3,7 +3,6 @@ title: "Vì sao nhiều người lớn chỉ phát hiện mình có ADHD khi đ�
 title_en: "Why many adults only discover their ADHD after starting work"
 date: 2026-01-29
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 summary: "Nhiều người lớn chỉ “vỡ ra” rằng mình có ADHD khi đã đi làm vài năm, lập gia đình, hoặc gánh nhiều vai trò cùng lúc."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

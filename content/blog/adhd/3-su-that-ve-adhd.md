@@ -3,7 +3,6 @@ title: "3 sự thật để hiểu đúng về ADHD (và bớt trách nhầm)"
 title_en: "3 facts to understand ADHD (and stop blaming the wrong thing)"
 date: 2026-01-18
 source: facebook
-draft: true
 summary: "Fact 1 — ADHD là “đa dạng não bộ”; “rối loạn” là khi khác biệt gây suy giảm chức năng. ADHD là một kiểu khác số đông về phát triển thần kinh. Khi môi trường học/làm việc khớp và có hỗ trợ phù hợp, nhiều người phát triển ổn."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/3-su-that-ve-adhd.jpg

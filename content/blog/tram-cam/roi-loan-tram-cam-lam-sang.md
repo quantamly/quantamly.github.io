@@ -3,7 +3,6 @@ title: "Rối loạn trầm cảm lâm sàng: khi “trầm cảm” không ch�
 title_en: "Clinical depression: when it's more than feeling low"
 date: 2023-02-04
 source: facebook
-draft: true
 summary: "Đôi khi trong những câu chuyện hằng ngày, chúng ta nghe thấy một người nào đó nói rằng họ thật “trầm cảm” vì công việc, chuyện học hành, hay đôi chuyện vu vơ nào đó trong cuộc sống."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); merged from a 2-part series — smooth the join at “Phần 2”; check facts/sources
 photo: /img/blog/covers/roi-loan-tram-cam-lam-sang.jpg

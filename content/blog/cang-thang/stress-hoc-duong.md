@@ -3,7 +3,6 @@ title: "Bạn đã biết gì về stress học đường?"
 title_en: "What do you know about school stress?"
 date: 2020-11-30
 source: facebook
-draft: true
 tags: [sinh-vien]
 cover: /img/blog/revomind/stress-hoc-duong-1.jpg
 summary: "Ngày nay các bạn học sinh, sinh viên thường phải đối mặt với tình trạng stress liên tục trong việc học, làm việc, các mối quan hệ,..."

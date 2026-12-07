@@ -3,7 +3,6 @@ title: "ADHD và lo âu: đôi khi gốc rễ không nằm ở cảm xúc"
 title_en: "ADHD and anxiety: sometimes the root isn't emotional"
 date: 2026-01-13
 source: facebook
-draft: true
 tags: [phu-huynh]
 summary: "Nhiều bạn (và nhiều cha mẹ) nghĩ: “Con lo quá nên mới không làm được.” Nhưng có một vòng lặp hay gặp: kẹt điều hành (executive function stuck) →  công việc chồng cao → căng thẳng → lo âu tăng."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised

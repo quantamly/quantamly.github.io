@@ -3,7 +3,6 @@ title: "ADHD từ trẻ em đến người lớn: những điểm cốt lõi c�
 title_en: "ADHD from childhood to adulthood: the essentials"
 date: 2026-01-26
 source: facebook
-draft: true
 summary: "Trong tuần vừa qua, RevoMind tập trung làm rõ ADHD không chỉ là vấn đề của trẻ em, mà là một đặc điểm phát triển thần kinh có thể kéo dài sang tuổi trưởng thành, với các biểu hiện thay đổi theo bối cảnh và yêu cầu cuộc sống."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; mentions UpMind/RevoMind — reword; check facts/sources
 photo: /img/blog/covers/adhd-tu-tre-em-den-nguoi-lon.jpg

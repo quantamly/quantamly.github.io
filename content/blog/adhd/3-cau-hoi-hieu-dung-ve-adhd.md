@@ -3,7 +3,6 @@ title: "3 câu hỏi giúp bạn hiểu đúng về ADHD"
 title_en: "3 questions to understand ADHD properly"
 date: 2026-01-11
 source: facebook
-draft: true
 summary: "Không hẳn. Nhiều người gặp khó ở chỗ khởi động, giữ nhịp, và chuyển nhiệm vụ (Start–Stay–Switch)."
 # TODO review: date confirmed (RevoMind page, Meta Business Suite); check facts/sources; check client details are anonymised
 photo: /img/blog/covers/3-cau-hoi-hieu-dung-ve-adhd.jpg

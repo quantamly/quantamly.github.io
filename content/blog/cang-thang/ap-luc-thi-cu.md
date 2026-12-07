@@ -3,7 +3,6 @@ title: "Áp lực thi cử"
 title_en: "Exam pressure"
 date: 2020-12-15
 source: facebook
-draft: true
 tags: [sinh-vien]
 cover: /img/blog/revomind/ap-luc-thi-cu-1.jpg
 summary: "Mỗi khi mùa thi cử đến gần là bạn lại vùi đầu trong sách vở cùng áp lực từ nhiều phía khiến bạn mệt mỏi, và kiệt sức."

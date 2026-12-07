@@ -3,7 +3,6 @@ title: "Điện thoại có khiến triệu chứng ADHD nặng hơn không?"
 title_en: "Do phones make ADHD symptoms worse?"
 date: 2026-01-16
 source: facebook
-draft: true
 tags: [phu-huynh]
 summary: "Điện thoại không gây ra ADHD, nhưng có thể làm các điểm nghẽn Start, Stay, Switch lộ rõ hơn. Đổ lỗi sai nguyên nhân khiến gia đình chỉ lo cấm đoán thay vì hỗ trợ đúng chỗ."
 summary_en: "Phones don't cause ADHD, but they can make the Start, Stay and Switch sticking points more visible. Blaming the wrong cause leaves families banning instead of helping."

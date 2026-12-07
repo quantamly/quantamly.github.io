@@ -3,7 +3,6 @@ title: "Vận động có ý thức để tâm trí an yên"
 title_en: "Mindful movement for a calmer mind"
 date: 2023-01-15
 source: facebook
-draft: true
 summary: "Khi tâm trí của chúng ta tĩnh tại trong một hành động, vài giờ trôi qua cũng tưởng như là vài giây vậy. Muốn cái tâm mình an yên, bớt lo âu muộn phiền, nên để cơ thể mình được vận động một cách ý thức."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/van-dong-co-y-thuc.jpg

@@ -3,7 +3,6 @@ title: "2 phút đầu và bước 1 nhìn thấy được: giảm ma sát khở
 title_en: "The first two minutes and a visible first step: lowering start-up friction in ADHD"
 date: 2026-02-05
 source: facebook
-draft: true
 summary: "Activation friction có thể hiểu là mức độ cản trở khi não chuyển từ ý định sang hành động. Ở ADHD, ma sát này thường cao nhất ở giai đoạn bắt đầu, đặc biệt khi nhiệm vụ mơ hồ, nhiều bước, hoặc chưa có điểm vào cụ thể."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/2-phut-dau-va-buoc-1-nhin-thay-duoc.jpg

@@ -3,7 +3,6 @@ title: "ADHD không phải là “thiếu chú ý”. Vậy nó là gì?"
 title_en: "ADHD isn't a lack of attention. So what is it?"
 date: 2026-01-10
 source: facebook
-draft: true
 series: start-stay-switch
 series_order: 1
 summary: "Khó khăn lớn nhất của người có ADHD thường không phải là tập trung, mà là ba điểm nghẽn: bắt đầu (Start), giữ nhịp (Stay) và chuyển việc (Switch)."

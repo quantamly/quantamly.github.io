@@ -3,7 +3,6 @@ title: "Bạn biết gì về nguyên lý 80/20?"
 title_en: "What do you know about the 80/20 rule?"
 date: 2020-12-04
 source: facebook
-draft: true
 tags: [noi-lam-viec]
 cover: /img/blog/revomind/nguyen-ly-80-20-1.jpg
 summary: "Nguyên tắc này \"đơn giản\" như vậy?"

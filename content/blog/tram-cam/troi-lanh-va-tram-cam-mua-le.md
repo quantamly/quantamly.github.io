@@ -3,7 +3,6 @@ title: "Trời lạnh, thiếu nắng và “trầm cảm mùa lễ”"
 title_en: "Cold weather, short days and the holiday blues"
 date: 2022-12-30
 source: facebook
-draft: true
 summary: "Như chúng ta đã tìm hiểu về trạng thái “trầm cảm mùa lễ” (holiday blues) - tình trạng u sầu, lo lắng và bất an thời điểm kỳ nghỉ lễ đang tới, tiết trời giá lạnh cùng việc thiếu ánh sáng tự nhiên của mặt trời là 02 yếu tố chính về mặt sinh học gây ra…"
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/troi-lanh-va-tram-cam-mua-le.jpg

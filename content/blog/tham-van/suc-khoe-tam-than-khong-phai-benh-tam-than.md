@@ -3,7 +3,6 @@ title: "“Sức khoẻ tâm thần” không có nghĩa là “bệnh tâm th�
 title_en: "Mental health doesn't mean mental illness"
 date: 2020-11-27
 source: facebook
-draft: true
 cover: /img/blog/revomind/suc-khoe-tam-than-khong-phai-benh-tam-than-1.jpg
 summary: "Hiện nay, khi nhắc tới ba chữ \"bệnh tâm thần\" hay \"sức khoẻ tâm thần\", nhiều người vẫn đang nhầm lẫn về bản chất và mặc định, quan niệm cứ cái gì liên quan đến \"tâm thần\" là \"XẤU\" Liệu có phải hay không?"
 # REVIEW: infographic post imported from the RevoMind (then UpMind) page; date = real publish date (Meta Business Suite); the content is in the images — transcribe the text under each image for search engines and screen readers; check facts

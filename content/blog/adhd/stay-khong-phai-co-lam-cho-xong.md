@@ -3,7 +3,6 @@ title: "STAY không có nghĩa là cố làm cho xong, mà là biết khi nào n
 title_en: "STAY doesn't mean pushing through — it means knowing when to pause"
 date: 2026-02-20
 source: facebook
-draft: true
 series: start-stay-switch
 series_order: 4
 summary: "Ngồi lì cho đến khi xong việc thường kết thúc bằng điện thoại và cảm giác tội lỗi. Giữ nhịp tập trung là chuyện thiết kế nhịp làm – nghỉ, và nghỉ đúng cách."

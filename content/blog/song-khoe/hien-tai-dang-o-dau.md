@@ -3,7 +3,6 @@ title: "Quá khứ đã qua, tương lai chưa đến, vậy hiện tại đang 
 title_en: "The past is gone and the future isn't here — so where is the present?"
 date: 2023-01-08
 source: facebook
-draft: true
 summary: "Hiện tại ở ngay trong khoảnh khắc bạn nhắm mắt, trong từng hơi thở sâu lấp đầy lồng ngực, trong từng nhịp thở ra. Trong hiện tại, những âu lo phiền muộn như được trút bỏ, chỉ đọng lại ta đối diện với chính mình."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/hien-tai-dang-o-dau.jpg
