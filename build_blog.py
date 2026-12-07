@@ -218,10 +218,6 @@ def nav_html(p, active):
     for href, vi, en in NAV_ITEMS:
         on = ' class="active" aria-current="page"' if href == active else ""
         a = f'<a href="{p}{href}"{on} data-vi="{vi}" data-en="{en}">{vi}</a>'
-        if href == "blog/":
-            subs = "".join(f'<a href="{p}blog/{k}/" data-vi="{esc(c["vi"])}" data-en="{esc(c["en"])}">{c["vi"]}</a>'
-                           for k, c in CATEGORIES.items())
-            a = f'<div class="nav-drop nav-blog">{a}<div class="subm">{subs}</div></div>'
         lines.append("      " + a)
     lines.append(f'      <a href="{p}index.html#contact" class="mob-contact" data-vi="Liên hệ" data-en="Contact me">Liên hệ</a>')
     lines.append("    </nav>")
