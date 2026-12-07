@@ -173,7 +173,7 @@ Generator script, the 3 templates, blog CSS, the nav dropdown on all pages, site
 - Giấc ngủ ×2: Vì sao nằm mãi vẫn không ngủ được · Nằm lâu hơn có giúp ngủ ngon hơn?
 - Căng thẳng ×1: Điều gì quyết định cảm xúc của bạn?
 - Trầm cảm ×1: Em không buồn nữa, nhưng cũng không thấy sống
-- Gia đình ×1: Teo cả não vì ăn mắng
+- Gia đình ×0: (Teo cả não removed 2026-12-03 — it was a reshare of another person's post; needs a replacement)
 - Tham vấn ×2: Buổi tham vấn đầu tiên · Người hỗ trợ tâm lý trước mắt bạn là ai?
 
 **Phase 3 — Backfill (~20 posts)**

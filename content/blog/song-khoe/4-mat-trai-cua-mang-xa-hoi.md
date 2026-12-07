@@ -1,0 +1,21 @@
+---
+title: "4 mặt trái của mạng xã hội với sức khoẻ tâm lý"
+title_en: "4 downsides of social media for your mental health"
+date: 2020-12-17
+source: facebook
+draft: true
+cover: /img/blog/revomind/4-mat-trai-cua-mang-xa-hoi-1.jpg
+summary: "Mạng xã hội đã trở thành một phần quan trọng trong cuộc sống của chúng ta, mang đến những tiện ích giúp mọi người có thể kết nối với nhau từ khắp mọi nơi, giúp truyền thông đăng tải được các thông tin đến với mọi người m"
+# REVIEW: infographic post imported from the RevoMind (then UpMind) page; date = real publish date (Meta Business Suite); the content is in the images — transcribe the text under each image for search engines and screen readers; check facts; caption still mentions UpMind/RevoMind — reword
+---
+Mạng xã hội đã trở thành một phần quan trọng trong cuộc sống của chúng ta, mang đến những tiện ích giúp mọi người có thể kết nối với nhau từ khắp mọi nơi, giúp truyền thông đăng tải được các thông tin đến với mọi người một cách nhanh chóng. Tuy nhiên, ngoài những điều hào nhoáng và tiện nghi mà mạng xã hội mang đến, nó còn có những mặt trái làm ảnh hưởng đến chúng ta mà có thể ta cũng không hay biết, cùng Upmind tìm hiểu các mặt trái này nhé!
+
+![4 mặt trái của mạng xã hội với sức khoẻ tâm lý — hình 1/5](/img/blog/revomind/4-mat-trai-cua-mang-xa-hoi-1.jpg)
+
+![4 mặt trái của mạng xã hội với sức khoẻ tâm lý — hình 2/5](/img/blog/revomind/4-mat-trai-cua-mang-xa-hoi-2.jpg)
+
+![4 mặt trái của mạng xã hội với sức khoẻ tâm lý — hình 3/5](/img/blog/revomind/4-mat-trai-cua-mang-xa-hoi-3.jpg)
+
+![4 mặt trái của mạng xã hội với sức khoẻ tâm lý — hình 4/5](/img/blog/revomind/4-mat-trai-cua-mang-xa-hoi-4.jpg)
+
+![4 mặt trái của mạng xã hội với sức khoẻ tâm lý — hình 5/5](/img/blog/revomind/4-mat-trai-cua-mang-xa-hoi-5.jpg)

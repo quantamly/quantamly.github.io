@@ -1,15 +1,17 @@
 ---
 title: Vì sao nằm mãi vẫn không ngủ được?
 title_en: Why can't I fall asleep no matter how long I lie in bed?
-date: 2026-11-25
+date: 2026-11-04
 source: facebook
 draft: true
 tags: [noi-lam-viec]
 summary: Trong cơ thể có hai chiếc đồng hồ chạy song song — áp lực buồn ngủ và nhịp sinh học. Hiểu cách chúng vận hành, mười khuyến nghị vệ sinh giấc ngủ bỗng trở nên rất logic.
 summary_en: Your body runs two clocks side by side — sleep pressure and the circadian rhythm. Once you see how they work, the usual sleep-hygiene advice suddenly makes sense.
+photo: /img/blog/covers/vi-sao-nam-mai-van-khong-ngu-duoc.jpg
 ---
-
 Hồi tháng 6 vừa rồi, Báo Phụ Nữ đưa tin phòng khám chuyên khoa giấc ngủ của Bệnh viện Tâm thần Nghệ An mỗi ngày tiếp nhận trung bình 70 đến 100 người. Ở Bệnh viện Quân y 175, số người đến khám vì rối loạn giấc ngủ cũng đang tăng, trong đó người trong độ tuổi từ 20 đến 35 chiếm đa số. Mất ngủ giờ không còn là chuyện của riêng người cao tuổi.
+
+![Vì sao nằm mãi vẫn không ngủ được?](/img/blog/fb/vi-sao-nam-mai-van-khong-ngu-duoc-1.jpg)
 
 Không ít người đã tự xoay xở từ lâu trước khi đi khám, sử dụng từ trà thảo mộc, thực phẩm chức năng, đến rượu bia, rồi thuốc ngủ tự mua. Họ thử đủ mọi cách theo sách báo, mẹo dân gian, hay lời khuyên của người khác nhưng lại áp dụng “vẹt” do thiếu đi hiểu biết nền tảng về cơ chế vận hành của giấc ngủ.
 
