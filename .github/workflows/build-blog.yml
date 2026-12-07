@@ -1,0 +1,52 @@
+# Rebuilds the blog whenever a post changes on main (e.g. saved from quantamly.com/admin/),
+# commits the generated pages, then asks GitHub Pages to redeploy.
+name: Build blog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "build_blog.py"
+      - "img/blog/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: build-blog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build (drafts excluded)
+        run: python3 build_blog.py
+
+      - name: Commit generated pages
+        id: commit
+        run: |
+          git add -A blog sitemap.xml ./*.html
+          if git diff --cached --quiet; then
+            echo "Nothing to rebuild."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Blog: rebuild after ${GITHUB_SHA::7}"
+            git pull --rebase origin main
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Pushes made with GITHUB_TOKEN may not start a Pages build on their own; request one.
+      - name: Request a Pages build
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request skipped."

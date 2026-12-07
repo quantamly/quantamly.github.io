@@ -29,6 +29,16 @@ Nội dung, **in đậm**, *in nghiêng*, [liên kết](https://…), danh sách
 
 For a piece published elsewhere (VOV World and so on), leave out the body and add `external: <url>` and `publisher: VOV World`. The card links out, and no page is generated.
 
+## Control panel (quantamly.com/admin)
+
+Posts can be written and edited in the browser at **https://quantamly.com/admin/**. Saving a post commits it straight to `main`. The *Build blog* GitHub Action (`.github/workflows/build-blog.yml`) then rebuilds `blog/` and the site redeploys, usually within 1–2 minutes.
+
+- **Sign in:** "Sign In Using Access Token", with a GitHub fine-grained token for `quantamly/quantamly.github.io` that has *Contents: Read and write* (create it at github.com → Settings → Developer settings → Fine-grained tokens). The token stays in that browser.
+- **Publish:** untick *Bản nháp* ("Draft") and save. New posts start as drafts.
+- **Images** uploaded in the panel go to `img/blog/uploads/`.
+- **After editing in the panel,** run `git pull` before working on this folder locally.
+- **New category, tag or series:** add it in `build_blog.py`, then run `python3 tools/make_cms_config.py` to refresh `admin/config.yml`.
+
 ## Build
 
 ```bash
