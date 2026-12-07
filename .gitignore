@@ -34,3 +34,8 @@ assets/
 !img/*.jpeg
 !img/*.png
 !img/*.webp
+
+# Blog images (covers, Facebook post images, infographics) must be deployed too
+!img/blog/
+!img/blog/**/
+!img/blog/**/*.jpg

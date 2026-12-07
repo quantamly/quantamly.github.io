@@ -1,0 +1,36 @@
+---
+title: "Tâm trạng của phụ nữ có phải chỉ là chuyện hormones?"
+title_en: "Is women's mood really just hormones?"
+date: 2026-10-20
+source: facebook
+draft: true
+tags: [phu-nu]
+summary: "Hôm nay là 20/10. Ngay từ chiều hôm qua, văn phòng nào cũng rộn ràng chuyện đặt hoa, đặt bánh, đặt nhà hàng cho các chị em."
+# TODO review: date is approximate; check facts/sources; check client details are anonymised
+photo: /img/blog/covers/tam-trang-phu-nu-va-hormones.jpg
+---
+Hôm nay là 20/10. Ngay từ chiều hôm qua, văn phòng nào cũng rộn ràng chuyện đặt hoa, đặt bánh, đặt nhà hàng cho các chị em. Nhưng cũng ở những văn phòng ấy, vào một ngày thường bất kỳ, khi một đồng nghiệp nữ có lỡ gắt lên, thì kiểu gì cũng có người trêu “Hôm nay đến ngày à?" Những tiếng cười gượng gạo vang lên rồi đâu lại vào đó.
+
+![Tâm trạng của phụ nữ có phải chỉ là chuyện hormones?](/img/blog/fb/tam-trang-phu-nu-va-hormones-1.jpg)
+
+Câu đùa ấy dựa trên một niềm tin rất phổ biến rằng não của phụ nữ hoạt động khác não của đàn ông, và đặc biệt là cảm xúc của các chị em thì lại bị chi phối bởi nội tiết tố. Khoa học não bộ đã bác bỏ niềm tin này khi vào năm 2021 nhóm nghiên cứu của nhà thần kinh học Lise Eliot tổng hợp 30 năm dữ liệu chụp não và kết luận rằng, 1) não bộ của nam giới trung bình có thể tích lớn hơn, và “lớn hơn” ở đây không đồng nghĩa với hiệu quả hơn khi ta cân nhắc cơ chế tinh dẻo thần kinh (neuroplasticity) và cắt tỉa liên kết thần kinh (pruning) diễn ra trong suốt quá trình trưởng thành giúp tối ưu các đường dẫn thần kinh (neural pathways), đi cùng với giảm thể tích và tăng hiệu quả của não bộ; 2) cấu trúc não bộ của hai giới chỉ khác nhau khoảng 1%; và 3) những kết luận theo hướng "não nữ giới xử lý cảm xúc khác não nam giới” lại không được lặp lại ở các nghiên cứu sau này. Bộ não con người không chia thành hai phiên bản “nam” và “nữ.”
+
+Kiểm chứng niềm tin “cảm xúc của phụ nữ bị chi phối bởi hormones” thì có nhiều lớp hơn. Một phân tích tổng hợp trên gần hai triệu người ở hơn 90 nước cho thấy phụ nữ có nguy cơ mắc trầm cảm cao gần gấp 2 lần nam giới, và khoảng cách này bắt đầu lộ ra từ năm 12 tuổi, rộng nhất ở tuổi 13 đến 15, vào giai đoạn dậy thì. Khác biệt về nội tiết tố có liên quan ở đây, nhưng không theo ta thường nghĩ.
+
+Nghiên cứu kinh điển của Schmidt và Rubinow ở Viện Sức khoẻ Tâm thần Hoa Kỳ (NIMH) vào năm 1998 thực hiện so sánh trên hai nhóm phụ nữ, một nhóm có hội chứng tiền kinh nguyệt (Pre Menstrual Syndrome) nặng và một nhóm không có. Cả hai nhóm đều được dùng thuốc tạm "tắt" buồng trứng, đưa estrogen và progesterone xuống mức rất thấp, và ở nhóm có PMS các triệu chứng gần như biến mất. Sau đó cả hai nhóm được bổ sung lại nội tiết để trở về mức sinh lý bình thường. Các triệu chứng cáu gắt, buồn rầu, lo âu quay trở lại với nhóm có PMS còn nhóm còn lại thì không có thay đổi về tâm trạng. Điểm đặc biệt ở đây là nồng độ estrogen, progesterone trong cơ thể của những phụ nữ trong nhóm có PMS vẫn nằm trong ngưỡng bình thường, không cao hay thấp. Cái khác vì thế không nằm ở nội tiết tố mà rất có thể nằm ở cách bộ não của một số phụ nữ tiếp nhận và xử lý sự lên xuống của nội tiết, được gọi là mức độ nhạy cảm khác biệt với nội tiết (differential hormone sensitivity). Phần lớn phụ nữ trải qua các thay đổi về nội tiết tố mà không trải qua nhiều xáo trộn về tâm trạng nhưng lại một số ít nhạy cảm hơn, dễ chao đảo hơn với những thay đổi về này.
+
+Hãy thử hình dung đời sống nội tiết của một người phụ nữ như một con đường có vài khúc cua gấp. Khúc cua đầu tiên là tuổi dậy thì khi bắt đầu kinh nguyệt. Khúc cua thứ hai lặp lại hằng tháng, 1 đến 2 tuần trước chu kỳ kinh. Phần lớn chị em sẽ chỉ thấy hơi mệt, dễ tủi thân nhưng khoảng 3,2% mắc PMS sẽ cảm thấy trầm buồn, cáu giận nặng tới mức ảnh hưởng tới sinh hoạt, công việc, và các mối quan hệ (dấu hiệu suy giảm chức năng), rồi lại gần như biến mất vài ngày sau khi có kinh. Khúc cua thứ ba là sau sinh. Biểu hiện buồn rầu, hay khóc trong vài ngày đầu khi sinh em bé (baby blues) là chuyện thường gặp và thường tự qua, còn trầm cảm sau sinh (Postpartum Depression Disorder, PDD) thì lại nghiêm trọng và dai dẳng hơn, gặp ở khoảng 1 trong 6 bà mẹ. Trong văn hoá Việt Nam, khúc cua này còn gấp hơn với tập tục kiêng cữ trong phòng kín và những câu như “ngày xưa bà/mẹ nuôi một lúc ba, bốn đứa có làm sao đâu". Khúc cua thứ tư là vào giai đoạn tiền mãn kinh, khi nguy cơ trầm cảm cao hơn khoảng 40% rồi thấp dần sau khi đã mãn kinh hẳn, khi nội tiết ổn định trở lại.
+
+Vậy nên câu đùa “đến ngày à” tưởng chừng như vô hại nhưng vô tình lại được dùng để gạt đi những gì người phụ nữ đang trải qua. Đến chính bản thân người phụ nữ khi tự nhủ rằng “chắc tại nội tiết thôi" cũng có thể bõ lỡ một đợt trầm cảm kéo dài hàng tháng trời mà không đi khám. Ngược lại thì với cùng một khúc cua, khi những người thân bên cạnh đã nắm rõ bản đồ, thì một người mẹ được chồng chia sẻ ca đêm, được mẹ đẻ, mẹ chồng đỡ đần vẫn có một giai đoạn nhẹ nhàng hơn nhiều so với một người phụ nữ phải một mình gồng gánh cả việc nhà, việc con, lẫn việc công ty chỉ bởi vì “đấy là việc của phụ nữ, ai mà chả phải như vậy.” Hormones có thể là mồi lửa nhưng hoàn cảnh sống và môi trường xung quanh mới quyết định đám cháy lan tới đâu.
+
+Nói như vậy không có nghĩa là phụ nữ yếu đuối hơn. Ở nhiều mặt, chị em còn có lợi thế hơn đàn ông khi đối diện với các khó khăn về tinh thần. Phụ nữ thường sẵn lòng tìm tới sự hỗ trợ chuyên môn hơn, gọi tên được cảm xúc của mình rõ hơn, và hay tìm tới người thân, bạn bè để chia sẻ khi gặp chuyện. Đó đều là những nền móng rất tốt cho việc hồi phục và chăm sóc sức khoẻ tinh thần. Thứ có thể được cải thiện nằm ở những người xung quanh, ở chính chúng ta, những người yêu thương và trân trọng các chị em, bằng cách hiểu hơn về những khúc cua kia mà không vô tình gạt đi bằng những câu đùa. Người chồng nhận ra vợ dạo này khác đi và hỏi han thay vì trách móc “sao dạo này khó tính thế”, người mẹ chồng hiểu rằng con dâu hay khóc sau sinh không phải vì “được nuông chiều quá, không chịu được khổ”, người sếp linh động lịch làm việc cho nhân viên đang ở tuổi tiền mãn kinh, và đồng nghiệp thì bớt đi một câu “đến ngày à?”
+
+Nếu bạn hay một người phụ nữ bên cạnh bạn nghi ngờ tâm trạng của mình dao động nhiều theo chu kỳ, hãy thử dùng một cuốn sổ nhỏ để tự theo dõi:
+
+1. Mỗi tối vào cùng một thời điểm, tự chấm điểm tâm trạng từ 1 đến 9, kèm vài chữ về điều nổi bật nhất trong ngày, điều gì vui, điều gì buồn
+2. Đánh dấu ngày bắt đầu có kinh
+3. Làm đều đặn ít nhất hai chu kỳ, kể cả những ngày thấy ổn
+4. Khi đã thấy quy luật, hãy lên kế hoạch đối phó với những ngày “khó” trước khi chúng tới: dồn việc nặng, cuộc nói chuyện quan trọng hay quyết định lớn sang tuần khác nếu có thể, ưu tiên ngủ sớm hơn mọi khi, giảm bớt rượu bia và cà phê, và báo trước với người nhà một câu đơn giản như “tuần sau là tuần khó của em, có gì mọi người thông cảm nhé”. Chỉ cần biết trước là cơn nóng sắp tới thì mình sẽ ít bị nó chi phối hơn
+5. Nếu đã tự điều chỉnh mà những ngày khó vẫn kéo dài, hoặc nặng tới mức ảnh hưởng tới công việc và các mối quan hệ, hãy mang cuốn sổ tới buổi gặp bác sĩ hoặc nhà tham vấn. Một cuốn sổ theo dõi tâm trạng trong hai tháng có rất nhiều dữ liệu quý báu hơn lời kể lại trong buổi
+
+Hoa 20/10 thì vài hôm là héo còn cuốn sổ tâm trạng này thì các chị em sẽ dùng được cả năm. Chúc các chị em một ngày 20/10 thật vui và an yên!
