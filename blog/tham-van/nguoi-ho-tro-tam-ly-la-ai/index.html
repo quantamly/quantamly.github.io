@@ -100,6 +100,23 @@
     <p class="disclaimer" data-vi="Bài viết mang tính giáo dục, không thay thế cho chẩn đoán hay điều trị chuyên môn. Nếu bạn hoặc người thân đang gặp nguy hiểm, hãy liên hệ ngay cơ sở y tế gần nhất." data-en="This article is for education and does not replace professional diagnosis or treatment. If you or someone close to you is in danger, contact your nearest medical facility right away.">Bài viết mang tính giáo dục, không thay thế cho chẩn đoán hay điều trị chuyên môn. Nếu bạn hoặc người thân đang gặp nguy hiểm, hãy liên hệ ngay cơ sở y tế gần nhất.</p>
   </div>
 </article>
+<section class="comments post-col" id="binh-luan" aria-labelledby="cm-h">
+  <h2 class="cm-title" data-vi="Bình luận" data-en="Comments">Bình luận</h2>
+  <p class="cm-note" data-vi="Bình luận được hiển thị công khai sau khi được duyệt. Vì sự riêng tư của bạn, đừng chia sẻ họ tên đầy đủ, số điện thoại hay chi tiết sức khoẻ có thể nhận ra bạn. Nếu bạn cần hỗ trợ riêng, hãy liên hệ trực tiếp với ThS. Quân." data-en="Comments are public once approved. For your privacy, please don’t share your full name, phone number or health details that could identify you. For personal support, contact Mr. Quân directly.">Bình luận được hiển thị công khai sau khi được duyệt. Vì sự riêng tư của bạn, đừng chia sẻ họ tên đầy đủ, số điện thoại hay chi tiết sức khoẻ có thể nhận ra bạn. Nếu bạn cần hỗ trợ riêng, hãy liên hệ trực tiếp với ThS. Quân.</p>
+  <div id="waline" class="cm-box"><p class="cm-loading" data-vi="Đang tải bình luận…" data-en="Loading comments…">Đang tải bình luận…</p></div>
+</section>
+<script type="module">
+const box = document.getElementById('waline');
+const go = async () => {
+  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'https://unpkg.com/@waline/client@v3/dist/waline.css'; document.head.append(css);
+  try { const { init } = await import('https://unpkg.com/@waline/client@v3/dist/waline.js'); box.textContent = ''; init({ el: box, ...{"serverURL": "https://quantamly-comments.vercel.app", "path": "/blog/tham-van/nguoi-ho-tro-tam-ly-la-ai/", "lang": "vi-VN", "meta": ["nick"], "requiredMeta": ["nick"], "login": "disable", "wordLimit": 0, "pageSize": 10, "noRss": true, "emoji": false, "search": false, "imageUploader": false, "reaction": false, "highlighter": false, "texRenderer": false, "noCopyright": true, "dark": false, "commentSorting": "oldest", "locale": {"nick": "Tên của bạn", "nickError": "Vui lòng điền tên (có thể là tên gọi hoặc biệt danh).", "placeholder": "Bạn nghĩ gì về bài viết này? Chia sẻ của bạn sẽ hiển thị sau khi được duyệt.", "submit": "Gửi bình luận", "sofa": "Chưa có bình luận nào. Bạn có thể là người đầu tiên chia sẻ.", "comment": "bình luận", "reply": "Trả lời", "cancelReply": "Huỷ trả lời", "preview": "Xem trước", "waiting": "Đang chờ duyệt", "anonymous": "Ẩn danh"}} }); }
+  catch (e) { box.innerHTML = '<p class="cm-loading">Không tải được phần bình luận. Vui lòng thử lại sau.</p>'; }
+};
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); go(); } }, { rootMargin: '600px 0px' });
+  io.observe(box);
+} else go();
+</script>
 <section class="sec related"><div class="wrap"><h2 class="blog-sub" data-vi="Bài liên quan" data-en="Related reading">Bài liên quan</h2><div class="post-grid"><article class="post-card" style="--cat:#2F4C68">
   <p class="meta"><a class="cat" href="/blog/tham-van/" data-vi="Hiểu về Tham vấn" data-en="Understanding Therapy">Hiểu về Tham vấn</a><span class="dot"></span><span data-vi="07/10/2026" data-en="Oct 7, 2026">07/10/2026</span></p>
   <h3><a href="/blog/tham-van/buoi-tham-van-dau-tien/" data-vi="Bạn có thể mong đợi gì từ buổi tham vấn tâm lý đầu tiên?" data-en="What to expect from your first counseling session">Bạn có thể mong đợi gì từ buổi tham vấn tâm lý đầu tiên?</a></h3>

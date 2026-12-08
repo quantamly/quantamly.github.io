@@ -670,3 +670,24 @@ a:hover .ttl{color:var(--cat)}
 @media(max-width:900px){.a-top{grid-template-columns:1fr}.a-side{border:0;padding:0}
  .a-steps,.a-four{grid-template-columns:1fr 1fr}.a-steps a{padding-bottom:22px}
  .a-head h1{font-size:38px}.a-lead .ttl{font-size:26px}.a-topic-h{flex-wrap:wrap}.a-quote blockquote{font-size:22px;padding:0 16px}}
+
+/* ===== post comments (Waline) */
+.comments{padding-bottom:72px;scroll-margin-top:90px}
+.comments .cm-title{font-weight:600;font-size:clamp(24px,2.4vw,28px);line-height:1.2;color:var(--green-deep);margin:0 0 8px;padding-top:40px;border-top:1px solid var(--line)}
+.comments .cm-note{font:400 14px/1.6 Inter,sans-serif;color:var(--muted);margin:0 0 22px}
+.cm-loading{font:400 14px/1.6 Inter,sans-serif;color:var(--muted)}
+.cm-box{
+  --waline-font-size:16px;--waline-theme-color:var(--green-mid);--waline-active-color:var(--green-deep);
+  --waline-color:var(--body);--waline-bg-color:var(--card);--waline-bg-color-light:var(--paper-alt);--waline-bg-color-hover:var(--paper-alt);
+  --waline-border-color:var(--line);--waline-disable-bg-color:var(--paper-alt);--waline-disable-color:var(--muted);
+  --waline-bq-color:var(--paper-alt);--waline-info-bg-color:var(--paper-alt);--waline-info-color:var(--muted);
+  --waline-badge-color:var(--gold);--waline-avatar-size:2.6rem;--waline-border:1px solid var(--line);
+  font-family:Inter,system-ui,sans-serif}
+.cm-box .wl-panel{border-radius:var(--r);margin:0 0 24px}
+.cm-box .wl-btn.primary{background:var(--green-deep);border-color:var(--green-deep);color:#fff}
+.cm-box .wl-btn.primary:hover{background:var(--green-mid);border-color:var(--green-mid)}
+.cm-box .wl-nick{font-weight:600;color:var(--ink)}
+.cm-box .wl-editor,.cm-box .wl-input{font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;color:var(--ink)}
+.cm-box .wl-sort,.cm-box .wl-text-number,.cm-box .wl-rss,.cm-box .wl-actions a.wl-action,.cm-box .wl-power{display:none}
+.cm-box .wl-meta-head{display:none}
+.cm-box .wl-count{font:600 15px/1.4 Inter,sans-serif;color:var(--muted)}

@@ -25,6 +25,10 @@ CONTENT = ROOT / "content" / "blog"
 OUT = ROOT / "blog"
 SITE = "https://quantamly.com"
 DRAFTS = "--drafts" in sys.argv
+# Comments (Waline, self-hosted on Vercel — see content/blog/README.md). Empty = comments off.
+COMMENTS_SERVER = "https://quantamly-comments.vercel.app"   # switch to https://comments.quantamly.com once its DNS is live
+for _a in sys.argv:                      # local preview of the form: --comments=https://…
+    if _a.startswith("--comments="): COMMENTS_SERVER = _a.split("=", 1)[1]
 
 # ----------------------------------------------------------------- taxonomy
 # Order = display order. Promote a tag to a category by adding it here and
@@ -554,6 +558,39 @@ def build_tag(key, posts):
             f'<section class="sec blog-body"><div class="wrap">{chips(posts, "")}{grid(mine)}</div></section>' + CTA)
     write(OUT / "tag" / key / "index.html", page(f"{vi} · Bài viết · ThS. Vũ Anh Quân", f"Bài viết dành cho {vi.lower()}.", f"/blog/tag/{key}/", body))
 
+WALINE = "https://unpkg.com/@waline/client@v3/dist/"
+
+def comments_html(p):
+    """Comment box under a post: name + comment only, no login. Loads Waline only when scrolled near."""
+    if not COMMENTS_SERVER:
+        return ""
+    cfg = dict(serverURL=COMMENTS_SERVER, path=p["url"], lang="vi-VN",
+               meta=["nick"], requiredMeta=["nick"], login="disable", wordLimit=0, pageSize=10, noRss=True,
+               emoji=False, search=False, imageUploader=False, reaction=False,
+               highlighter=False, texRenderer=False, noCopyright=True, dark=False, commentSorting="oldest",
+               locale=dict(nick="Tên của bạn", nickError="Vui lòng điền tên (có thể là tên gọi hoặc biệt danh).",
+                           placeholder="Bạn nghĩ gì về bài viết này? Chia sẻ của bạn sẽ hiển thị sau khi được duyệt.",
+                           submit="Gửi bình luận", sofa="Chưa có bình luận nào. Bạn có thể là người đầu tiên chia sẻ.",
+                           comment="bình luận", reply="Trả lời", cancelReply="Huỷ trả lời", preview="Xem trước",
+                           waiting="Đang chờ duyệt", anonymous="Ẩn danh"))
+    return f"""<section class="comments post-col" id="binh-luan" aria-labelledby="cm-h">
+  {bi('h2', 'Bình luận', 'Comments', 'cm-title')}
+  {bi('p', 'Bình luận được hiển thị công khai sau khi được duyệt. Vì sự riêng tư của bạn, đừng chia sẻ họ tên đầy đủ, số điện thoại hay chi tiết sức khoẻ có thể nhận ra bạn. Nếu bạn cần hỗ trợ riêng, hãy liên hệ trực tiếp với ThS. Quân.', 'Comments are public once approved. For your privacy, please don’t share your full name, phone number or health details that could identify you. For personal support, contact Mr. Quân directly.', 'cm-note')}
+  <div id="waline" class="cm-box"><p class="cm-loading" data-vi="Đang tải bình luận…" data-en="Loading comments…">Đang tải bình luận…</p></div>
+</section>
+<script type="module">
+const box = document.getElementById('waline');
+const go = async () => {{
+  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '{WALINE}waline.css'; document.head.append(css);
+  try {{ const {{ init }} = await import('{WALINE}waline.js'); box.textContent = ''; init({{ el: box, ...{json.dumps(cfg, ensure_ascii=False)} }}); }}
+  catch (e) {{ box.innerHTML = '<p class="cm-loading">Không tải được phần bình luận. Vui lòng thử lại sau.</p>'; }}
+}};
+if ('IntersectionObserver' in window) {{
+  const io = new IntersectionObserver(es => {{ if (es.some(e => e.isIntersecting)) {{ io.disconnect(); go(); }} }}, {{ rootMargin: '600px 0px' }});
+  io.observe(box);
+}} else go();
+</script>"""
+
 def build_post(p, posts):
     c = CATEGORIES[p["cat"]]
     vi_d, en_d = fmt_date(p["date"])
@@ -607,6 +644,7 @@ def build_post(p, posts):
     {bi('p', 'Bài viết mang tính giáo dục, không thay thế cho chẩn đoán hay điều trị chuyên môn. Nếu bạn hoặc người thân đang gặp nguy hiểm, hãy liên hệ ngay cơ sở y tế gần nhất.', 'This article is for education and does not replace professional diagnosis or treatment. If you or someone close to you is in danger, contact your nearest medical facility right away.', 'disclaimer')}
   </div>
 </article>
+{comments_html(p)}
 {rel_html}
 {CTA}"""
     write(OUT / p["cat"] / p["slug"] / "index.html",

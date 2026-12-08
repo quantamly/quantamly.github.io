@@ -45,6 +45,29 @@ The scheduled Facebook import can't download images itself, so it queues them in
 
 Cover photos are tinted in the post's topic colour (one SVG duotone filter per category in `build_blog.py`); hovering shows the true colours.
 
+## Comments (Waline)
+
+Readers can leave a comment (name + text, no login) under every post. The comments are stored by **Waline**, which runs on your own Vercel account, and nothing shows until you approve it. Comments stay switched off until `COMMENTS_SERVER` in `build_blog.py` holds the server address.
+
+**One-time setup (about 15 minutes):**
+1. Sign in at vercel.com with your GitHub account. Open the Waline template: https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fwalinejs%2Fwaline%2Ftree%2Fmain%2Fexample. Name the project (e.g. `quantamly-comments`) and click **Create**.
+2. In the project: **Storage → Create Database → Neon** (free). When it's ready, open Neon's **SQL Editor**, paste the contents of https://github.com/walinejs/waline/blob/main/assets/waline.pgsql and click **Run**.
+3. In **Settings → Environment Variables**, add:
+   - `COMMENT_AUDIT` = `true` (every comment waits for your approval)
+   - `SECURE_DOMAINS` = `quantamly.com,comments.quantamly.com`
+   - `SITE_NAME` = `ThS. Vũ Anh Quân`
+   - `SITE_URL` = `https://quantamly.com`
+   - `DISABLE_USERAGENT` = `true`
+   - `DISABLE_REGION` = `true`
+   - `SERVER_URL` = `https://comments.quantamly.com`
+4. **Settings → Domains:** add `comments.quantamly.com`. At your domain registrar, add a `CNAME` record `comments` → `cname.vercel-dns.com`.
+5. **Deployments → Redeploy.** Then open https://comments.quantamly.com/ui/register and create your account right away. **The first account becomes the admin.**
+6. Set `COMMENTS_SERVER = "https://comments.quantamly.com"` in `build_blog.py`, rebuild and push.
+
+**Approving comments:** https://quantamly-comments.vercel.app/ui (log in with the admin account) lists new comments. Approve, reply or delete them there.
+
+**Current status (Dec 2026):** the server runs at `https://quantamly-comments.vercel.app` (Vercel project `quantamly-comments`, Neon database `quantamly-comments-db`, Singapore). Once the GoDaddy CNAME `comments` → `7e57e230650a6383.vercel-dns-017.com` is live, switch `COMMENTS_SERVER` to `https://comments.quantamly.com`. Then add `SERVER_URL=https://comments.quantamly.com` in Vercel and redeploy.
+
 ## Build
 
 ```bash
