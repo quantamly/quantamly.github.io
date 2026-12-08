@@ -123,7 +123,7 @@
   .appr-grid{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
   .appr-head{max-width:none}
   .appr-head .lead{max-width:none}
-  .appr-head .h2{max-width:860px}
+  .appr-head .h2{max-width:none}
   .diagram-center{display:flex;justify-content:center;margin:48px 0 4px}
   .diagram-wrap{display:flex;justify-content:center}
   .diagram{position:relative;width:460px;height:460px;border-radius:50%;background:#E7F0EA;border:1px solid rgba(16,66,46,.10)}
@@ -142,7 +142,7 @@
   .mod-intro{font:400 15px/1.6 Inter,sans-serif;color:var(--body);margin:24px 0 0}
   .modality{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
   /* Approach: philosophy pillars + modalities (click-to-expand) */
-  .appr-sub{font:italic 500 21px/1.32 Platypi,Georgia,serif;color:var(--gold);margin:54px 0 20px;max-width:820px}
+  .appr-sub{font:italic 500 21px/1.32 Platypi,Georgia,serif;color:var(--gold);margin:54px 0 20px;max-width:none}
   .acc-grid{display:grid;gap:14px;align-items:start}
   .acc-2col{grid-template-columns:1fr 1fr}
   .acc-4col{grid-template-columns:repeat(4,1fr);align-items:start;margin-top:16px}
