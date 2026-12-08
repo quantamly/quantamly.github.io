@@ -69,7 +69,7 @@ backend:
   name: github
   repo: quantamly/quantamly.github.io
   branch: main
-  auth_methods: [token]
+  base_url: https://quantamly-cms-auth.vercel.app
   commit_messages:
     create: "Blog: add {{{{collection}}}} “{{{{slug}}}}”"
     update: "Blog: edit {{{{collection}}}} “{{{{slug}}}}”"

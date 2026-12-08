@@ -33,7 +33,7 @@ For a piece published elsewhere (VOV World and so on), leave out the body and ad
 
 Posts can be written and edited in the browser at **https://quantamly.com/admin/**. Saving a post commits it straight to `main`. The *Build blog* GitHub Action (`.github/workflows/build-blog.yml`) then rebuilds `blog/` and the site redeploys, usually within 1–2 minutes.
 
-- **Sign in:** "Sign In Using Access Token", with a GitHub fine-grained token for `quantamly/quantamly.github.io` that has *Contents: Read and write* (create it at github.com → Settings → Developer settings → Fine-grained tokens). The token stays in that browser.
+- **Sign in:** click **Sign In with GitHub** and approve on GitHub (one time per browser). The GitHub sign-in runs through a small helper on Vercel, project `quantamly-cms-auth` (code in `cms-auth/`), using the GitHub OAuth App "quantamly.com – Quản lý bài viết". If the client secret is ever regenerated, paste the new one into that Vercel project as `OAUTH_CLIENT_SECRET` and redeploy. A fine-grained access token still works as a fallback.
 - **Publish:** untick *Bản nháp* ("Draft") and save. New posts start as drafts.
 - **Images** uploaded in the panel go to `img/blog/uploads/`.
 - **After editing in the panel,** run `git pull` before working on this folder locally.
