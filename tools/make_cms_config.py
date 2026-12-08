@@ -20,7 +20,7 @@ def opts(d):
 
 FIELDS = f'''      - {{ name: title, label: "Tiêu đề", widget: string }}
       - {{ name: title_en, label: "Title (English)", widget: string, required: false, hint: "Không bắt buộc — hiện khi bấm EN." }}
-      - {{ name: date, label: "Ngày đăng", widget: datetime, type: date }}
+      - {{ name: date, label: "Ngày đăng", widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, picker_utc: true }}
       - {{ name: draft, label: "Bản nháp (chưa đăng)", widget: boolean, default: true, hint: "Bỏ tick để đăng bài lên trang. Khoảng 1–2 phút sau khi lưu, bài sẽ hiện trên quantamly.com/blog/." }}
       - {{ name: summary, label: "Tóm tắt", widget: text, hint: "1–2 câu, dùng cho thẻ bài và mô tả Google." }}
       - {{ name: summary_en, label: "Summary (English)", widget: text, required: false }}
@@ -55,8 +55,10 @@ COLLECTIONS = "\n".join(f'''  - name: {k}
     create: true
     extension: md
     format: yaml-frontmatter
-    summary: "{{{{title}}}}"
-    sortable_fields: [date, title]
+    summary: "{{{{date | date('DD/MM/YYYY')}}}}  ·  {{{{title}}}}{{{{draft | ternary(' — (nháp)', '')}}}}"
+    sortable_fields:
+      fields: [date, title]
+      default: {{ field: date, direction: descending }}
     fields:
 {FIELDS}''' for k, c in B.CATEGORIES.items())
 
