@@ -561,7 +561,7 @@ def build_post(p, posts):
                 "original": ("Bài viết gốc", "Original article")}.get(p.get("source"), None)
     meta_bits = [bi("span", vi_d, en_d), bi("span", f"{p['minutes']} phút đọc", f"{p['minutes']} min read")]
     if src_note: meta_bits.append(bi("span", *src_note))
-    tags = "".join(f'<a href="/blog/tag/{t}/" class="tag" data-vi="{TAGS[t][0]}" data-en="{TAGS[t][1]}">{TAGS[t][0]}</a>' for t in p["tags"])
+    tags = "".join(f'<a href="/blog/tag/{t}/" class="post-tag" data-vi="{TAGS[t][0]}" data-en="{TAGS[t][1]}">{TAGS[t][0]}</a>' for t in p["tags"])
     series_box = ""
     if p.get("series") in SERIES:
         sp = sorted([q for q in posts if q.get("series") == p["series"] and not q["external"]], key=lambda q: int(q.get("series_order") or 0))

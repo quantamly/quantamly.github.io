@@ -510,9 +510,9 @@
 .prose hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
 .post-foot{padding-bottom:72px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
-.tag{font:500 13px/1 Inter,sans-serif;color:var(--body);border:1px solid var(--line);border-radius:999px;padding:7px 12px}
-.tag::before{content:"#";color:var(--gold);margin-right:2px}
-.tag:hover{border-color:var(--cat);color:var(--cat)}
+.post-tag{font:500 13px/1 Inter,sans-serif;color:var(--body);border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+.post-tag::before{content:"#";color:var(--gold);margin-right:2px}
+.post-tag:hover{border-color:var(--cat);color:var(--cat)}
 .series-box{background:var(--paper-alt);border-radius:var(--r);padding:22px 26px;margin:0 0 30px}
 .series-box .eyebrow{margin:0 0 10px}
 .series-box ol{margin:0;padding-left:1.2em;font:400 15px/1.6 Inter,sans-serif;color:var(--body)}
