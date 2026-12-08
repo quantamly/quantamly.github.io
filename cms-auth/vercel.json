@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/auth", "destination": "/api/auth" },
+    { "source": "/callback", "destination": "/api/callback" }
+  ],
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+}
