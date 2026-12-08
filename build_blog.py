@@ -381,10 +381,9 @@ def grid(posts):
 
 CTA = f"""<section class="blog-cta">
   <div class="wrap">
-    {bi('p', 'Cần trao đổi trực tiếp?', 'Want to talk it through?', 'eyebrow')}
-    {bi('h2', 'Bài viết chỉ là điểm bắt đầu.', 'An article is only a starting point.', 'h2')}
-    {bi('p', 'Nếu bạn nhận ra mình hoặc người thân trong những điều trên, một buổi tham vấn có thể giúp làm rõ bước tiếp theo.', 'If you recognise yourself or someone close in these pages, a counseling session can help clarify the next step.', 'lead')}
-    <a class="btn-cta" href="/index.html#contact" data-vi="Đặt lịch tham vấn" data-en="Book a session">Đặt lịch tham vấn</a>
+    {bi('h2', 'Nếu bạn muốn trò chuyện thêm', 'If you’d like to talk', 'h2')}
+    {bi('p', 'Có những điều đọc thôi là chưa đủ, mà cần người có chuyên môn hỗ trợ để áp dụng hiệu quả với chính bạn. Khi nào bạn thấy cần, bạn có thể liên hệ với ThS. Quân.', 'Some things take more than reading: they need a professional’s support to work for you. Whenever you feel ready, you can reach out to Mr. Quân.', 'lead')}
+    <a class="btn-cta" href="/index.html#contact" data-vi="Liên hệ" data-en="Get in touch">Liên hệ</a>
   </div>
 </section>"""
 
