@@ -467,9 +467,9 @@ def hub_cover(p, eager=False):
     c = CATEGORIES[p["cat"]]; st = f'--cat:{c["color"]}'
     img = p.get("photo") or p.get("cover")
     if not img:
-        return f'<div class="cv mo" style="{st}">{MOTIF[p["cat"]]}</div>'
+        return f'<div class="post-cv mo" style="{st}">{MOTIF[p["cat"]]}</div>'
     ld = "" if eager else ' loading="lazy"'
-    return (f'<div class="cv br-ph" style="{st}"><img class="raw" src="{img}" alt=""{ld}>'
+    return (f'<div class="post-cv br-ph" style="{st}"><img class="raw" src="{img}" alt=""{ld}>'
             f'<img class="tint" src="{img}" alt=""{ld} style="filter:url(#duo-{p["cat"]})">{bi("span", c["vi"], c["en"], "pill")}</div>')
 
 def meta_line(p):
