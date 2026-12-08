@@ -65,7 +65,7 @@
   .hero-quote::before{content:"\201C";position:absolute;top:8px;left:-2px;font-family:'Cormorant Garamond',Georgia,serif;
     font-weight:600;font-size:74px;line-height:1;color:rgba(176,201,184,.32)}
   .hero h1{font:600 62px/1.08 Platypi,Georgia,serif;letter-spacing:-.015em;margin:0 0 26px;max-width:900px;color:var(--paper)}
-  .hero h1 .accent{color:var(--gold-accent)}
+  .hero h1 .accent{color:var(--gold-accent);display:block}
   .hero .tag{font:400 18px/1.7 Inter,sans-serif;color:rgba(234,241,235,.82);margin:0 0 36px;max-width:620px}
   .cta-row{display:flex;gap:14px;flex-wrap:wrap}
   .btn{font:600 15px/1 Inter,sans-serif;padding:15px 28px;border-radius:999px;display:inline-block;transition:opacity .18s}
@@ -326,7 +326,7 @@
   }
   @media(max-width:680px){
     .sec{padding:64px 0}
-    .hero h1{font-size:38px}
+    .hero h1{font-size:min(38px,calc((100vw - 48px)*.098))}
     .contact h2{font-size:34px}
     .nav-links{position:absolute;top:64px;left:0;right:0;background:var(--paper);flex-direction:column;
       align-items:flex-start;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--line);display:none}
