@@ -529,10 +529,9 @@
 .related .blog-sub{margin-top:0}
 
 /* CTA + home strip */
-.blog-cta{background:var(--green-deep);padding:80px 0;text-align:center}
-.blog-cta .eyebrow{color:var(--gold-hero)}
-.blog-cta .h2{color:#fff}
-.blog-cta .lead{color:rgba(234,241,235,.78);margin:0 auto 30px}
+.blog-cta{background:var(--green-deep);padding:64px 0 72px;text-align:center}
+.blog-cta .h2{color:#fff;font-size:clamp(24px,2.6vw,30px);margin-bottom:12px}
+.blog-cta .lead{color:rgba(234,241,235,.78);max-width:600px;margin:0 auto 28px;font-size:16px}
 .btn-cta{display:inline-block;background:var(--gold-accent);color:var(--green-deep);font:600 15px/1 Inter,sans-serif;padding:15px 26px;border-radius:var(--r);transition:background .15s}
 .btn-cta:hover{background:var(--peach)}
 .home-blog{border-top:1px solid var(--line-soft)}
@@ -557,7 +556,7 @@
   .prose{font-size:17px}
   .prose h2{font-size:24px}
   .home-blog-head{flex-direction:column;align-items:flex-start}
-  .blog-cta{padding:64px 0}
+  .blog-cta{padding:48px 0 56px}
 }
 
 /* ================================================================ blog hub · magazine layout (A5)
