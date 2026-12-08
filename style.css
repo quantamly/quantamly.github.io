@@ -445,7 +445,7 @@
 .nav-drop>.subm::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
 .nav-drop:focus-within>.subm{display:flex}
 .blog-head{padding:84px 0 40px;border-bottom:1px solid var(--line-soft)}
-.blog-head .lead{max-width:760px;margin:0}
+.blog-head .lead{max-width:none;margin:0}
 .blog-title{font-size:46px;margin:0 0 16px}
 .blog-head.cat-band{background:var(--cat);background:color-mix(in srgb,var(--cat) 80%,#000);border-bottom:0}
 .cat-band .eyebrow{color:rgba(255,255,255,.72)}
@@ -574,7 +574,7 @@
 a:hover .ttl{color:var(--cat)}
 .a-head{padding:56px 0 28px;border-bottom:1px solid var(--line-soft)}
 .a-head h1{font:600 52px/1.05 Platypi,Georgia,serif;color:var(--green);letter-spacing:-.02em;margin:0 0 12px}
-.a-head .lead{margin:0;max-width:760px}
+.a-head .lead{margin:0;max-width:none}
 .a-chips{padding-top:28px}.a-chips .chips{margin-bottom:8px}
 .a-top{display:grid;grid-template-columns:1.55fr 1fr;gap:36px;padding:40px 0 56px}
 .a-top.solo{grid-template-columns:1fr;max-width:900px}
