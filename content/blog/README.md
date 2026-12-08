@@ -39,6 +39,12 @@ Posts can be written and edited in the browser at **https://quantamly.com/admin/
 - **After editing in the panel,** run `git pull` before working on this folder locally.
 - **New category, tag or series:** add it in `build_blog.py`, then run `python3 tools/make_cms_config.py` to refresh `admin/config.yml`.
 
+## Images from the weekly import
+
+The scheduled Facebook import can't download images itself, so it queues them in `img/blog/_incoming.json` (format in `tools/fetch_images.py`). On the next push, the *Build blog* Action downloads each one to its `path` (JPEG, max 1600 px), writes cover credits into `img/blog/covers/SOURCES.json`, and empties the queue. Failed downloads stay queued with an `error` note.
+
+Cover photos are tinted in the post's topic colour (one SVG duotone filter per category in `build_blog.py`); hovering shows the true colours.
+
 ## Build
 
 ```bash

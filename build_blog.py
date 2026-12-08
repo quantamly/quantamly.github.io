@@ -430,15 +430,21 @@ MOTIF = {
                   f'<circle cx="88" cy="46" r="13" fill="none" stroke="currentColor" stroke-width="5"/><path d="M68 98a20 22 0 0 1 40 0" fill="none" stroke="currentColor" stroke-width="5"/>'
                   f'<circle cx="60" cy="66" r="6" fill="{P}"/>'),
 }
-# Light brand wash: keep ~70% of the real photo (slightly muted), blend in ~30% of a soft green/paper duotone.
+# Brand wash on cover photos, tinted per topic: ~70% real photo (slightly muted) + ~30% duotone
+# running from a lightened version of the topic colour (shadows) to paper (highlights).
+def _duo(fid, hexcol):
+    r, g, b = (int(hexcol[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    lo = [round(v + (1 - v) * 0.15, 3) for v in (r, g, b)]
+    return (f'<filter id="{fid}" color-interpolation-filters="sRGB">'
+            '<feColorMatrix in="SourceGraphic" type="saturate" values="0.75" result="soft"/>'
+            '<feColorMatrix in="SourceGraphic" type="saturate" values="0" result="g"/>'
+            f'<feComponentTransfer in="g" result="duo"><feFuncR type="table" tableValues="{lo[0]} 0.961"/>'
+            f'<feFuncG type="table" tableValues="{lo[1]} 0.945"/><feFuncB type="table" tableValues="{lo[2]} 0.910"/></feComponentTransfer>'
+            '<feComposite in="soft" in2="duo" operator="arithmetic" k1="0" k2="0.7" k3="0.3" k4="0"/></filter>')
 
-# Light brand wash on cover photos: ~70% real photo (slightly muted) + ~30% green/paper duotone.
-DUO_FILTER = ('<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="brandduo" color-interpolation-filters="sRGB">'
-              '<feColorMatrix in="SourceGraphic" type="saturate" values="0.75" result="soft"/>'
-              '<feColorMatrix in="SourceGraphic" type="saturate" values="0" result="g"/>'
-              '<feComponentTransfer in="g" result="duo"><feFuncR type="table" tableValues="0.30 0.961"/>'
-              '<feFuncG type="table" tableValues="0.42 0.945"/><feFuncB type="table" tableValues="0.35 0.910"/></feComponentTransfer>'
-              '<feComposite in="soft" in2="duo" operator="arithmetic" k1="0" k2="0.7" k3="0.3" k4="0"/></filter></svg>')
+DUO_FILTER = ('<svg width="0" height="0" style="position:absolute" aria-hidden="true">'
+              + _duo("brandduo", "#2E6A4C")
+              + "".join(_duo(f"duo-{k}", c["color"]) for k, c in CATEGORIES.items()) + '</svg>')
 
 HUB_JS = """<script>
 (()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.closest('.a-topic').classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -15% 0px'});
@@ -461,7 +467,7 @@ def hub_cover(p, eager=False):
         return f'<div class="cv mo" style="{st}">{MOTIF[p["cat"]]}</div>'
     ld = "" if eager else ' loading="lazy"'
     return (f'<div class="cv br-ph" style="{st}"><img class="raw" src="{img}" alt=""{ld}>'
-            f'<img class="tint" src="{img}" alt=""{ld}>{bi("span", c["vi"], c["en"], "pill")}</div>')
+            f'<img class="tint" src="{img}" alt=""{ld} style="filter:url(#duo-{p['cat']})">{bi("span", c["vi"], c["en"], "pill")}</div>')
 
 def meta_line(p):
     vi_d, en_d = fmt_date(p["date"])

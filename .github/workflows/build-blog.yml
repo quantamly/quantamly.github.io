@@ -1,5 +1,6 @@
 # Rebuilds the blog whenever a post changes on main (e.g. saved from quantamly.com/admin/),
-# commits the generated pages, then asks GitHub Pages to redeploy.
+# downloads any images queued in img/blog/_incoming.json, commits the generated pages,
+# then asks GitHub Pages to redeploy.
 name: Build blog
 
 on:
@@ -25,13 +26,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Download queued images (img/blog/_incoming.json)
+        run: |
+          pip install --quiet pillow
+          python3 tools/fetch_images.py
+
       - name: Build (drafts excluded)
         run: python3 build_blog.py
 
       - name: Commit generated pages
         id: commit
         run: |
-          git add -A blog sitemap.xml ./*.html
+          git add -A blog sitemap.xml ./*.html img/blog
           if git diff --cached --quiet; then
             echo "Nothing to rebuild."
             echo "changed=false" >> "$GITHUB_OUTPUT"
