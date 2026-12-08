@@ -64,9 +64,9 @@ Readers can leave a comment (name + text, no login) under every post. The commen
 5. **Deployments → Redeploy.** Then open https://comments.quantamly.com/ui/register and create your account right away. **The first account becomes the admin.**
 6. Set `COMMENTS_SERVER = "https://comments.quantamly.com"` in `build_blog.py`, rebuild and push.
 
-**Approving comments:** https://quantamly-comments.vercel.app/ui (log in with the admin account) lists new comments. Approve, reply or delete them there.
+**Approving comments:** https://comments.quantamly.com/ui (log in with the admin account) lists new comments. Approve, reply or delete them there.
 
-**Current status (Dec 2026):** the server runs at `https://quantamly-comments.vercel.app` (Vercel project `quantamly-comments`, Neon database `quantamly-comments-db`, Singapore). Once the GoDaddy CNAME `comments` → `7e57e230650a6383.vercel-dns-017.com` is live, switch `COMMENTS_SERVER` to `https://comments.quantamly.com`. Then add `SERVER_URL=https://comments.quantamly.com` in Vercel and redeploy.
+**Setup:** the server is the Vercel project `quantamly-comments` (Neon database `quantamly-comments-db`, Singapore). It is served at `https://comments.quantamly.com` through a GoDaddy CNAME `comments` → `7e57e230650a6383.vercel-dns-017.com`; `quantamly-comments.vercel.app` also still works.
 
 ## Build
 

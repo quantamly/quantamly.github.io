@@ -26,7 +26,7 @@ OUT = ROOT / "blog"
 SITE = "https://quantamly.com"
 DRAFTS = "--drafts" in sys.argv
 # Comments (Waline, self-hosted on Vercel — see content/blog/README.md). Empty = comments off.
-COMMENTS_SERVER = "https://quantamly-comments.vercel.app"   # switch to https://comments.quantamly.com once its DNS is live
+COMMENTS_SERVER = "https://comments.quantamly.com"
 for _a in sys.argv:                      # local preview of the form: --comments=https://…
     if _a.startswith("--comments="): COMMENTS_SERVER = _a.split("=", 1)[1]
 
