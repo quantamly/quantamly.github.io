@@ -466,7 +466,7 @@ def hub_cover(p, eager=False):
         return f'<div class="cv mo" style="{st}">{MOTIF[p["cat"]]}</div>'
     ld = "" if eager else ' loading="lazy"'
     return (f'<div class="cv br-ph" style="{st}"><img class="raw" src="{img}" alt=""{ld}>'
-            f'<img class="tint" src="{img}" alt=""{ld} style="filter:url(#duo-{p['cat']})">{bi("span", c["vi"], c["en"], "pill")}</div>')
+            f'<img class="tint" src="{img}" alt=""{ld} style="filter:url(#duo-{p["cat"]})">{bi("span", c["vi"], c["en"], "pill")}</div>')
 
 def meta_line(p):
     vi_d, en_d = fmt_date(p["date"])
@@ -496,8 +496,8 @@ def build_hub(posts):
     by_slug = {p["slug"]: p for p in internal}
     parts = [DUO_FILTER, f"""<section class="a-head"><div class="wrap">
   {bi('p', 'Bài viết', 'Articles', 'eyebrow')}
-  {bi('h1', 'Viết về sức khỏe tinh thần', 'Writing on mental health')}
-  {bi('p', 'Kiến thức tâm lý dễ hiểu, có cơ sở khoa học — từ phòng tham vấn và các buổi chia sẻ của ThS. Quân.', "Plain-language, evidence-based psychology — from Mr. Quan's counseling room and talks.", 'lead')}
+  {bi('h1', 'Sức khoẻ tinh thần 101', 'Mental Health 101')}
+  {bi('p', 'Những kiến thức tâm lý và khoa học não bộ, có cơ sở khoa học, được sắp xếp theo những nhóm chủ đề thiết thực — dựa trên kinh nghiệm từ phòng tham vấn, các buổi chia sẻ cộng đồng, và các thông tin do ThS. Quân tổng hợp từ các nghiên cứu thực chứng về sức khoẻ tinh thần.', 'Psychology and brain science, grounded in evidence and organised into practical topics — drawn from the counseling room, community talks, and findings Mr. Quân has gathered from empirical research on mental health.', 'lead')}
 </div></section>
 <div class="wrap a-chips">{chips(posts)}</div>"""]
     if internal:
