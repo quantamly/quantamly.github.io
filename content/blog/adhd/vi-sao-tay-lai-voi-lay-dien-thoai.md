@@ -7,6 +7,22 @@ tags: [noi-lam-viec]
 summary: "Không phải vì bạn lười, cũng không hẳn vì bạn “nghiện” điện thoại, mà là vì não vừa rơi khỏi việc."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/vi-sao-tay-lai-voi-lay-dien-thoai.jpg
+body_en: |-
+  It's not because you're lazy, and not exactly because you're "addicted" to your phone, but because your brain has just dropped off the task.
+
+  ![Why does your hand reach for the phone halfway through a task?](/img/blog/fb/vi-sao-tay-lai-voi-lay-dien-thoai-1.jpg)
+
+  When you're doing something with slow feedback — it seems never-ending, with no sign that you're on the right track — the brain starts to lose its rhythm. At that point, the phone appears as an all-too-"reasonable" option: one tap and you get instant feedback, new images, new information, new sensations. Doom scrolling is fast, cheap, instant dopamine.
+
+  In ADHD, the brain's own dopamine is often lower, so it needs more stimulation to reach the same threshold as others. The brain needs clearer, earlier signals to stay with a task. When feedback comes too late, the brain sees no reason to continue and automatically looks for a more competitive source of stimulation.
+
+  Many people think they can only get things done when the deadline is breathing down their neck, when stress forces them. But that's not a sustainable strategy. Stress and a sense of urgency only "wake up" the brain temporarily, at the cost of exhaustion and avoidance later.
+
+  The problem isn't that you lack motivation, but that your current workflow can't compete with fast dopamine. When the brain doesn't get a signal of progress early enough, it withdraws from the task halfway.
+
+  Very small details that create immediate feedback while you work — like seeing an item ticked off, seeing what you've written saved, or knowing clearly that you've just finished a specific section — are sometimes enough to keep the brain there longer. Not because of a big reward, but because the brain recognises: I'm moving forward.
+
+  You can learn more about this principle in the new post on the RevoMind page.
 ---
 Không phải vì bạn lười, cũng không hẳn vì bạn “nghiện” điện thoại, mà là vì não vừa rơi khỏi việc.
 

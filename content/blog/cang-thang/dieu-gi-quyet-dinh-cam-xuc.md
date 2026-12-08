@@ -7,6 +7,45 @@ summary: "Cùng một bài đăng Facebook, bốn người bạn có bốn cảm
 summary_en: "Four friends see the same Facebook post and feel four different things. Albert Ellis's ABC model explains why, and suggests four steps to regain your calm."
 # REVIEW: confirm date (approximate, from Facebook)
 photo: /img/blog/covers/dieu-gi-quyet-dinh-cam-xuc.jpg
+body_en: |-
+  A group of high-school friends, all now in their thirties, have gone their separate ways. One evening, lying in bed scrolling Facebook, they all see the same post from a former classmate: a photo of a newly built house, news that their child just got into a gifted school, and the whole family beaming in a square somewhere in Europe.
+
+  ![What decides how you feel?](/img/blog/fb/dieu-gi-quyet-dinh-cam-xuc-1.jpg)
+
+  The first friend gets annoyed after seeing it and mutters: "Just showing off. They're probably not that happy, drowning in bank loans more like." The second quietly turns off the screen, lies with an arm over their forehead and sighs: "Everyone my age is successful now, and I'm still lagging behind." No wonder this one tosses and turns and can't fall asleep.
+
+  The same post, but two different ways of thinking lead to two different feelings: one annoyed, the other hurt.
+
+  ## Albert Ellis's ABC model
+
+  Psychologist Albert Ellis, the founder of Rational Emotive Behavior Therapy (REBT), often considered the first form of cognitive behavioural therapy, argued that people don't suffer because of events themselves, but because of how they view those events.
+
+  His ABC model breaks down the example above like this:
+
+  - **A (Activating event):** both see a friend sharing a fulfilling life on Facebook.
+  - **B (Belief):** how each person interprets the event in their own head.
+  - **C (Consequence):** the emotion they end up with.
+
+  "They're just showing off, what's so great about it" leads to irritation. "I'm falling behind, I'm not as good as anyone" leads to feeling inferior. It's B, not A, that determines C.
+
+  ## "Rational" means staying close to reality
+
+  A third friend sees the same post but nods confidently: "I'll be there soon too, even better, in fact." With an optimistic view tinged with a bit of fantasy, this person feels instantly uplifted. This is a kind of "toxic positivity": it lifts the ego, but draws an unrealistic gap between oneself and the world around.
+
+  The word "rational" in REBT sits exactly here: whether the story we tell ourselves stays close to reality, and whether it balances the positive and the negative. Neither blowing things out of proportion and putting yourself down, nor exaggerating your own abilities and brushing the event aside.
+
+  A fourth friend sees the same post, just smiles and thinks: "Everyone has their own circumstances. I'm happy for them, and I'll keep taking care of my own things." Neither happy nor sad, no drama, just gently letting go. That is the balance between belief and emotion that Ellis hoped we would aim for.
+
+  Ellis's core idea, that irrational beliefs are what cause suffering, together with Aaron Beck's Cognitive Therapy, laid the foundations for Cognitive Behavioural Therapy (CBT). It is one of the most researched psychological therapies, with the clearest evidence of effectiveness for anxiety disorders and depression.
+
+  ## Four steps when you meet an uncomfortable emotion
+
+  1. Take 3 deep, even breaths: in through the nose, out through the mouth, very slowly.
+  2. Ask yourself: what am I telling myself about what just happened that makes me feel this bad?
+  3. Then ask: does that view stick to the real evidence, and does it help me handle the emotion or improve the situation?
+  4. Try retelling the story in a more balanced and realistic way. How would a friend you admire for their calm and clear thinking see this?
+
+  These are also the questions Quân often explores with clients in counselling. With an integrative approach, Quân combines methods such as CT, CBT, MBCT, ACT, SFBT, BA… depending on each person's needs and issues. You can read more about [the approach](/approach.html) and [the services](/services.html) for individuals, groups and organisations.
 ---
 Một hội bạn cấp ba, năm nay đều đã ngoài 30, giờ mỗi người một ngả. Tối nằm lướt Facebook, cả hội cùng thấy bài đăng của một người bạn cùng lớp: ảnh căn nhà mới xây xong, kèm tin con vừa đỗ trường chuyên, cả nhà cười tươi rói ở một quảng trường bên châu Âu.
 

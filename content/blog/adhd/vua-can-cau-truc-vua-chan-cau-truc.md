@@ -6,6 +6,26 @@ source: facebook
 summary: "Có những khách hàng nói với Quân rằng họ vừa cần cấu trúc, vừa chán cấu trúc. Có khung thì dễ thở hơn, nhưng nếu khung quá cứng thì lại thấy ngột ngạt."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/vua-can-cau-truc-vua-chan-cau-truc.jpg
+body_en: |-
+  Some clients tell Quân that they both need structure and get bored of structure.
+
+  ![Needing structure, and getting bored of it](/img/blog/fb/vua-can-cau-truc-vua-chan-cau-truc-1.jpg)
+
+  Having a framework makes it easier to breathe, but if the framework is too rigid, it feels suffocating.
+
+  Some people both seek stimulation and are easily overloaded.
+
+  They always need something new so they don't get bored, but the moment things get too noisy, too bright or too full of signals, the brain "shuts down".
+
+  And they have a constant feeling: they don't really "fit" ADHD alone, but they don't match the familiar images of autism either.
+
+  When ADHD and autism spectrum disorder (ASD) are both present, lived experience often sits in overlapping zones like those described above — different enough to feel out of place, complex enough to be hard to name, and vague enough to be easily misunderstood.
+
+  Placing these experiences within a neurodevelopmental framework isn't about simplifying the issue, but about understanding its real complexity, and from there finding support that better suits a brain that works in its own very particular way.
+
+  Understand correctly to support correctly, because no two brains are alike.
+
+  Image: Wassily Kandinsky (1923) - Composition VIII
 ---
 Có những khách hàng nói với Quân rằng họ vừa cần cấu trúc, vừa chán cấu trúc.
 

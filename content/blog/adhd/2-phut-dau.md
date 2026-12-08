@@ -9,6 +9,22 @@ summary: "Người có ADHD thường không thiếu hiểu biết về việc p
 summary_en: "People with ADHD usually know what needs doing; what they can't see is a way in. The two-minute rule lowers the friction right at that point."
 # REVIEW: confirm date (approximate, from Facebook)
 photo: /img/blog/covers/2-phut-dau.jpg
+body_en: |-
+  From Quân's clinical experience, one of the most frequently repeated observations in adults and adolescents with ADHD is this: the problem isn't that they don't understand what to do, but that they can't see an entry point for action. The task can be perfectly clear in their head, yet when they sit down, the brain doesn't know where to begin, and so they get stuck.
+
+  ![The first 2 minutes aren't for finishing, they're for starting](/img/blog/fb/2-phut-dau-1.jpg)
+
+  ## The starting step is where friction is highest
+
+  This is often mistaken for laziness, a lack of discipline or a lack of determination. But in ADHD, the starting step is where friction is highest. When a task looks too big, too vague, or has too many steps at once, the brain doesn't get enough signal to move from intention to action.
+
+  ## The "first 2 minutes" principle
+
+  That's why the "first 2 minutes" principle isn't about getting the task done. It's only about showing the brain that the task has started. When the entry point is small and concrete enough, the friction at the first step drops, and action becomes more feasible. For example, instead of "write the report", the entry point is "open the file and type the title"; instead of "clean the room", it's "pick up the clothes on the chair and put them in the basket".
+
+  What matters isn't working fast or doing a lot, but creating a moment where your state shifts. In ADHD, starting is not a matter of willpower but a matter of conditions. When the conditions are designed to fit, action can happen far more naturally.
+
+  Once you've started, the next question is how to keep the rhythm going. That's the topic of the next post: [STAY doesn't mean forcing yourself to finish](/blog/adhd/stay-khong-phai-co-lam-cho-xong/).
 ---
 Từ kinh nghiệm lâm sàng của Quân, một trong những quan sát lặp lại nhiều nhất ở người lớn và thanh thiếu niên có ADHD là: vấn đề không nằm ở việc họ không hiểu phải làm gì, mà ở việc họ không nhìn thấy điểm vào cho hành động. Công việc có thể rất rõ trong đầu, nhưng khi ngồi xuống thì não không biết bắt đầu từ đâu, và thế là bị kẹt.
 

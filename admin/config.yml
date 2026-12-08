@@ -73,6 +73,7 @@ collections:
       - { name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }
       - { name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }
       - { name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }
+      - { name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }
   - name: giac-ngu
     label: "Giấc ngủ"
     folder: content/blog/giac-ngu
@@ -118,6 +119,7 @@ collections:
       - { name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }
       - { name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }
       - { name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }
+      - { name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }
   - name: cang-thang
     label: "Căng thẳng & Cảm xúc"
     folder: content/blog/cang-thang
@@ -163,6 +165,7 @@ collections:
       - { name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }
       - { name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }
       - { name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }
+      - { name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }
   - name: tram-cam
     label: "Trầm cảm & Phục hồi"
     folder: content/blog/tram-cam
@@ -208,6 +211,7 @@ collections:
       - { name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }
       - { name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }
       - { name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }
+      - { name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }
   - name: gia-dinh
     label: "Gia đình & Con cái"
     folder: content/blog/gia-dinh
@@ -253,6 +257,7 @@ collections:
       - { name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }
       - { name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }
       - { name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }
+      - { name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }
   - name: quan-he
     label: "Các mối quan hệ"
     folder: content/blog/quan-he
@@ -298,6 +303,7 @@ collections:
       - { name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }
       - { name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }
       - { name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }
+      - { name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }
   - name: song-khoe
     label: "Sống khỏe"
     folder: content/blog/song-khoe
@@ -343,6 +349,7 @@ collections:
       - { name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }
       - { name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }
       - { name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }
+      - { name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }
   - name: tham-van
     label: "Hiểu về Tham vấn"
     folder: content/blog/tham-van
@@ -388,3 +395,4 @@ collections:
       - { name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }
       - { name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }
       - { name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }
+      - { name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }

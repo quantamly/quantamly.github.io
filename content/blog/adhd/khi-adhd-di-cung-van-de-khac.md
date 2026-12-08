@@ -6,6 +6,22 @@ source: facebook
 summary: "Tuần này, RevoMind tập trung làm rõ một lầm tưởng phổ biến: khi nhiều biểu hiện cùng xuất hiện, chúng không nhất thiết bắt nguồn từ cùng một vấn đề."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); mentions UpMind/RevoMind — reword; check facts/sources
 photo: /img/blog/covers/khi-adhd-di-cung-van-de-khac.jpg
+body_en: |-
+  This week, RevoMind focused on clearing up a common misconception: when many signs show up together, they don't necessarily come from the same problem. ADHD can co-occur with other conditions, but the relationship between them is more complex than "adding another diagnosis".
+
+  ![When ADHD comes with other issues: how to understand it correctly](/img/blog/fb/khi-adhd-di-cung-van-de-khac-1.jpg)
+
+  1. AuDHD – when ADHD and autism are both present.
+  - ADHD and autism can co-occur; when they exist together, their traits can mask or compensate for each other, so the picture doesn't look like ADHD or autism alone, and it's easily missed if you only look at the surface.
+  2. ADHD and burnout – similar on the surface, different at the root.
+
+  Both can come with poor focus, procrastination, fatigue and lower productivity; however, ADHD is an underlying neurodevelopmental trait, while burnout is a response to chronic stress in a work context, with a different course and a different approach to intervention.
+
+  3. ADHD and depression – cause or consequence?
+
+  In some people, depression can develop secondarily after years of difficulties from unrecognised ADHD; in others, depression masks underlying difficulties with attention and executive function. There are also cases where the two exist independently and need to be assessed side by side, rather than assuming a simple cause and effect.
+
+  Overlapping signs don't mean the same problem. Properly understanding comorbidity helps avoid self-labelling, ask better questions about the root cause, and seek a suitable professional assessment.
 ---
 Tuần này, RevoMind tập trung làm rõ một lầm tưởng phổ biến: khi nhiều biểu hiện cùng xuất hiện, chúng không nhất thiết bắt nguồn từ cùng một vấn đề. ADHD có thể đồng mắc với các tình trạng khác, nhưng mối quan hệ giữa chúng phức tạp hơn việc “cộng thêm chẩn đoán”.
 

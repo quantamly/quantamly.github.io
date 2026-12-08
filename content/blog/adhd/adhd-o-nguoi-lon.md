@@ -7,6 +7,20 @@ tags: [noi-lam-viec]
 summary: "Nhiều người lớn chỉ “vỡ ra” rằng mình có ADHD khi đã đi làm vài năm, lập gia đình, hoặc gánh nhiều vai trò cùng lúc."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/adhd-o-nguoi-lon.jpg
+body_en: |-
+  Many adults only "realise" they have ADHD after a few years of working, getting married, or taking on several roles at once.
+
+  ![Why do many adults only discover they have ADHD once they start working?](/img/blog/fb/adhd-o-nguoi-lon-1.jpg)
+
+  Not because it wasn't there before, but because when they were younger, their surroundings compensated for them: class schedules, a ready-made timetable, other people reminding them, and low demands for self-management.
+
+  Once they enter adult life, things that seem "simple" become challenges: starting work, keeping a working rhythm, switching between tasks, keeping up a daily routine. At this point, many people conclude that they lack discipline or willpower — when in fact the way their brain works simply wasn't designed for their current environment.
+
+  The data show that ADHD in adults is not rare. More importantly, it directly affects daily functioning as the demands for self-organisation grow. Understanding this isn't about labelling, but about changing how we see it and how we support it: from self-blame to seeking a proper assessment, and from forcing yourself to "try harder" to redesigning the conditions you work and live in.
+
+  Understand correctly to support correctly, because no two brains are alike.
+
+  Painting: Nighthawks (1942) - Edward Hopper
 ---
 Nhiều người lớn chỉ “vỡ ra” rằng mình có ADHD khi đã đi làm vài năm, lập gia đình, hoặc gánh nhiều vai trò cùng lúc.
 

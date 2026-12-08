@@ -6,6 +6,22 @@ source: facebook
 summary: "Trong ADHD và các khó khăn về khởi động hành vi, việc giữ mục tiêu trong đầu thường không đủ để duy trì hành động."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; check facts/sources
 photo: /img/blog/covers/cam-ket-ngoai-vi.jpg
+body_en: |-
+  In ADHD and other difficulties with initiating behaviour, keeping a goal in your head is often not enough to sustain action. When an intention has no external anchor, it is easily postponed, replaced or abandoned, even when the person understands perfectly well what they need to do.
+
+  ![External commitment: why having someone alongside makes action more lasting](/img/blog/fb/cam-ket-ngoai-vi-1.jpg)
+
+  External commitment means taking an intention out of your private space through the presence of another person. With the right companion, the goal no longer lives only in your own thoughts, but becomes an action that is "known about", creating a gentle signal for the brain to start and keep going.
+
+  What matters is the quality of the relationship, not the degree of control. Keeping commitments effectively isn't based on authority, judgment or pressure to finish, but on a presence that is familiar, regular and non-judgmental. This reduces avoidance and makes it more likely you'll come back to the action if you slip.
+
+  In therapy, this shows up in the relationship between therapist and client: the therapist doesn't only offer cognitive support, but also acts as a companion, helping the client stick to the steps the two of them designed together. This isn't supervision, but a form of social scaffolding that keeps behaviour from "drifting".
+
+  External commitment and accountability partners aren't a solution to every difficulty, and they don't replace deeper psychological interventions. But used well, they effectively support starting and sustaining action, especially for people who struggle with executive function or with following through on their plans.
+
+  ## References
+
+  - https://www.washingtonpost.com/.../a1b15202-d109-11ea...
 ---
 Trong ADHD và các khó khăn về khởi động hành vi, việc giữ mục tiêu trong đầu thường không đủ để duy trì hành động. Khi ý định không có điểm neo bên ngoài, chúng dễ bị trì hoãn, thay thế, hoặc bỏ dở, ngay cả khi người đó hiểu rất rõ mình cần làm gì.
 

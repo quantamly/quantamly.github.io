@@ -6,6 +6,16 @@ source: facebook
 summary: "Trong chữ Hán phồn thể, từ “lắng nghe” của người Việt được viết là 聽 (Thính), cấu thành bởi sáu bộ là bộ Nhĩ (耳, tai), bộ Vương (王, vua), bộ Thập (十, mười), bộ Mục (目, mắt), bộ Nhất (一, một) và bộ Tâm (心, lòng)."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/lang-nghe-bang-tai-mat-va-tam.jpg
+body_en: |-
+  In traditional Chinese characters, the Vietnamese word for "listening" is written 聽 (Thính), made up of six radicals: Nhĩ (耳, ear), Vương (王, king), Thập (十, ten), Mục (目, eye), Nhất (一, one) and Tâm (心, heart).
+
+  ![Listening with the ears, the eyes and the heart](/img/blog/fb/lang-nghe-bang-tai-mat-va-tam-1.jpg)
+
+  Through the way it's written, the ancients seem to want to remind us that:
+
+  If we hear only with our ears, not with our eyes or our heart, that can't yet be called "listening". True "listening" is when we honour what the other person says as if it were the word of a king, when we give them the full focus of our eyes and turn towards them with a sincere heart.
+
+  The conflicts and frictions in life that we can't resolve are sometimes because we haven't had the chance to understand the other person. Behind the surface of puzzling words and actions, who knows, there may be a whole sky heavy with tangled thoughts. So perhaps each of us should, at least once, open up to feel connected with the life around us, to see life as it truly is, not through the lens of prejudice and distorted beliefs.
 ---
 Trong chữ Hán phồn thể, từ “lắng nghe” của người Việt được viết là 聽 (Thính), cấu thành bởi sáu bộ là bộ Nhĩ (耳, tai), bộ Vương (王, vua), bộ Thập (十, mười), bộ Mục (目, mắt), bộ Nhất (一, một) và bộ Tâm (心, lòng).
 

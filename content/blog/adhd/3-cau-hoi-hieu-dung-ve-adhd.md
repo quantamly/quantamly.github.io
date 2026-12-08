@@ -6,6 +6,20 @@ source: facebook
 summary: "Không hẳn. Nhiều người gặp khó ở chỗ khởi động, giữ nhịp, và chuyển nhiệm vụ (Start–Stay–Switch)."
 # TODO review: date confirmed (RevoMind page, Meta Business Suite); check facts/sources; check client details are anonymised
 photo: /img/blog/covers/3-cau-hoi-hieu-dung-ve-adhd.jpg
+body_en: |-
+  1. Is ADHD just "being distracted"?
+
+  ![3 questions to help you understand ADHD correctly](/img/blog/fb/3-cau-hoi-hieu-dung-ve-adhd-1.jpg)
+
+  Not quite. Many people struggle with getting started, keeping a rhythm, and switching tasks (Start–Stay–Switch).
+
+  2. Why is "everyone's a little bit ADHD" misleading?
+
+  Everyone loses focus or procrastinates sometimes. But ADHD is defined by a long-lasting pattern of difficulties that shows up across many settings and clearly affects study, work, relationships or health. Equating ADHD with common experiences means people who genuinely struggle can be dismissed, while outsiders easily assume that "self-discipline" is all it takes.
+
+  3. Is anxiety the cause or the consequence?
+
+  It can be both. A common loop is: executive function gets stuck → tasks pile up → stress → anxiety.
 ---
 1. ADHD có phải chỉ là “mất tập trung” không?
 

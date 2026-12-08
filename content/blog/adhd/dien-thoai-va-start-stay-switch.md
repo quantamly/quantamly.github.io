@@ -9,6 +9,28 @@ summary: "Điện thoại không chỉ làm khó bước bắt đầu, mà còn 
 summary_en: "Phones don't just make it harder to start; they break your rhythm and make switching tasks harder. The fix is limits with advance warning, not abrupt cut-offs."
 # REVIEW: confirm date (approximate, from Facebook). Added a "Start" bullet that the FB post left out — check you agree.
 photo: /img/blog/covers/dien-thoai-va-start-stay-switch.jpg
+body_en: |-
+  For many people, especially those with ADHD, phones don't only make it harder to begin (Start), they also break keeping a rhythm (Stay) and switching tasks (Switch).
+
+  ![How phones break Start – Stay – Switch](/img/blog/fb/dien-thoai-va-start-stay-switch-1.jpg)
+
+  ## Why?
+
+  - **Start:** the phone is always within reach and gives instant rewards, so the task at hand, which is slow and gives little feedback, becomes even harder to start.
+  - **Stay:** you use it for a long time with no "time's nearly up" signal, so the brain doesn't notice when it's time to stop.
+  - **Switch:** jumping from entertainment to the task at hand too abruptly makes it easy to get stuck or drift back to the app.
+
+  ## Set limits with advance warning
+
+  The solution is to set limits that warn you in advance, not to cut things off abruptly:
+
+  - **iPhone (Screen Time):** turn on App Limits; the phone will warn you before time runs out.
+  - **Android (Digital Wellbeing):** set limits for each app and turn on Focus mode for set time slots.
+  - **Key tip:** ask someone you trust to keep the passcode for your limits, so your brain can't "bend the rules" at its weakest moment.
+
+  The goal isn't to give up your phone, but to create clear stopping points so you can keep a rhythm and switch tasks more gently.
+
+  If you're wondering whether phones cause ADHD, the post [Do phones make ADHD symptoms worse?](/blog/adhd/dien-thoai-va-adhd/) answers that question.
 ---
 Với nhiều người, đặc biệt là người có ADHD, điện thoại không chỉ làm khó bước bắt đầu (Start), mà còn phá cả việc giữ nhịp (Stay) và chuyển việc (Switch).
 

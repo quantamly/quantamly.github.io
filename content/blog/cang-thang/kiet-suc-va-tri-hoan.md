@@ -7,6 +7,37 @@ tags: [noi-lam-viec]
 summary: "Mình gặp không ít người từng làm việc rất ổn. Họ quản lý được công việc, chịu được áp lực, thậm chí là người “gánh team”. Rồi sau một giai đoạn quá tải kéo dài, họ bắt đầu kiệt sức."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/kiet-suc-va-tri-hoan.jpg
+body_en: |-
+  I've met quite a few people who used to work really well.
+
+  ![When the person who used to “carry the team” starts procrastinating: burnout or ADHD?](/img/blog/fb/kiet-suc-va-tri-hoan-1.jpg)
+
+  They managed their work, handled pressure, and were even the one who "carried the team".
+
+  Then, after a long stretch of overload, they start to burn out.
+
+  Their focus slips, they procrastinate more, and every task feels heavy.
+
+  At this point, a question often comes up:
+
+  "Maybe I have ADHD?"
+
+  That question isn't wrong. But it isn't enough either.
+
+  In some cases, the current difficulties came after stress, and are tightly bound to the work environment, piled-up responsibilities and a lack of rest.
+
+  Others realise that these "sticking points" have been there for a long time; it's just that before, they had enough energy to compensate.
+
+  What matters isn't denying ADHD or denying burnout,
+
+  but placing these difficulties in the right context and at the right moment they appeared.
+
+  Because only when we understand the root correctly do we know whether to change the environment to recover from overload,
+
+  or whether a deeper approach is needed for underlying differences in how the brain works.
+
+  - Image: Kazimir Malevich (1915) - Black Square
+  - Read more at RevoMind
 ---
 Mình gặp không ít người từng làm việc rất ổn.
 

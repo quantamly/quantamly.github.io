@@ -6,6 +6,24 @@ source: facebook
 summary: "Trong ADHD, khó khăn ở giai đoạn Start thường không liên quan tới việc thiếu hiểu biết hay thiếu động lực, mà liên quan tới việc não không nhận đủ tín hiệu kích hoạt để chuyển từ ý định sang hành động."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/body-doubling.jpg
+body_en: |-
+  In ADHD, difficulty at the Start stage usually has nothing to do with a lack of understanding or motivation, but with the brain not getting enough of a trigger signal to move from intention to action.
+
+  ![Body doubling: why does “having someone nearby” make it easier for the brain to start?](/img/blog/fb/body-doubling-1.jpg)
+
+  Body doubling (roughly, "borrowing someone else's presence") is a strategy based on social presence: another person is there while the work is being done, without guiding, supervising or directly intervening.
+
+  The core mechanism is that another person's presence acts as a signal for the brain to start acting, making the task feel "real" and "in progress", which reduces avoidance and increases the chance of getting started.
+
+  Body doubling isn't external discipline, moral encouragement, or a way of applying outside pressure; it supports the way the ADHD brain naturally responds to a lightly structured context with clear action cues.
+
+  However, it isn't a cure-all. Body doubling doesn't replace awareness of the other sticking points, such as keeping a rhythm (Stay) or switching tasks (Switch), and how well it works depends on the context, the fit and individual needs.
+
+  Understanding body doubling correctly shifts the focus of support towards designing a work environment that suits how the brain works, especially at the starting stage.
+
+  ## References
+
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC12717298/
 ---
 Trong ADHD, khó khăn ở giai đoạn Start thường không liên quan tới việc thiếu hiểu biết hay thiếu động lực, mà liên quan tới việc não không nhận đủ tín hiệu kích hoạt để chuyển từ ý định sang hành động.
 

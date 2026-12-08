@@ -6,6 +6,16 @@ source: facebook
 summary: "Kintsugi là một nghệ thuật của Nhật, dùng vàng để nối lại những món đồ gốm bị nứt vỡ. Không giấu đi vết nứt, mà làm cho nó nổi bật – vì nó là một phần thật của lịch sử món đồ."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/kintsugi-va-hanh-trinh-on-lai.jpg
+body_en: |-
+  Kintsugi is a Japanese art that uses gold to rejoin broken pottery. It doesn't hide the cracks, but makes them stand out – because they are a real part of the object's history. The story of recovery from psychological wounds is similar – it's not about going back to how things were, but learning to live on with what happened, and rebuilding yourself from there.
+
+  A few practical reflections Kintsugi brings to mind:
+
+  - Sometimes the crack is where the light gets in – where you hurt is also where you can grow stronger. The child who grew up in that "unstable" home is now a hard-working woman who always takes care of everyone around her.
+  - You don't need to be "OK" to keep living – you just need to be clear-headed enough to know where you are, and act decisively to recover and move forward. A very small gesture each day, like "putting on your gym shoes", can push you to "finish" the next steps.
+  - "Healing" doesn't mean going back to how things were, but becoming a deeper version of yourself. A good film always needs stretches of challenge for its main character.
+
+  Has anyone ever "broken" but then felt grateful for it? I did.
 ---
 Kintsugi là một nghệ thuật của Nhật, dùng vàng để nối lại những món đồ gốm bị nứt vỡ. Không giấu đi vết nứt, mà làm cho nó nổi bật – vì nó là một phần thật của lịch sử món đồ. Câu chuyện "ổn lại" (recovery) từ tổn thương tâm lý cũng giống vậy – không phải là quay lại như cũ, mà là học cách sống tiếp với những gì đã xảy ra, và xây dựng lại chính mình từ đó.
 

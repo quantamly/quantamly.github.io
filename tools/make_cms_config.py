@@ -47,7 +47,8 @@ FIELDS = f'''      - {{ name: title, label: "Tiêu đề", widget: string }}
       - {{ name: series_order, label: "Thứ tự trong chuỗi", widget: number, value_type: int, required: false }}
       - {{ name: external, label: "Link bài đăng ở nơi khác", widget: string, required: false, hint: "Chỉ dùng cho bài đăng trên báo (VOV…): thẻ bài sẽ dẫn ra link này, phần nội dung bỏ trống." }}
       - {{ name: publisher, label: "Tên báo / nơi đăng", widget: string, required: false }}
-      - {{ name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }}'''
+      - {{ name: body, label: "Nội dung", widget: markdown, required: false, hint: "Dùng Tiêu đề 2 cho các mục lớn. Chèn ảnh bằng nút ảnh." }}
+      - {{ name: body_en, label: "Nội dung (English)", widget: markdown, required: false, hint: "Bản tiếng Anh, hiện khi người đọc bấm EN. Để trống thì trang báo bài chỉ có tiếng Việt." }}'''
 
 COLLECTIONS = "\n".join(f'''  - name: {k}
     label: "{c["vi"]}"

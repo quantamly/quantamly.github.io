@@ -7,6 +7,53 @@ tags: [noi-lam-viec]
 summary: Trong cơ thể có hai chiếc đồng hồ chạy song song — áp lực buồn ngủ và nhịp sinh học. Hiểu cách chúng vận hành, mười khuyến nghị vệ sinh giấc ngủ bỗng trở nên rất logic.
 summary_en: Your body runs two clocks side by side — sleep pressure and the circadian rhythm. Once you see how they work, the usual sleep-hygiene advice suddenly makes sense.
 photo: /img/blog/covers/vi-sao-nam-mai-van-khong-ngu-duoc.jpg
+body_en: |-
+  This past June, Phụ Nữ newspaper reported that the sleep clinic at Nghệ An Psychiatric Hospital sees an average of 70 to 100 people a day. At Military Hospital 175, the number of people coming in for sleep disorders is also rising, with most of them aged 20 to 35. Insomnia is no longer just a problem for older people.
+
+  ![Why can't I fall asleep no matter how long I lie there?](/img/blog/fb/vi-sao-nam-mai-van-khong-ngu-duoc-1.jpg)
+
+  Many people have been trying to cope on their own for a long time before seeing a doctor, using everything from herbal teas and supplements to alcohol, and then self-bought sleeping pills. They try every method from books and articles, folk remedies or other people's advice, but apply them by rote because they lack a basic understanding of how sleep actually works.
+
+  ## The two clocks of sleep
+
+  Inside our bodies, two clocks run side by side. The first is an hourglass that measures how long we've been awake, which researchers call **sleep pressure**. The second takes in signals from light to reset itself every day, helping us tell day from night, and is called the **body clock** or circadian rhythm. Sleep only comes when enough sand has run through and the body clock signals that it's night. When either one is out of sync, lying awake until 2 a.m. becomes much easier to understand.
+
+  ### The hourglass: adenosine and caffeine
+
+  Our morning begins when cortisol, the hormone that keeps the body alert, creeps up towards the end of the night's sleep and then surges in the first half hour after we open our eyes. That's also when the hourglass starts running. The brain gradually builds up adenosine, a substance produced when cells use energy. The longer we're awake, the more adenosine accumulates and the heavier our sleepiness grows. Night-time sleep is when the hourglass is flipped over so it can start counting again the next morning. That's also why a nap that's too long or too late unintentionally flips the hourglass early, so when it should be bedtime, not enough sand has built up yet.
+
+  Caffeine, on the other hand, doesn't clear away adenosine. It just latches onto the receptors meant for adenosine on nerve cells, blocking adenosine from binding, so the brain temporarily doesn't notice the sleepiness signal, but the adenosine is still there, waiting. What's more, on average it takes the body about 5 hours to eliminate half the caffeine, and a cup of coffee should be drunk nearly 9 hours before bedtime. That means the 3 p.m. iced milk coffee to fight off sleepiness may well still be awake with you at 11 p.m.
+
+  ### The body clock: light and melatonin
+
+  The body clock is controlled by the suprachiasmatic nucleus (SCN), a small cluster of cells deep in the brain, just behind the eyes, where the optic nerves from both eyes cross. The SCN receives light signals directly from the eyes to know whether it's light or dark outside, then coordinates the timing of hormone release and body temperature rhythms throughout the body, including the morning rise in cortisol that wakes us up. When it gets dark, the SCN signals the pineal gland to release melatonin, telling the body that night has fallen and it's time to switch into rest mode. When it gets light, melatonin recedes, cortisol rises, and a new day begins.
+
+  ## The phone that throws both clocks off
+
+  At talks about sleep, the first question Quân usually asks participants is: "What was the last thing you did before going to sleep last night?" If the answer is scrolling on the phone, chances are both clocks are being thrown off.
+
+  At 11 p.m. the lights are off and you're in bed, but your hand is still scrolling, replying to a last few work messages on Zalo, or finishing one more episode on Netflix. The light from the screen goes straight through your eyes and tells the SCN that it's still daytime, not time to sleep yet. On top of that, the content we consume on screens itself keeps our minds alert. Each recommended short video activates the dopamine-producing area of the brain's reward system, and in a flash it's 1 a.m.
+
+  Researchers at Harvard Medical School observed that after just 5 evenings of reading on a tablet before bed, participants released less melatonin and took longer to fall asleep. Their body clocks were also pushed back by about 1.5 hours compared with evenings spent reading printed books. Then at the weekend we sleep in until 10 a.m. to catch up, and don't get up in time to catch the early sunlight (an especially important signal for the SCN). By Sunday night the hourglass hasn't run much, so we toss and turn late into the night again and start Monday morning short on sleep.
+
+  ## 10 things you can try starting tonight
+
+  Once we understand how these two clocks work, sleep hygiene recommendations become a lot more logical:
+
+  1. **Wake up at the same time every morning**, including weekends, then go to a window or balcony to catch some natural light. This is an important marker for the SCN to set the time for the whole day.
+  2. **Limit screens and dim white lights** in the room at least an hour before sleep, and charge your phone out of reach. If you must use it, turn on Night Mode and turn the brightness down to the lowest level, because Night Mode only shifts the screen to a yellow tint; the light still goes into your eyes.
+  3. **Limit fast-paced content** (TikTok, Reels…) and gripping content (an episode at its most suspenseful point). Every scroll activates the reward system and keeps the mind alert, however yellow or dark the screen is.
+  4. **Stop drinking coffee, strong tea and energy drinks** about 9 hours before bedtime.
+  5. **If you need a nap, keep it short** (about 30 minutes) and early in the afternoon, so the hourglass has time to fill up by bedtime.
+  6. **Keep the bedroom dark, cool and quiet.** Darkness lets melatonin be released, while a hot or noisy room makes sleep shallow and easy to wake from.
+  7. **Exercise regularly** but avoid heavy workouts within 2 hours of bedtime so your body has time to cool down.
+  8. **Limit evening beers and glasses of wine.** Alcohol may help you fall asleep faster, but it fragments sleep and makes you more likely to wake in the second half of the night.
+  9. **Spend 30 to 60 minutes before sleep on the same relaxing routine** every night (a wind-down routine), such as soaking your feet in warm water or quickly jotting down unfinished tasks for tomorrow. Repeat it consistently so your body learns that starting these things means it's nearly bedtime.
+  10. **Use the bed only for sleep** (and sex). If you've been lying there for about 20 minutes and can't sleep, get out of bed and do something light under dim light (like reading a book or newspaper) until you're really sleepy, then go back to bed, and don't look at the clock or your phone. If you keep lying there tossing and turning, over time the brain forms a reflex linking the bed with being awake and anxious.
+
+  ## When sleep hygiene isn't enough
+
+  Sleep hygiene is only the foundation. For people with chronic insomnia disorder, the strongest recommendation of the American Academy of Sleep Medicine (AASM) is still **cognitive behavioural therapy for insomnia (CBT-I)**, a topic Quân will write about in detail in later posts.
 ---
 Hồi tháng 6 vừa rồi, Báo Phụ Nữ đưa tin phòng khám chuyên khoa giấc ngủ của Bệnh viện Tâm thần Nghệ An mỗi ngày tiếp nhận trung bình 70 đến 100 người. Ở Bệnh viện Quân y 175, số người đến khám vì rối loạn giấc ngủ cũng đang tăng, trong đó người trong độ tuổi từ 20 đến 35 chiếm đa số. Mất ngủ giờ không còn là chuyện của riêng người cao tuổi.
 

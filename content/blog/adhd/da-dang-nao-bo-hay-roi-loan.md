@@ -6,6 +6,35 @@ source: facebook
 summary: "ADHD ngày càng được nhắc tới như một “rối loạn”. Nhưng trong khoa học thần kinh và tâm lý học hiện đại, ADHD còn được hiểu như một dạng đa dạng não bộ (neurodivergent)."
 # TODO review: date confirmed (RevoMind page, Meta Business Suite); check facts/sources; check client details are anonymised
 photo: /img/blog/covers/da-dang-nao-bo-hay-roi-loan.jpg
+body_en: |-
+  ADHD is increasingly referred to as a "disorder".
+
+  ![ADHD: neurodiversity or disorder?](/img/blog/fb/da-dang-nao-bo-hay-roi-loan-1.jpg)
+
+  But in modern neuroscience and psychology, ADHD is also understood as a form of neurodiversity (neurodivergence).
+
+  Neurodivergent means: the brain works differently from the majority, especially in executive functions such as starting, sustaining and switching actions.
+
+  The important thing is: not every neurological difference is automatically a "disorder".
+
+  ADHD exists on a spectrum:
+
+  - Some people are born, study and work in environments that suit their kind of brain, with the right guidance and support → they thrive.
+  - Others grow up in environments that don't "fit", without support → these differences start to significantly affect study, work, relationships and health.
+  - When a neurological difference clearly impairs daily functioning,
+  - medicine and clinical psychology call it a disorder —
+
+  not to put a label on it, but to have a basis for intervention and support.
+
+  So a fuller understanding is:
+
+  ADHD is a kind of neurodiversity;
+
+  and only when these differences significantly affect daily functioning is ADHD considered a disorder that needs professional support.
+
+  This view shifts the focus away from blaming the individual
+
+  and towards understanding the context, designing the environment, and offering more suitable support.
 ---
 ADHD ngày càng được nhắc tới như một “rối loạn”.
 

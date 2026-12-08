@@ -7,6 +7,32 @@ tags: [noi-lam-viec]
 summary: "ADHD không chỉ giới hạn ở trẻ em. Các nghiên cứu tổng hợp và theo dõi dọc cho thấy một tỷ lệ đáng kể trẻ có ADHD tiếp tục mang các biểu hiện này sang tuổi trưởng thành, dù hình thái biểu hiện có thể thay đổi theo thời gian."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; check facts/sources
 photo: /img/blog/covers/adhd-o-nguoi-lon-muc-do-pho-bien.jpg
+body_en: |-
+  ADHD isn't limited to children. Meta-analyses and longitudinal studies show that a significant share of children with ADHD carry these traits into adulthood, though the way they show up can change over time.
+
+  ![ADHD in adults: how common it is and the signs usually screened for](/img/blog/fb/adhd-o-nguoi-lon-muc-do-pho-bien-1.jpg)
+
+  In adults, ADHD usually involves less outward hyperactivity, but stands out in difficulties with executive function: starting, sustaining and switching actions, organising work, managing time and carrying long-term responsibilities. As the demands for self-management in study, work and life increase, the impact on functioning usually becomes more apparent.
+
+  In adult ADHD screening frameworks, the signs commonly considered include:
+
+  - Struggling to start tasks despite clearly understanding what to do, often putting things off until right before the deadline;
+  - Easily losing momentum mid-task, getting interrupted and finding it hard to get back into the flow;
+  - Difficulty organising and planning, misjudging time, and missing deadlines even with a plan;
+  - Often forgetting everyday things such as appointments, paperwork or to-dos, especially without external reminders;
+  - Feeling overwhelmed when many tasks are open at once, leading to avoidance, abandoning tasks or constantly switching;
+  - Difficulty keeping a stable routine, such as sleep times, daily activities and habits;
+  - Putting in a lot of effort with results that don't match, often accompanied by self-blame or being misread as undisciplined.
+
+  The key in assessment isn't any single sign, but whether these difficulties persist over time, appear across many settings, and significantly affect daily functioning. This is also why many adults are only recognised and assessed late, once the coping mechanisms they relied on before are no longer enough.
+
+  ## References
+
+  - NICE guideline – ADHD (NG87): https://www.nice.org.uk/guidance/ng87
+  - Meta-analysis on the prevalence of ADHD in adults: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7015171/
+  - Cohort study on the course and functional impact in adults (PDF): https://bmcpsychiatry.biomedcentral.com/.../s12888-021...
+  - Note: This content is for information only and does not replace professional assessment and diagnosis.
+  - Understand correctly to support correctly, because no two brains are alike.
 ---
 ADHD không chỉ giới hạn ở trẻ em. Các nghiên cứu tổng hợp và theo dõi dọc cho thấy một tỷ lệ đáng kể trẻ có ADHD tiếp tục mang các biểu hiện này sang tuổi trưởng thành, dù hình thái biểu hiện có thể thay đổi theo thời gian.
 

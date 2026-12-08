@@ -691,3 +691,6 @@ a:hover .ttl{color:var(--cat)}
 .cm-box .wl-sort,.cm-box .wl-text-number,.cm-box .wl-rss,.cm-box .wl-actions a.wl-action,.cm-box .wl-power{display:none}
 .cm-box .wl-meta-head{display:none}
 .cm-box .wl-count{font:600 15px/1.4 Inter,sans-serif;color:var(--muted)}
+/* ===== bilingual article bodies: app.js sets <html lang> */
+html[lang="en"] .only-vi{display:none}
+html:not([lang="en"]) .only-en{display:none}

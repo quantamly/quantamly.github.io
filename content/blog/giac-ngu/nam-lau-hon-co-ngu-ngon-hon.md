@@ -8,6 +8,47 @@ summary: "Khó ngủ thì lên giường sớm hơn cho có thêm thời gian ng
 summary_en: "Going to bed earlier to make up for poor sleep quietly keeps insomnia going. Two of the most effective parts of CBT-I show why."
 # REVIEW: confirm date (approximate, from Facebook). OK to name SSI Mỹ Đình publicly? Verify the citation details and link. Added a line advising CBT-I support for sleep restriction — check you agree.
 photo: /img/blog/covers/nam-lau-hon-co-ngu-ngon-hon.jpg
+body_en: |-
+  At a talk on sleep with the team at SSI Mỹ Đình, Quân asked a question: "If you have trouble sleeping, you should go to bed earlier to get more time to sleep. True or false?"
+
+  ![Does lying in bed longer help you sleep better? — image 1/2](/img/blog/fb/nam-lau-hon-co-ngu-ngon-hon-1.jpg)
+
+  The answer is false. This is exactly the kind of habit that quietly keeps sleep problems going.
+
+  A meta-analysis of 241 trials with more than 31,000 people, published in *JAMA Psychiatry* in 2024, compared each component of cognitive behavioural therapy for insomnia (CBT-I). Two of the most effective components were: (1) narrowing the time spent in bed (sleep restriction) and (2) adjusting anxious thoughts about sleep (cognitive restructuring).
+
+  ![Does lying in bed longer help you sleep better? — image 2/2](/img/blog/fb/nam-lau-hon-co-ngu-ngon-hon-2.jpg)
+
+  ## Lying in bed longer dilutes your sleep
+
+  From the moment you wake up each morning, your brain gradually builds up adenosine, creating sleep pressure so that by night you're sleepy enough to go to sleep. If you lie in bed for 8 hours but only actually sleep for 6 (because you do other things in bed before sleeping, wake up in the middle of the night, or linger in bed in the morning after you're already awake), that sleep pressure is spread thin across the whole night, and your sleep becomes diluted and fitful. Over time, your brain also learns that bed is for doing other things and for tossing and turning.
+
+  So bringing your time in bed closer to your actual sleep time helps make your sleep more continuous. (You can read more about sleep pressure and the body clock in [Why can't I fall asleep no matter how long I lie there?](/blog/giac-ngu/vi-sao-nam-mai-van-khong-ngu-duoc/))
+
+  ## When the bed becomes a place to worry
+
+  Once you've had sleep problems for a while, the bed also becomes a place for thinking, where you worry whether tonight will be another sleepless night. It's 1 a.m., there's an important meeting at 9, and a voice in your head says: "If I don't get enough sleep, I'll make mistakes tomorrow and people will judge me." So your heart beats faster and your mind becomes more alert, right when you most need to sleep.
+
+  Instead of getting swept up in that thought, try looking at how realistic it is: what evidence supports it, what evidence goes against it, and if the worst happens, how would you cope? The answer is usually: if I sleep less tonight I may be more tired tomorrow, but I can still get through the meeting. A balanced thought like that helps the brain be less kept awake by worry, so it can relax into sleep more easily.
+
+  ## Things you can try
+
+  If you're having insomnia (trouble falling asleep or waking in the night 3 or more nights a week, for 3 months or longer), or you're short on sleep (you fall asleep as soon as your head hits the pillow but don't have enough time to sleep), try:
+
+  - Keeping a sleep diary for 1–2 weeks.
+  - Keeping a fixed wake-up time, including on weekends. Sleeping in makes you stay up later on Sunday night and feel tired on Monday morning.
+  - Only going to bed when you're so sleepy your eyes are drooping.
+  - If you're tossing and turning to the point of frustration, getting out of bed and doing something light under soft, warm lighting (reading, walking around, limiting phone use).
+  - Turning the clock face to the wall and keeping your phone out of reach.
+  - Writing your sleep worries on paper, challenging them, then writing down a more balanced thought.
+
+  For long-term insomnia, narrowing your time in bed should be done with someone trained in CBT-I, because the early stage can make you sleepier during the day.
+
+  Sleep is like a bird: the more you chase it, the further it flies away. When we stop fighting for it and let the bed be only a place for sleep, it will find its own way back.
+
+  ## References
+
+  - Furukawa, Y., et al. (2024). Components and delivery formats of cognitive behavioral therapy for chronic insomnia in adults: A systematic review and component network meta-analysis. *JAMA Psychiatry*, 81(4), 357–365. [Read the article](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2814164)
 ---
 Ở một buổi nói chuyện về giấc ngủ với các anh chị ở SSI Mỹ Đình, Quân đặt ra một câu hỏi: “Khó ngủ thì nên lên giường sớm hơn cho có thêm thời gian ngủ. Đúng hay sai?”
 

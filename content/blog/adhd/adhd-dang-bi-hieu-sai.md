@@ -6,6 +6,35 @@ source: facebook
 summary: "Rối loạn tăng động giảm chú ý (Attention-Deficit Hyperactivity Disorder, viết tắt là ADHD) đang bị hiểu sai rất nhiều ở Việt Nam. Và những hiểu lầm này làm khổ cả 2 phía."
 # TODO review: date confirmed (RevoMind page, Meta Business Suite); check facts/sources; check client details are anonymised
 photo: /img/blog/covers/adhd-dang-bi-hieu-sai.jpg
+body_en: |-
+  Attention-Deficit Hyperactivity Disorder, or ADHD, is widely misunderstood in Vietnam.
+
+  ![How is ADHD being misunderstood in Vietnam?](/img/blog/fb/adhd-dang-bi-hieu-sai-1.jpg)
+
+  And these misunderstandings hurt both sides.
+
+  People with ADHD struggle to figure out how to help themselves. Their families feel helpless and end up blaming them for the wrong reasons.
+
+  So starting today, Quân will begin posting very short pieces about ADHD.
+
+  Not to label. Not to blame. But to share information that helps us properly understand a kind of brain that is so often misunderstood.
+
+  ADHD isn't laziness, isn't a lack of willpower, and isn't "something everybody has".
+
+  According to science, ADHD is a form of neurodivergence, with differences in executive functioning: starting (Start) – sustaining (Stay) – switching tasks or attention (Switch).
+
+  In this series, Quân will cover topics such as:
+
+  - How ADHD differs between men and women
+  - Why boys often get punished while girls tend to be overlooked
+  - Why many people only "fall apart" once they grow up
+  - and all kinds of strategies for living better with ADHD
+
+  If you've ever thought, "Why do I understand everything but still can't do it?" or "Why does my child keep lying around even though they've tried?", this series may be for you.
+
+  Read it with curiosity, not judgment. Because no two brains are alike.
+
+  Image: Paris Street; Rainy Day by Gustave Caillebotte (1877)
 ---
 Rối loạn tăng động giảm chú ý (Attention-Deficit Hyperactivity Disorder, viết tắt là ADHD) đang bị hiểu sai rất nhiều ở Việt Nam.
 

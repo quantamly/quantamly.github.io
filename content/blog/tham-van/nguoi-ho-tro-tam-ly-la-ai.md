@@ -7,6 +7,57 @@ summary: "Việt Nam có khoảng 1 bác sĩ tâm thần cho 100.000 dân. Hiể
 summary_en: "Vietnam has roughly one psychiatrist per 100,000 people. Knowing the stages of support, from mental health first aid to therapy and coaching, helps you find the right person for what you need."
 # REVIEW: confirm date (approximate, from Facebook). Verify: ~1,000 psychiatrists; WHO per-100k figures (US 14.6, AU 13.5, high-income 12); 15 million Vietnamese with a mental disorder; DEP project numbers (1,600+, >70%). Friendship Bench source added — check it.
 photo: /img/blog/covers/nguoi-ho-tro-tam-ly-la-ai.jpg
+body_en: |-
+  On the morning of 9 September 2026, at Hanoi Medical University's Match Day 2026 for choosing residency specialties, the top 20 graduates stepped up one by one to choose their professional paths. Not one of them chose psychiatry.
+
+  ![Who is the person offering you psychological support? — image 1/5](/img/blog/fb/nguoi-ho-tro-tam-ly-la-ai-1.jpg)
+
+  ## A very large gap
+
+  Vietnam currently has just over 1,000 psychiatrists for more than 100 million people, or about 1 psychiatrist per 100,000 people. According to WHO data, the US has 14.6 and Australia 13.5 psychiatrists per 100,000 people. High-income countries average about 12 per 100,000, and developed countries in the Asia-Pacific region such as Japan, South Korea and New Zealand are also far ahead of us. Meanwhile, an estimated 15 million Vietnamese people are living with a mental disorder, the most common being depression, anxiety, and alcohol and substance misuse. Divided evenly, each psychiatrist in Vietnam would have to care for about 15,000 people in need of help.
+
+  ![Who is the person offering you psychological support? — image 2/5](/img/blog/fb/nguoi-ho-tro-tam-ly-la-ai-2.jpg)
+
+  ## Task sharing
+
+  Properly training a psychiatrist takes nearly ten years of study and practice, while people who have been sleepless for weeks, quietly struggling every morning when they wake up, can't wait that long. That's why the WHO suggests a different approach to fill the gap in mental health care: the task-sharing model. Instead of sending every case, whether severe or mild, to psychiatrists, the system shares care across many helping professions, with each role trained and supervised to ensure the quality of its part of the work.
+
+  Zimbabwe piloted the Friendship Bench model, in which grandmothers respected in their communities were trained in Problem Solving Therapy. They sat on wooden benches in the grounds of health clinics and talked with people living with depression and anxiety. Each person received six sessions of 45 minutes, and the grandmothers always had professional supervision and quality assurance. After six months, only 14% of the people accompanied by the grandmothers still had symptoms of depression, compared with 50% in the comparison group receiving usual care. Vietnam has done something similar. In the ĐẸP Project (Evaluating the Effectiveness of a Model of Depression Care and Treatment at Commune Health Stations), where Quân worked as programme manager from 2019 to 2025, grassroots health workers were trained and continuously supervised in Behavioral Activation and then delivered 6 sessions of 60 minutes to people with depression. Only a few of them were doctors; most were nurses, assistant physicians, pharmacists and traditional medicine doctors, people with no background in mental health but used to counselling patients every day. After 3 years of implementation in each province, more than 1,600 people with signs of depression had been identified and supported, with a recovery rate of over 70%. When properly trained and always backed by supervision, they knew their role well and did it well.
+
+  ![Who is the person offering you psychological support? — image 3/5](/img/blog/fb/nguoi-ho-tro-tam-ly-la-ai-3.jpg)
+
+  ## The first stage: mental health first aid
+
+  Picture supporting someone as a road with several stages. The first stage is Mental Health First Aid, meaning noticing and recognising when someone isn't OK, sitting down and listening without judgement, offering emotional support and helping them improve the things around them so their situation doesn't get worse, and then helping them find the right next stage. People trained in first aid can be teachers, HR staff, managers, family members, people who spend most of their time interacting and working with others. In the MHFA courses Quân teaches, participants learn that their role isn't to diagnose or intervene but to notice, approach, guide and refer. They're guides who play a pivotal role, because how they approach someone determines whether that person finds and accepts the professional help they need.
+
+  ![Who is the person offering you psychological support? — image 4/5](/img/blog/fb/nguoi-ho-tro-tam-ly-la-ai-4.jpg)
+
+  ## The next stage: intervention and treatment
+
+  The next stage is intervention and treatment. Counsellors, clinical psychologists and clinical social workers help clients recognise the loops keeping them stuck, then work with them to gradually change how they think, react and act, helping them manage and improve their lives day by day. Psychiatrists diagnose and prescribe medication when needed, helping relieve the most severe and urgent symptoms so clients can continue working effectively in counselling and psychotherapy. For a small number of severe cases or those that don't respond to medication, doctors may consider more specialised hospital interventions such as electroconvulsive therapy (ECT) or transcranial magnetic stimulation (TMS). Some people only need psychological intervention; others need it combined with medication. Coaching has its own place but is no less profound. A coach accompanies someone who is fairly stable mentally to help them grow towards a specific goal, such as a new position, a career change or building a new habit. Many of Quân's clients, once stable, have gone a very long way further with the help of a good coach.
+
+  ![Who is the person offering you psychological support? — image 5/5](/img/blog/fb/nguoi-ho-tro-tam-ly-la-ai-5.jpg)
+
+  ## Blurry boundaries
+
+  In Vietnam, the boundaries between these stages are still quite blurry. Licensing for clinical psychology practice was only introduced in the 2023 Law on Medical Examination and Treatment, and the detailed regulations are still being finalised. The shortage of professionals has led many places to lower their hiring standards, and some fresh psychology graduates are already taking on therapy cases. On top of that there are quite a few "self-proclaimed psychologists" offering "healing" coaching courses or "hypnotherapy" sessions by people with only a background in entertainment hypnosis and no qualifications in any helping profession, and even general practitioners without a psychiatry orientation certificate who still treat people with mental health difficulties. Quân doesn't deny that many of them mean well, but when someone works outside the scope of their training, the person who bears the risk is the client, people who are already vulnerable and desperately trying anything in the hope of getting better.
+
+  ## The right person for the right need
+
+  So the most important thing is still matching the client's needs with the helper's professional competence. Someone experiencing stress at work who can still sleep, still live and work normally, and has a specific personal development goal may be well suited to coaching. Someone who has been sleepless for weeks and no longer finds interest in anything needs a mental health assessment and psychological help from a qualified professional. So when considering someone to support your mental health, you can look at what you really need, then assess whether the person in front of you is trained for exactly that. Serious practitioners will be happy to give you the following information:
+
+  - A doctor with a psychiatry orientation certificate, or a level I or II specialist in psychiatry
+  - A master's in clinical psychology. A master's in school psychology, by contrast, is training to counsel and support learners in educational settings, from secondary school to university. When a student shows signs of a mental disorder, the school psychologist's role is to identify, support and refer.
+  - A master's in social work with counselling and therapy experience
+  - Coaching or hypnotherapy certificates are a plus as a supplement, not a substitute for the qualifications above
+
+  If you're not sure which stage you're at, Quân is happy to sit with you for a session to assess things, then refer you to the most suitable place, whether or not that means counselling with Quân.
+
+  If you've decided to try counselling, the article [What can you expect from your first counselling session?](/blog/tham-van/buoi-tham-van-dau-tien/) will help you prepare.
+
+  ## References
+
+  - Chibanda, D., Weiss, H. A., Verhey, R., et al. (2016). Effect of a primary care–based psychological intervention on symptoms of common mental disorders in Zimbabwe: A randomized clinical trial. *JAMA*, 316(24), 2618–2626.
 ---
 Sáng 9/9/2026, ở buổi chọn chuyên ngành nội trú Match Day 2026 của Đại học Y Hà Nội, 20 thủ khoa lần lượt bước lên để chọn con đường chuyên môn của mình. Không một bạn nào chọn chuyên khoa Tâm thần.
 

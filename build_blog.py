@@ -266,6 +266,7 @@ def load_posts():
         else:
             p["url"] = f"/blog/{cat}/{p['slug']}/"
             p["html"], p["toc"] = md_to_html(body)
+            p["html_en"] = md_to_html(meta["body_en"])[0] if meta.get("body_en") else ""
             words = len(re.findall(r"\w+", body))
             p["minutes"] = max(1, math.ceil(words / 220))
         posts.append(p)
@@ -624,12 +625,12 @@ def build_post(p, posts):
       <h1 class="post-title" data-vi="{esc(p['title'])}" data-en="{esc(p['title_en'])}">{esc(p['title'])}</h1>
       {bi('p', p['summary'], p['summary_en'], 'post-dek')}
       <p class="post-meta">{'<span class="dot"></span>'.join(meta_bits)}</p>
-      <p class="en-note" data-vi="" data-en="This article is currently available in Vietnamese only."></p>
+      {'' if p['html_en'] else '<p class="en-note" data-vi="" data-en="This article is currently available in Vietnamese only."></p>'}
     </div>
   </header>
-  <div class="post-col prose" lang="vi">
+  <div class="post-col prose{' only-vi' if p['html_en'] else ''}" lang="vi">
 {p['html']}
-  </div>
+  </div>{chr(10) + '  <div class="post-col prose only-en" lang="en">' + chr(10) + p['html_en'] + chr(10) + '  </div>' if p['html_en'] else ''}
   <div class="post-col post-foot">
     {('<p class="tags">' + tags + '</p>') if tags else ''}
     {series_box}

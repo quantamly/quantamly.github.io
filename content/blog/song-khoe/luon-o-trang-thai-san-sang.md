@@ -6,6 +6,22 @@ source: facebook
 cover: /img/blog/revomind/luon-o-trang-thai-san-sang-1.jpg
 summary: "Bộ não của chúng ta hằng ngày phải xử lý rất nhiều căng thẳng và thường theo những cách cơ bản tương tự nhau như 1 hệ thống mặc định."
 # REVIEW: infographic post imported from the RevoMind (then UpMind) page; date = real publish date (Meta Business Suite); the content is in the images — transcribe the text under each image for search engines and screen readers; check facts
+body_en: |-
+  Every day our brains have to handle a lot of stress, usually in the same basic ways, like a default system.
+
+  But the way we react to that stress CAN BE CHANGED.
+
+  When too much piles up at once and you can't keep up, you get stressed! At that moment your brain is in "Crazy Mode"
+
+  "Ready Mode", on the other hand, means being ready. As soon as something happens and your first thought is that you CAN HANDLE it, then:
+
+  Great! You're already in "Ready Mode"!
+
+  ![How to stay "ready" — image 1/3](/img/blog/revomind/luon-o-trang-thai-san-sang-1.jpg)
+
+  ![How to stay "ready" — image 2/3](/img/blog/revomind/luon-o-trang-thai-san-sang-2.jpg)
+
+  ![How to stay "ready" — image 3/3](/img/blog/revomind/luon-o-trang-thai-san-sang-3.jpg)
 ---
 Bộ não của chúng ta hằng ngày phải xử lý rất nhiều căng thẳng và thường theo những cách cơ bản tương tự nhau như 1 hệ thống mặc định.
 

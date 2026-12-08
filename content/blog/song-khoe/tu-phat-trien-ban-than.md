@@ -6,6 +6,14 @@ source: facebook
 summary: "Những lời khuyên trên đời này chưa bao giờ là thiếu."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/tu-phat-trien-ban-than.jpg
+body_en: |-
+  There's never any shortage of advice in this world. Every day, scrolling social media, reading books, or just stepping out the door, we come across countless pieces of advice and instructions telling us "You have to do it this way" or "You have to do it that way" if we want a chance at success. But for that advice to reach you, the people giving it have to truly understand who you are first.
+
+  !["Self"-development](/img/blog/fb/tu-phat-trien-ban-than-1.jpg)
+
+  In essence, material on personal growth and self-healing, also known as "self-help", only brings benefits if and only if the person reflects on it and applies it to the context of their own life. If you only read and listen to know about it, you're really just wasting your own time. In fact, inner conflict can easily arise when "learning" and "doing" don't go hand in hand, when what you take in isn't turned into action. Reality itself will put what you've read, heard and absorbed from others to the test.
+
+  In the end, we come to realise that what others say serves only as a suggestion, a reference, and holds no real value for your life unless you believe in it and apply it. As for what you truly need and how you should live, walk the path yourself and you'll find out.
 ---
 Những lời khuyên trên đời này chưa bao giờ là thiếu. Mỗi ngày lướt mạng xã hội, đọc sách, hay chỉ cần bước chân ra đường thôi là chúng ta đã bắt gặp không biết bao nhiêu lời khuyên, lời chỉ dạy rằng “Bạn phải làm như thế này” hay “Bạn phải làm như thế kia” thì mới có cơ hội thành công. Nhưng để những lời khuyên này có thể chạm được tới bạn, họ phải thực sự hiểu bạn là ai trước đã.
 

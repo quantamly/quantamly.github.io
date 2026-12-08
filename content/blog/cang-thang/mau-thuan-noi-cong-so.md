@@ -7,6 +7,63 @@ tags: [noi-lam-viec]
 summary: "Chỉ còn vài ngày ngắn ngủi nữa là một năm cũ lại qua đi với một năm mới đang túc trực sẵn sau cánh gà."
 # REVIEW: imported from the RevoMind page; date APPROXIMATE (Business Suite showed none); merged from a 2-part series — smooth the join at “Phần 2”; check facts/sources
 photo: /img/blog/covers/mau-thuan-noi-cong-so.jpg
+body_en: |-
+  In just a few short days, the old year will pass, with a new one already waiting in the wings. At this time, that feeling of excitement mixed with restlessness and worry becomes clearer than ever; and your body is the same, constantly on edge and unable to settle. In these sensitive moments, stressful issues at work, at school, and in any setting that requires cooperation between independent individuals can easily trigger (and intensify) chains of negative emotions, with a significant impact on our mental and physical health.
+
+  ![Is your work going okay? Workplace conflict and mental health](/img/blog/fb/mau-thuan-noi-cong-so-1.jpg)
+
+  Haven't you noticed lately that whenever you think about "having to" meet and interact with colleagues or teammates, you suddenly feel irritated and anxious? What's going on?
+
+  Quite possibly you're facing workplace conflict. Friction in relationships at work, for example with colleagues or the boss, is almost unavoidable. In essence, to achieve the organisation's shared goals, each member has to accept giving up part of their identity and personal freedom, especially in how they behave and interact with others at work. However, because humans are self-interested creatures who always carry their own dreams, ambitions and desire to protect their own interests, conflict arises when personal interests clash with the shared norms of the group or of other individuals in the same environment.
+
+  Besides one of the core causes, the drive to gain and protect personal interests, researchers and experts in organisational behaviour point to 03 common causes of conflict at work:
+
+  A lack of shared understanding, collectively and individually, about the values and goals of the work, the vision and the direction, e.g. one person putting their own goals above the team's, creating misalignment when working together and lowering the team's progress or productivity.
+
+  Ways of interacting and passing on information within the team that don't show goodwill or a spirit of cooperation, e.g. being curt and rude when talking to colleagues; communicating unclearly, causing misunderstandings and problems within the organisation.
+
+  Uncivil behaviour in the workplace, e.g. bullying, harassment, discrimination, prejudice, etc.
+
+  So we can all see that the problems we run into while working among many people, being "made" to work in teams with strangers, aren't anyone's private issue, but a shared condition of society where you need to learn to accept the rules of the game. Much research has shown that conflict at work can have serious negative effects on the mental health not only of the individuals involved, but also on the atmosphere and morale of the whole team, organisation, company or office. If left unchecked, conflicts at work that keep going and escalating can become the source of serious illnesses and mental health disorders.
+
+  How does conflict at work harm mental health, and how can we learn to adapt to it?
+
+  ## Part 2
+
+  As we saw in part 1, workplace conflict is a condition of society as a whole, and every individual needs to learn to adapt to it and understand its rules. If these conflicts aren't resolved thoroughly and addressed in time, not only will your relationships with colleagues get worse, but your own mental health can also be seriously affected. Specifically, these effects include the following symptoms:
+
+  Burnout, because the body has to bear too much cognitive pressure. When our focus is taken over by negative emotions or thoughts caused by disagreements at work, our energy drains quickly, pushing the body into exhaustion day after day.
+
+  Social detachment from the work environment, because you can't build healthy relationships with colleagues. Imagine waking up every morning and the first thing you think about is having to "face" your colleagues; it's hard to feel motivated to head out and start a productive day.
+
+  Passive-aggressive behaviour, or negative behaviour expressed indirectly towards others. It stems from not being ready to face problems directly, specifically to fully resolve conflict at work, and instead suppressing them for a long time, gradually pushing these emotions into the unconscious.
+
+  Post-traumatic stress disorder caused by bullying and harassment at work. If you don't speak up to protect your rights and suffer in silence, uncivil and unfair behaviour at work will bring long-lasting effects on your mental health.
+
+  Fortunately, all of us can adapt to conflict at work with the following approaches:
+
+  ## Address the core issue
+
+  Society develops thanks to the drive to solve problems. So if you feel uncomfortable working with others towards a shared goal, don't blindly endure it and torment yourself. Instead, you can be more honest about your feelings so the issue gets resolved as quickly as possible, avoiding long-term harm to your mental health. Writing down your jumbled thoughts and mixed emotions in a notebook and sharing them with family members and close friends is a first step towards getting past conflict at work.
+
+  ## Talk privately with the other person
+
+  Private conversations with the person you're in conflict with are an effective way to understand them, and to avoid the fundamental attribution error and the ingrained cognitive biases in human perception. Sometimes, what we think isn't what is actually happening. So always look for chances to talk, open up and listen to the people around you, including colleagues, your boss or classmates, to pave the way for a more accurate view of their issues. Setting up one-on-one meetings with each team member in places where you feel comfortable, paying attention to the obstacles they face and sharing your own feelings are ways you can connect with your colleagues.
+
+  ## Always keep the team's shared goal in mind
+
+  Every individual born into this world has their own path. But that doesn't mean we can't be companions for one another for a certain time, for a stretch of the road, however short. So you can start by keeping in mind the shared destination of the team or organisation, and together share a healthy and sustainable work environment.
+
+  ## Talk to psychology and mental health professionals
+
+  "Conflict at work" is unavoidable in society, especially in a flat world with countless intertwined relationships. However, that doesn't mean we should ignore its impact on our morale at work; without early intervention, these conflicts can lead to many serious illnesses. That's why we always advise anyone experiencing any of the signs above, or going through a prolonged or acute period of stress, to seek help from psychology and mental health professionals.
+
+  "One does not become enlightened by imagining figures of light, but by making the darkness conscious." _ Carl Jung
+
+  ## References
+
+  - Meier, L. L., Semmer, N. K., & Gross, S. (2014). The effect of conflict at work on well-being: Depressive symptoms as a vulnerability factor. Work & Stress, 28(1), 31–48. https://doi.org/10.1080/02678373.2013.876691
+  - Sonnentag, S., Unger, D., & Nägel, I. J. (2013). Workplace conflict and employee well‐being. International Journal of Conflict Management, 24(2), 166–183. https://doi.org/10.1108/10444061311316780
 ---
 Chỉ còn vài ngày ngắn ngủi nữa là một năm cũ lại qua đi với một năm mới đang túc trực sẵn sau cánh gà. Lúc này, cái cảm xúc háo hức xen lẫn bồn chồn, lo lắng càng trở nên rõ ràng hơn bao giờ hết; và cơ thể bạn cũng tương tự như vậy, luôn bị ở trong tình trạng hồi hộp, đứng ngồi không yên. Trong những thời điểm nhạy cảm này, những vấn đề gây căng thẳng diễn ra nơi công sở, trường lớp, và các môi trường đòi hỏi sự hợp tác giữa các cá thể độc lập có thể dễ dàng kích hoạt (và trầm trọng hóa) các chuỗi cảm xúc tiêu cực, gây ảnh hưởng không nhỏ lên sức khỏe tinh thần và thể chất của mỗi chúng ta.
 

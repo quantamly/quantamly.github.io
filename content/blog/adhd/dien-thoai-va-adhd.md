@@ -8,6 +8,36 @@ summary: "Điện thoại không gây ra ADHD, nhưng có thể làm các điể
 summary_en: "Phones don't cause ADHD, but they can make the Start, Stay and Switch sticking points more visible. Blaming the wrong cause leaves families banning instead of helping."
 # REVIEW: date = real publish date on the RevoMind page (Meta Business Suite)
 photo: /img/blog/covers/dien-thoai-va-adhd.jpg
+body_en: |-
+  The short answer is: yes. But phones are not what causes ADHD.
+
+  ![Do phones make ADHD symptoms worse?](/img/blog/photos/dien-thoai-va-adhd.jpg)
+
+  A very common misunderstanding today is: "My child got ADHD because they use their phone so much." Current scientific evidence doesn't support this conclusion.
+
+  ## Phones don't create ADHD
+
+  ADHD is a neurodevelopmental difference with a clear genetic and neurobiological basis. It shows up in childhood and relates to differences in the brain's executive functions. So a phone doesn't create ADHD in someone who doesn't already have this basis.
+
+  ## But they can make symptoms worse
+
+  Phones can make ADHD symptoms worse, because they:
+
+  - Provide constant, fast and effortless stimulation, making it hard for the brain to tolerate tasks with waiting, slow progress and little immediate feedback (affecting **Start**).
+  - Disrupt the ability to sustain attention (**Stay**).
+  - Make it harder to shift from entertainment to work and back (**Switch**).
+
+  The chain of events usually goes: an existing ADHD baseline → overusing the phone makes the sticking points more visible → daily life and study suffer → people around conclude, wrongly, that "it's all because of the phone".
+
+  ## Why this mix-up is dangerous
+
+  - People with ADHD get blamed for the wrong cause.
+  - Families focus only on banning and tightening discipline, instead of helping untangle the real sticking point.
+  - Adults with ADHD don't recognise it, so they don't seek a proper assessment and intervention.
+
+  A more useful question isn't "Should phones be banned?", but: **"Which point is the phone jamming for me (or my child): Start, Stay or Switch?"**
+
+  Some concrete ways to set limits are in the post [How phones break Start – Stay – Switch](/blog/adhd/dien-thoai-va-start-stay-switch/)
 ---
 Trả lời nhanh là: có. Nhưng điện thoại không phải là nguyên nhân gây ra ADHD.
 

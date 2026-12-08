@@ -7,6 +7,18 @@ tags: [sinh-vien]
 summary: "Một người trẻ lần đầu bước ra ngoài xã hội từng được ví như một chiến binh đi đánh rồng trong thần thoại."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/nguoi-tre-lan-dau-buoc-ra-xa-hoi.jpg
+body_en: |-
+  A young person stepping out into the world for the first time has been likened to a warrior setting off to slay a dragon in myth. After years of staying close to home, they are suddenly awakened by a mysterious call urging them to leave on a perilous quest. The road is full of trials and obstacles, and its final destination is the cave of the dragon guarding the treasure. If they succeed in taking the treasure, the warrior returns to where they came from, but now with a different identity — that of a hero.
+
+  ![A young person stepping out into the world for the first time](/img/blog/fb/nguoi-tre-lan-dau-buoc-ra-xa-hoi-1.jpg)
+
+  When a baby is first born, their awareness hasn't really formed yet. Their "self" still lies deep within the mother's unconscious. Gradually, it starts to emerge into the vast open space, marking the stage when a person's individuality develops. In adolescence, the "self" takes an ever clearer shape and demands psychological separation from the cradle it was born from.
+
+  At this point, a young person's need to assert themselves is greater than ever, because in essence, no one is expected to remain their parents' newborn forever. They have their own mission in life and need to be ready to leave in search of their own treasure. That treasure is a person's true nature, while the dragon guarding it represents the psychological barriers, the fears a person must face. If they return successfully, they will no longer be just a young person, but the hero of their own story, more mature and full of courage.
+
+  "The one who leaves does not look back
+
+  Behind them, the sunlit steps are covered in fallen leaves" - Nguyễn Đình Thi
 ---
 Một người trẻ lần đầu bước ra ngoài xã hội từng được ví như một chiến binh đi đánh rồng trong thần thoại. Sau những năm tháng quẩn quanh ở quê nhà, người ấy bỗng bị đánh thức bởi tiếng gọi huyền bí thúc giục ra đi để thực hiện một nhiệm vụ hiểm nguy. Chặng đường ấy trải đầy chông gai thử thách, với cái đích cuối cùng là hang của con rồng canh giữ kho báu. Nếu thành công lấy được kho báu, người chiến binh ấy lại trở về chốn xưa, nhưng giờ đây, dưới một thân phận khác - thân phận của một người hùng.
 

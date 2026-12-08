@@ -6,6 +6,73 @@ source: facebook
 summary: "Đôi khi trong những câu chuyện hằng ngày, chúng ta nghe thấy một người nào đó nói rằng họ thật “trầm cảm” vì công việc, chuyện học hành, hay đôi chuyện vu vơ nào đó trong cuộc sống."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); merged from a 2-part series — smooth the join at “Phần 2”; check facts/sources
 photo: /img/blog/covers/roi-loan-tram-cam-lam-sang.jpg
+body_en: |-
+  Sometimes in everyday conversations, we hear someone say they're so "depressed" because of work, school, or some trivial thing in life. Gradually, the word "depressed" gets repeated until we ourselves naturally use it to describe our mood whenever something goes wrong or not as we'd like. But are you really suffering from "depression", and what are the typical signs of this condition?
+
+  ![Major depressive disorder: when "depression" is more than sadness — image 1/2](/img/blog/fb/roi-loan-tram-cam-lam-sang-1.jpg)
+
+  ## Definition
+
+  First of all, depression is a state of low mood, gloom and fatigue over a long period that seriously affects quality of life. Besides Seasonal Affective Disorder, which we looked at earlier, one of the far more common mood disorders is Major Depressive Disorder.
+
+  ![Major depressive disorder: when "depression" is more than sadness — image 2/2](/img/blog/fb/roi-loan-tram-cam-lam-sang-2.jpg)
+
+  ## Symptoms
+
+  According to the DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition), a person is diagnosed with depression if they experience 5 or more of the following symptoms over a period of at least 2 weeks, with at least 1 of the symptoms being (1) depressed mood or (2) markedly diminished interest or pleasure:
+
+  1. Depressed mood nearly every day.
+  2. Markedly diminished interest or pleasure in activities nearly every day.
+  3. Significant change in weight or appetite nearly every day.
+  4. Changes in movement and gestures noticeable to others.
+  5. Fatigue or loss of energy nearly every day.
+  6. Feelings of worthlessness or excessive guilt nearly every day.
+  7. Difficulty concentrating or making decisions nearly every day.
+  8. Recurrent thoughts of death, recurrent suicidal ideation, or a suicide intention or plan.
+
+  ## Causes
+
+  Having learned about the symptoms of depressive disorder, you may be wondering what can cause it in a person. Specifically, there are 3 main factors behind major depressive disorder:
+
+  Psychological causes such as:
+
+  - Inherent personality traits, e.g. being quiet, shy, reserved.
+  - Loneliness from a lack of social connection.
+  - Psychological wounds and trauma caused by painful past events.
+
+  Social causes such as:
+
+  - Prolonged stress caused by pressures in life such as work, finances and family.
+  - Major changes in life and important relationships, such as losing a job or the death of a loved one.
+  - Experiencing distressing events such as poverty, natural disasters or war.
+  - The effects of alcohol and substance misuse.
+
+  Biological causes such as:
+
+  - A family genetic history of depression.
+  - Changes in neurotransmitters in the brain.
+  - Chronic physical illnesses such as diabetes, heart disease and cancer.
+  - Hormonal imbalance (which can occur during pregnancy).
+
+  ## What can you do?
+
+  Fortunately, all of us can start to tackle depression in the following ways:
+
+  - Connect with the world outside.
+
+  Try not to let yourself become cut off from the colourful life around you and sink into your own negative thoughts. Instead, you can share your feelings, along with the joys and the difficulties you're facing, with a friend, relative, family member, or anyone you trust. By learning to express and share your thoughts and feelings, you'll learn to accept who you really are and move closer to healthy mental wellbeing.
+
+  Keep a healthy routine.
+
+  A regular routine is like a carefully designed system: it helps our body and mind run more smoothly and efficiently. If you feel your mental and physical health are on a downward slide, an unhealthy lifestyle will only push you deeper into the abyss, because you lack a solid foothold to get back up and keep going. You can start by sorting and tidying your own room; spending 30 minutes a day on exercise like walking, stretching or playing your favourite sport; and cutting down on processed foods and foods high in artificial sugar.
+
+  Write your feelings down on paper.
+
+  By journaling, you can observe your seemingly aimless thoughts and feelings more clearly, and from there see things more objectively and find a way forward. Writing is also a way to keep your mood from sinking deep into gloom and sadness, focusing instead on the present, on each stroke of the pen and on your own feelings right now. You can start right away by choosing a favourite spot and taking a pen and a pretty little notebook in hand to set off exploring the hidden corners deep in your soul.
+
+  ## Talk with psychology and mental health professionals
+
+  Depression is becoming increasingly common, especially amid a social landscape more unsettled than ever. However, that doesn't mean we should simply accept it and ignore its early signs; without early intervention, depression can become more serious and severely affect your quality of life and even your life itself. That's why we always advise people experiencing the signs above, or going through a period of prolonged stress or a serious life event, to seek help from psychology and mental health professionals.
 ---
 Đôi khi trong những câu chuyện hằng ngày, chúng ta nghe thấy một người nào đó nói rằng họ thật “trầm cảm” vì công việc, chuyện học hành, hay đôi chuyện vu vơ nào đó trong cuộc sống. Dần dần, cụm từ “trầm cảm” được lặp đi lặp lại cho đến khi bản thân chúng ta cũng nghiễm nhiên sử dụng nó để diễn tả tâm trạng của mình mỗi khi gặp một tình huống bất lợi, không như ý. Tuy nhiên, có phải bạn thực sự đang mắc “chứng trầm cảm” không và đâu là các biểu hiệu điển hình của tình trạng này?
 

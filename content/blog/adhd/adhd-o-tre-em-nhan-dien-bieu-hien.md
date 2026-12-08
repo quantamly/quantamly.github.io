@@ -7,6 +7,62 @@ tags: [phu-huynh]
 summary: "ADHD ở trẻ em không chỉ là “nghịch ngợm” hay “khó ngồi yên”. Nhiều biểu hiện có thể trông rất đời thường, nhưng nếu kéo dài, xuất hiện ở nhiều bối cảnh và gây khó khăn thực sự cho trẻ, chúng ta cần xem xét kỹ hơn."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; check facts/sources
 photo: /img/blog/covers/adhd-o-tre-em-nhan-dien-bieu-hien.jpg
+body_en: |-
+  ADHD in children isn't just being "naughty" or "unable to sit still".
+
+  ![ADHD in children: recognising the signs and understanding them before seeking a diagnosis](/img/blog/fb/adhd-o-tre-em-nhan-dien-bieu-hien-1.jpg)
+
+  Many of the signs can look very ordinary, but if they persist, show up in many settings and cause real difficulties for the child, they deserve a closer look.
+
+  Below are the common groups of signs, described through behaviours that are easy to observe in everyday life.
+
+  1. Difficulty sustaining attention: the child is easily distracted and struggles to see a task through, for example:
+  - Sitting down to study but turning around and fidgeting after just a few minutes
+  - Leaving homework half-done to move on to something else
+  - Listening to instructions but often getting things wrong by skipping steps
+  - Often forgetting books, dropping things, or forgetting what they were just told
+  2. Excessive hyperactivity / difficulty sitting still: the child struggles to keep their body "still" when needed, which can be seen as:
+  - Constantly standing up and sitting down in class
+  - Not sitting still even while eating or watching TV
+  - Running and jumping in spaces that should be quiet
+  - Hands and feet always moving, tapping the table, twirling objects
+  3. Impulsive behaviour: the child reacts quickly and finds it hard to pause and think, with behaviours such as:
+  - Interrupting while others are talking
+  - Answering questions before being called on
+  - Acting first and thinking about the consequences later
+  - Struggling to wait their turn in games or group activities
+  4. Difficulty following instructions or routines: the child struggles with multi-step tasks, for example:
+  - Being given 3 tasks but only managing 1
+  - Starting something but quickly abandoning it
+  - Needing to be reminded of the same request over and over
+  - Often "doing it differently" from the original instructions
+  5. Difficulty regulating emotions: the child has strong emotional reactions and struggles to self-regulate
+  - Easily exploding when corrected or after a small failure
+  - Crying or getting angry more intensely than the situation warrants
+  - Finding it hard to calm down after getting angry
+  - Mood changes that are quick and unpredictable
+
+  In clinical practice, ADHD in children is understood and assessed within a broader framework, not just by "counting signs". There are 4 core points parents and teachers should keep in mind:
+
+  1. An ADHD diagnosis must be based on impaired functioning: it's not just that the child has "a lot of energy", but that these signs cause the child clear difficulties in learning, daily life, relationships or emotional regulation.
+  2. Symptoms need to appear in two or more settings, for example at home and at school, not just "acting up at home" or "only losing focus in class".
+  3. They need to be considered against developmental milestones: some ADHD-like behaviours can be normal at a certain stage of development. Only when difficulties persist, spread across settings and clearly differ from peers of the same age are they considered clinically concerning.
+  4. Observations from parents or teachers alone both have limits: each person only sees the child in a particular setting, and may be influenced by expectations, stress or circumstances. That's why an ADHD assessment needs to combine information from multiple sources.
+  - This information is meant to help parents understand and observe their child better, but it does not replace a diagnosis from a professional.
+
+  If the signs above:
+
+  - Persist over time
+  - Show up in many settings
+  - And cause real difficulties for the child
+  - Consider seeking a professional assessment to get the fullest and most appropriate picture for your child.
+
+  ## References
+
+  - NICE Guideline (UK): ADHD in children: https://www.nice.org.uk/guidance/ng87
+  - WHO ICD-11 (ADHD): https://icd.who.int/browse11/l-m/en...
+  - American Academy of Pediatrics – Clinical Practice Guideline (summary): https://publications.aap.org/.../144/4/e20192528/38593
+  - Narad et al., 2014 – Parent–Teacher Agreement in ADHD (OA): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4004196/
 ---
 ADHD ở trẻ em không chỉ là “nghịch ngợm” hay “khó ngồi yên”.
 

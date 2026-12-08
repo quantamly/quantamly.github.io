@@ -6,6 +6,18 @@ source: facebook
 summary: "Một đứa trẻ lớn lên trong căn nhà vắng bóng bố mẹ vì lịch làm việc bận rộn, ngày ngày làm bạn với máy tính và ti-vi. Ký ức đó vô tình gieo vào tâm trí đứa trẻ một quy tắc ngầm: “khi có việc gì xảy ra, mình phải tự xoay sở.”"
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/khi-quy-tac-cu-khong-con-phu-hop.jpg
+body_en: |-
+  A child grows up in a house where their parents are rarely around because of busy work schedules, spending their days with the computer and the TV. That memory quietly plants an unspoken rule in the child's mind: "when something happens, I have to manage on my own."
+
+  ![When old rules no longer fit the present](/img/blog/fb/khi-quy-tac-cu-khong-con-phu-hop-1.jpg)
+
+  Over time, this rule shapes independent, proactive adults who rarely bother anyone. Yet that very strength quietly sets a mental trap when events beyond their control come along.
+
+  When pressure passes a threshold and the self feels threatened, the mind tends to reach for old rules, the well-worn ways of thinking that once helped us through adversity. Asking for help gets equated with incompetence, as difficulties suddenly turn into a test of personal ability. The loop of taking everything on alone, quietly enduring and building up anxiety then settles in as if it were a natural part of growing up.
+
+  In the counselling room, this is exactly when a client needs someone alongside them to build psychological flexibility. That doesn't mean forcing yourself to think positively or rejecting the independence you have. The smallest first step is recognising that the current urge to carry it all alone is just a defensive reflex learned in the past, one that doesn't reflect reality and no longer helps in the present.
+
+  When we become more flexible in how we see problems and learn to step back from old rules, real adaptation begins, here, in the present. Asking for support when you need it doesn't diminish the value of independence; it's an active choice to solve problems more effectively.
 ---
 Một đứa trẻ lớn lên trong căn nhà vắng bóng bố mẹ vì lịch làm việc bận rộn, ngày ngày làm bạn với máy tính và ti-vi. Ký ức đó vô tình gieo vào tâm trí đứa trẻ một quy tắc ngầm: “khi có việc gì xảy ra, mình phải tự xoay sở.”
 

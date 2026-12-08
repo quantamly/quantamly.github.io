@@ -6,6 +6,24 @@ source: facebook
 summary: "Tháng đầu năm, phòng gym đông nghịt. Tới tháng 3, ta lại thấy những gương mặt thân quen dần... biến mất. Chuyện này năm nào cũng lặp lại. Người ta đặt mục tiêu tập thể dục, dậy sớm, đọc sách, học thêm kỹ năng, sống \"heo-tì\" hơn."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/vi-sao-du-dinh-nam-moi-ngom-som.jpg
+body_en: |-
+  In the first month of the year, the gym is packed. By March, we watch the familiar faces gradually... disappear.
+
+  ![Why do New Year's resolutions so often "die" early?](/img/blog/fb/vi-sao-du-dinh-nam-moi-ngom-som-1.jpg)
+
+  This happens every year. People set goals to exercise, get up early, read, learn new skills, live more "healthily". Not because they aren't serious. But because most of those goals exist only in their heads, or are announced on social media too widely and too soon, and quietly turn into invisible pressure.
+
+  Plenty of behavioural research shows that what helps people keep acting isn't stronger determination, but having the right companion. Not judging. Not giving orders. Just being there.
+
+  That's why the right companion is rarely a parent, a boss, or anyone in a "managing" role. The pressure of authority tends to increase avoidance rather than spur action. What helps is usually a close friend, someone who understands you, close enough to give a gentle nudge, but safe enough that you don't have to get defensive.
+
+  It's the same in therapy. A therapist doesn't just "sit and listen for the sake of it". A very important part of therapy is the companionship that helps keep you accountable for action: together with the client, they design things small enough to start, realistic enough to do, and clear enough to check back on. Not to judge, but to keep intentions from drifting away amid countless other demands of life.
+
+  That's also why ChatGPT, however smart it is, still can hardly replace a therapist in helping someone change their behaviour. AI can make suggestions. But it isn't present. It doesn't follow along. Nor does it come back with you when you've fallen out of step.
+
+  Lasting change is rarely something you should do alone. Sometimes having a companion is what helps us keep the promises we make to ourselves.
+
+  - If you're interested, you can read more about external commitment and social accountability in the post on the RevoMind page.
 ---
 Tháng đầu năm, phòng gym đông nghịt. Tới tháng 3, ta lại thấy những gương mặt thân quen dần... biến mất.
 

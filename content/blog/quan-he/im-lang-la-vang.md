@@ -7,6 +7,28 @@ tags: [nam-gioi]
 summary: "Mấy ông bạn ngồi với nhau từ bảy giờ tối tới mười giờ đêm. Nói chuyện bóng đá, chuyện công việc, chuyện thằng nào sắp cưới. Không ai hỏi người kia dạo này có ổn không."
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/im-lang-la-vang.jpg
+body_en: |-
+  A few guys sit together from seven in the evening until ten at night. They talk about football, about work, about which one of them is getting married soon. Nobody asks the others whether they've been OK lately. The scene is so familiar there's hardly anything to discuss.
+
+  In East Asian cultures shaped by Confucianism, like Vietnam, a thousand years have built a monument to the model man: speaks little, does a lot, loves his wife and children, and is the pillar of the family. And a pillar isn't allowed to wobble.
+
+  This mould quietly discourages men from finding a pressure valve. After years of growing up with few chances to practise naming and sharing emotions, along with the lesson etched in their heads that "men don't cry, men have to be strong", suppression (expressive suppression) becomes the default mechanism.
+
+  And the price of this mechanism is not small. Men die by suicide more often than women in almost every country, while only a very small number have sought professional support in the past year. This gap is what's really worrying.
+
+  Silence in itself isn't automatically harmful. The harm comes when a person has no channel at all to release and process their emotions. A man who doesn't say much at the family dinner table but can still open up to a close friend after a game of pickleball is doing better than someone who has no one at all for some "real talk."
+
+  In a conversation with VOV World, Quân said that in men, silence and anger may look like opposites but can be the result of the same problem: emotions building up without finding a way out.
+
+  Processing emotions effectively usually takes two things: getting the body out of a stressed state, and looking at what this thing really means to you that it bothers you so much. A cold beer after a football match can handle the first. The second is what takes time, and expertise.
+
+  Once you've talked it through, you "know" you're angry. "Understanding" means knowing why you're angry to that degree. And that piece of the puzzle usually lies somewhere further away and only comes to light through the way a counsellor asks questions.
+
+  Having a close friend willing to sit and listen to you is already precious, and for most guys that's the first door. Friends are good at making you feel lighter. But asking further, all the way to the bottom, takes expertise, and you can hardly blame them, because some things you can talk about forever without getting anywhere, and the more you talk, the heavier it feels.
+
+  That's where a counsellor is different, because their expertise is precisely to keep asking until you see what you haven't yet seen. A few hours of being yourself, of opening up freely, with someone helping you name exactly what's weighing on your shoulders. Venting gets you through one evening, but understanding is what stops it from leading you around by the nose.
+
+  This week, guys, try noticing a few things about yourselves: how you're sleeping, whether you clench your jaw a lot, whether you snap over things that don't matter, whether when you get home you just want to sit at the computer, turn on the TV and not talk to anyone. The body and behaviour are where suppressed emotions show up first. Once you've noticed them, tell a close mate. And if you've already talked and still feel heavy inside, and these signs last more than two weeks, that's when you need a bro with professional training to sit with you.
 ---
 Mấy ông bạn ngồi với nhau từ bảy giờ tối tới mười giờ đêm. Nói chuyện bóng đá, chuyện công việc, chuyện thằng nào sắp cưới. Không ai hỏi người kia dạo này có ổn không. Cảnh tượng này quen thuộc tới mức chẳng có gì để bàn luận nhiều.
 

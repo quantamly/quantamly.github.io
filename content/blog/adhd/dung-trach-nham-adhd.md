@@ -7,6 +7,20 @@ tags: [phu-huynh]
 summary: "Nhiều khi ta trách nhầm vì nhìn ADHD qua hành vi bề mặt, thay vì nhìn vào cách não và môi trường đang tương tác với nhau. Một số cách tiếp cận giúp ích hơn là:"
 # TODO review: date is approximate; check facts/sources; check client details are anonymised
 photo: /img/blog/covers/dung-trach-nham-adhd.jpg
+body_en: |-
+  We often misplace blame because we look at ADHD through surface behaviour, instead of how the brain and the environment are interacting.
+
+  ![Don't misplace blame: look at ADHD through how the brain and environment interact](/img/blog/fb/dung-trach-nham-adhd-1.jpg)
+
+  Some more helpful approaches are:
+
+  1. Don't rush to label something a "disorder" before seeing how much it really affects someone,
+  2. Don't reduce "knowing but not doing" to a lack of willpower,
+  3. And don't put all the blame on phones, but look at where the digital environment is making things worse.
+
+  When we change how we see it, we also change how we help: from pushing the individual → to adjusting conditions, structure and support so they fit better.
+
+  Read more here: RevoMind
 ---
 Nhiều khi ta trách nhầm vì nhìn ADHD qua hành vi bề mặt, thay vì nhìn vào cách não và môi trường đang tương tác với nhau.
 

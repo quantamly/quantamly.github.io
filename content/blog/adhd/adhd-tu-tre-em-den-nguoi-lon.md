@@ -6,6 +6,34 @@ source: facebook
 summary: "Trong tuần vừa qua, RevoMind tập trung làm rõ ADHD không chỉ là vấn đề của trẻ em, mà là một đặc điểm phát triển thần kinh có thể kéo dài sang tuổi trưởng thành, với các biểu hiện thay đổi theo bối cảnh và yêu cầu cuộc sống."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); some reference URLs are truncated (…) — replace with full links; mentions UpMind/RevoMind — reword; check facts/sources
 photo: /img/blog/covers/adhd-tu-tre-em-den-nguoi-lon.jpg
+body_en: |-
+  Over the past week, RevoMind focused on making clear that ADHD isn't only a children's issue, but a neurodevelopmental trait that can continue into adulthood, with signs that change depending on context and life's demands.
+
+  ![ADHD from childhood to adulthood: the core points to understand correctly](/img/blog/fb/adhd-tu-tre-em-den-nguoi-lon-1.jpg)
+
+  1. In children, ADHD isn't just being "hyperactive".
+
+  Recognising it needs to be based on signs that persist, appear in many settings (home, school, other activities), and above all on the degree of impairment in learning, relationships and daily life — not just on a few surface behaviours.
+
+  2. Assessing ADHD is a process, not a checklist.
+  - Clinical diagnostic frameworks emphasise combining multiple sources of information, considering developmental milestones, and understanding the limits of parent or teacher reports on their own.
+  3. As children with ADHD grow up, the difficulties may not disappear but change form.
+
+  In adults, ADHD usually shows less outward hyperactivity but stands out in executive difficulties such as starting and sustaining work, organising, managing time, keeping a daily routine and carrying long-term responsibilities.
+
+  4. ADHD in adults isn't rare and directly affects the process of "adulting".
+
+  Research shows that a significant share of adults continue to have ADHD traits, often only recognised late when the coping structures they relied on before (school structure, class timetables, family reminders...) are no longer enough.
+
+  Understanding ADHD correctly isn't about labelling, but about moving from self-blame to seeking a proper assessment and redesigning how support is given — for children, for adults, and for families themselves.
+
+  ## References
+
+  - NICE guideline – ADHD (NG87): https://www.nice.org.uk/guidance/ng87
+  - Meta-analysis on the prevalence of ADHD in adults: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7015171/
+  - Cohort study on developmental trajectories & functional impact (PDF): https://bmcpsychiatry.biomedcentral.com/.../s12888-021...
+  - Note: This content is for information only and does not replace professional assessment and diagnosis.
+  - Understand correctly to support correctly, because no two brains are alike.
 ---
 Trong tuần vừa qua, RevoMind tập trung làm rõ ADHD không chỉ là vấn đề của trẻ em, mà là một đặc điểm phát triển thần kinh có thể kéo dài sang tuổi trưởng thành, với các biểu hiện thay đổi theo bối cảnh và yêu cầu cuộc sống.
 

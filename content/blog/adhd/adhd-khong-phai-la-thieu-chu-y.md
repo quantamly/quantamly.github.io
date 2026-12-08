@@ -9,6 +9,26 @@ summary: "Khó khăn lớn nhất của người có ADHD thường không phả
 summary_en: "The hardest part of ADHD usually isn't focus. It's three sticking points: starting (Start), keeping pace (Stay) and shifting tasks (Switch)."
 # REVIEW: confirm date (approximate, from Facebook)
 photo: /img/blog/covers/adhd-khong-phai-la-thieu-chu-y.jpg
+body_en: |-
+  Many people think ADHD means being unable to focus. But what people with ADHD often struggle with most is actually getting started.
+
+  ![ADHD isn't a "lack of attention". So what is it?](/img/blog/fb/adhd-khong-phai-la-thieu-chu-y-1.jpg)
+
+  ## Three sticking points: Start, Stay, Switch
+
+  - **Start:** knowing exactly what needs doing, but not being able to begin.
+  - **Stay:** losing the rhythm mid-task, reaching for the phone without even noticing.
+  - **Switch:** jumping between tasks constantly, or the opposite, sinking too deep into a small detail, and ending the day without finishing anything.
+
+  After a day like that, many people conclude: "I'm lazy."
+
+  ## Not laziness, but executive function
+
+  Research on ADHD shows these difficulties are tied to executive functions, the group of skills that helps the brain start, sustain and redirect attention. It's about how the machinery works, not about character or willpower.
+
+  So the useful question isn't "Why don't I do it?", but: **"What's the smallest first step I can take?"**
+
+  The *Start – Stay – Switch* series goes through each sticking point, beginning with why [you understand but still can't do it](/blog/adhd/hieu-roi-ma-van-khong-lam-duoc/).
 ---
 Nhiều người nghĩ ADHD có nghĩa là không tập trung được. Nhưng thứ làm người có ADHD gặp nhiều khó khăn nhất thường lại là bước khởi động.
 

@@ -6,6 +6,52 @@ source: facebook
 summary: "Năm mới đã đến bên thềm và chắc hẳn giờ đây các bạn đều đang hứng khởi ấp ủ những dự định và kế hoạch cho tương lai?"
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); merged from a 2-part series — smooth the join at “Phần 2”; check facts/sources
 photo: /img/blog/covers/nam-moi-ban-dang-co-du-dinh-gi.jpg
+body_en: |-
+  The new year is at the door, and surely you're all excitedly nurturing plans and intentions for the future? That's the dream, yet for some reason you hesitate, not knowing where to start, and then put it off to wait for the day you feel truly confident enough to get going. But when that day is, when you'll actually start, you don't know.
+
+  ![The new year is here: what are your plans? — image 1/2](/img/blog/fb/nam-moi-ban-dang-co-du-dinh-gi-1.jpg)
+
+  Aren't these doubts exactly why, looking back on the past year, you regret not starting sooner, not being braver in facing the challenges in front of you?
+
+  There's no denying that confidence plays an important role in making decisions, making plans and pursuing new goals, especially in the first days of the year, because it's the foundation that helps you feel sure of yourself, and a launchpad for progress at work and in study as well as satisfaction in life.
+
+  On the other hand, waiting for "the right moment" can also become a trap with some unwanted consequences, like missing a rare opportunity or hesitating when you need to act. For example, if you're facing an emergency at work, you need to act promptly and decisively even if you're not 100% sure of your decision. In these cases, we need to trust our gut and act decisively with the limited but available information and resources we have.
+
+  So what causes this state of "waiting for confidence", and how can you overcome its negative effects?
+
+  "In fact, there were no roads on earth; when many people walk the same way, it becomes a road" - Lu Xun
+
+  ![The new year is here: what are your plans? — image 2/2](/img/blog/fb/nam-moi-ban-dang-co-du-dinh-gi-2.jpg)
+
+  ## Part 2
+
+  The new year is here. Surely you're all nurturing plans and intentions for the time ahead? That's the dream, yet for some reason you hesitate, not knowing where to start, and then put it off to wait for the day you feel truly confident. But when that day will be, and whether it will really come, none of us knows.
+
+  Following on from Part I, there are 3 main factors behind "waiting for confidence":
+
+  - Psychological causes, e.g. fear of failure; perfectionism; post-holiday blues.
+  - Social causes, e.g. financial pressure.
+  - Biological causes, e.g. changes in cortisol levels; lack of natural light.
+
+  Fortunately, all of us can face and overcome "waiting for confidence", a common excuse for procrastination these days, in the following ways:
+
+  - Set goals and manage your time.
+
+  Setting a few specific, achievable goals will help you feel more confident in your ability to succeed, and in turn give you a sense of control over your life. Make your plans concrete by sitting down and arranging your schedule for the next 1–2 weeks; balance time for work, study and rest; break your long-term goals into smaller pieces so they're easier to carry out.
+
+  Take care of your health as best you can.
+
+  Only with plenty of good health can you face thorny challenges. With healthy body and mind, you'll feel more ready to step out into the world. Taking care of your health includes making sure you get good-quality sleep, exercising regularly and eating a healthy diet.
+
+  Face challenges head-on.
+
+  Confidence often comes from facing and overcoming challenges. You may stumble a number of times, but getting back up and carrying on like a child is what lays the foundation for confidence in yourself, the confidence that "however hard it gets, I won't give up!". By accepting challenges and working to overcome them, you can build a resilient fighting spirit.
+
+  Talk with psychology and mental health professionals.
+
+  "Waiting for confidence" is a barrier each of us needs to get past at the start of the year, when all our plans and intentions keep running into unwanted setbacks. Without early intervention, procrastination can lead to many negative effects on your mental and physical health. That's why we always advise people going through a period of procrastination and feeling lost to seek help from mental health professionals.
+
+  "In fact, there were no roads on earth; when many people walk the same way, it becomes a road" _ Lu Xun
 ---
 Năm mới đã đến bên thềm và chắc hẳn giờ đây các bạn đều đang hứng khởi ấp ủ những dự định và kế hoạch cho tương lai? Ước mơ là như thế, tuy nhiên không hiểu sao bạn lại chần chừ không biết nên bắt đầu từ đâu và rồi lại trì hoãn để đợi chờ ngày bản thân cảm thấy thực sự tự tin để bắt tay vào việc. Nhưng ngày ấy là khi nào, lúc nào là lúc bạn bắt đầu thì bạn lại không biết.
 

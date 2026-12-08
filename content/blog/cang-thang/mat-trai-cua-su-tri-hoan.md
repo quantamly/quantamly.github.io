@@ -6,6 +6,16 @@ source: facebook
 summary: "Sự trì hoãn (Procrastination) là tốt hay là xấu còn tùy thuộc vào hoàn cảnh của mỗi người. Một mặt, sự trì hoãn có thể khiến chúng ta chần chừ khi đưa ra những quyết định hay hành động cần thiết để tiến bước trong cuộc sống."
 # REVIEW: imported from the RevoMind page; date = real publish date (Meta Business Suite); check facts/sources
 photo: /img/blog/covers/mat-trai-cua-su-tri-hoan.jpg
+body_en: |-
+  Whether procrastination is good or bad depends on each person's situation. On one hand, procrastination can make us hesitate over the decisions or actions we need to move forward in life. On the other hand, it can give us more time to reflect on a tricky problem, unlock our "creative" box, and maximise our performance before we get down to the work.
+
+  ![The “flip side” of procrastination](/img/blog/fb/mat-trai-cua-su-tri-hoan-1.jpg)
+
+  Usually, procrastination only shows up when you're asked to deal with boring tasks, or when the situation isn't fully urgent. On the other hand, you won't procrastinate when you have the chance to pursue your own passion, even if it seems meaningless to the rest of society.
+
+  When we're procrastinating, it's as if our mind is trying to tell us: "Is this really necessary?" or "Will doing this help me grow?" So the moment you notice yourself procrastinating on a task, use the time to reconsider whether there's a way to make this seemingly boring task serve your future path (for example, the skills or relationships you could build), or take an overall look at whether the task really suits who you are and where you're heading.
+
+  "The habit of finding more pleasure in thought than in action is a safeguard against unwisdom and excessive love of power, a means of preserving serenity in misfortune and peace of mind among worries." - Bertrand Russell
 ---
 Sự trì hoãn (Procrastination) là tốt hay là xấu còn tùy thuộc vào hoàn cảnh của mỗi người. Một mặt, sự trì hoãn có thể khiến chúng ta chần chừ khi đưa ra những quyết định hay hành động cần thiết để tiến bước trong cuộc sống. Mặt khác, việc trì hoãn lại giúp ta có thêm thời gian để suy ngẫm về một vấn đề hóc búa, mở khoá chiếc hộp “sáng tạo,” và tối đa hoá hiệu năng trước khi bắt tay vào xử lý công việc.
 

@@ -6,6 +6,58 @@ source: facebook
 summary: "Những kỳ nghỉ lễ luôn được xem là khoảng thời gian thư giãn, đoàn tụ cùng gia đình, vui chơi với bạn bè, và trao nhau những món quà ý nghĩa."
 # REVIEW: imported from the RevoMind page; date APPROXIMATE (Business Suite showed none); some reference URLs are truncated (…) — replace with full links; check facts/sources
 photo: /img/blog/covers/giang-sinh-va-holiday-blues.jpg
+body_en: |-
+  The holidays are always seen as a time to relax, reunite with family, have fun with friends and exchange meaningful gifts. But reality isn't always what we imagine: you worry when you see your parents coming home later, looking disappointed, sighing more and constantly thinking about money; or you feel each day dragging by, with a sense of discouragement, fatigue and sleepiness, not even caring about what to eat tonight to make things a little less dull. What's going on?
+
+  ![“Oh no, is Christmas coming already?” When the holidays feel heavy](/img/blog/fb/giang-sinh-va-holiday-blues-1.jpg)
+
+  Quite possibly you're experiencing a mood disturbance often called the "holiday blues" ("blues" in English refers to melancholy and low spirits). Known in clinical circles as "Seasonal Affective Disorder", it is characterised by sad, anxious or irritable moods as the holiday season approaches, with symptoms lasting 2 weeks or more. Some typical signs and symptoms of the "holiday blues" are:
+
+  - Changes in daily routines (sleep quality, eating habits, appetite...)
+  - Low energy and little interest in your favourite activities.
+
+  So what causes such a particular condition? Through research, therapists and researchers have identified the main causes of SAD and grouped them into three categories:
+
+  - Psychological causes
+  - Unrealistic expectations, e.g. comparing your holiday experience with other people's or with your own in the past (especially on social media such as Instagram, Facebook...)
+  - Negative thinking, e.g. regretting what you did and didn't do in the past year, while worrying about an uncertain future as a global economic crisis looms.
+  - Loneliness and homesickness, e.g. not being able to spend time with family and close friends (perhaps because of a loss in the family, or studying or working far from home...)
+  - Social causes
+  - A packed holiday schedule, e.g. being swamped by a to-do list that includes shopping, cleaning, cooking, receiving guests, New Year visits, going back to your hometown and countless other things
+  - Sensitive personal questions from relatives you haven't seen in a long time, e.g. questions about grades, marriage plans, future careers...
+  - Unhealthy habits due to the non-stop holiday pace, e.g. drinking a lot, lack of sleep, dressing too lightly for the cold to look good at Tết...
+  - Biological causes
+  - Cold weather forces the body to work harder to stay warm, lowering energy and activity levels
+
+  Lack of sunlight, together with disruptions to daily routines (during the holidays), makes it harder for the brain to regulate neurotransmitters (specifically serotonin, melatonin and dopamine)
+
+  Indeed, during the year-end holidays, our mothers are always busy with countless tasks, while our fathers struggle to balance the family's finances, especially given a global socio-economic outlook that isn't very bright for the next few years. That's also why "financial pressure" and "a packed schedule" are two of the most common causes of the "holiday blues" in adults, seriously affecting what should be a happy and relaxing holiday. It's why our dear parents are more easily irritated, complain more, and feel tired during the holidays.
+
+  Fortunately, all of us can cope with the "holiday blues" using a few strategies:
+
+  ## Be more realistic about your own expectations
+
+  Instead of dwelling on the past or worrying about the future, try focusing on the present. After all, you're still on holiday, and enjoying the present is the most meaningful gift you can give yourself. Joining in preparations for a family trip, sharing the ups and downs of the past year with loved ones, and paying attention to every little thing, from washing the dishes after the family's Tết meal to talking and connecting with relatives you haven't seen in a long time, are things you can start doing to help yourself through the "holiday blues".
+
+  ## Be more selective about the relationships around you
+
+  Although the holidays are a time for family reunions, they're also a time for you to unwind after a year of studying, working and earning a living. So you have every right to choose and prioritise who to spend time with (including yourself), making sure you spend quality time and fulfil your family obligations while still getting quality rest and fun before going back to work after the holidays. You could put time with family first in your holiday schedule, then arrange to see close friends, and finally the people you need to see and keep good relationships with so your life keeps growing (e.g. your network, business partners, bosses...)
+
+  ## Try to keep a healthy rhythm as much as you can
+
+  Don't forget to keep up a healthy lifestyle, including regular exercise, a nutritious diet and enough sleep. When your body is healthy and cared for, your psychological resilience will be stronger too, helping you cope well with the pressures of the holidays
+
+  Talk to people with expertise in psychology and mental health
+
+  SAD, or the "holiday blues", is a mood disturbance that is not too serious, lasts a short time, and usually only occurs during holiday seasons and cold months. However, without early intervention, it can worsen into clinical depression or anxiety, or in the worst case, thoughts of death or suicide. That's why we always encourage anyone experiencing any of the signs above, or going through any of the triggers mentioned, to seek help from psychology and mental health professionals (psychologists, counsellors, coaches, psychiatrists...)
+
+  "If you are distressed by anything external, the pain is not due to the thing itself, but to your estimate of it; and this you have the power to revoke at any moment." - Marcus Aurelius
+
+  ## References
+
+  - American Psychiatric Association. (2020, October). Seasonal Affective Disorder (SAD). Psychiatry.org - Seasonal Affective Disorder (SAD). Retrieved December 22, 2022, from https://www.psychiatry.org/.../seasonal-affective-disorder
+  - Mind. (2022, April). Seasonal affective disorder (SAD). Mind. Retrieved December 22, 2022, from https://www.mind.org.uk/.../seasonal-affective.../about-sad/
+  - National Institute of Mental Health. (2020, October). Seasonal affective disorder - National Institute of Mental Health. National Institute of Mental Health. Retrieved December 22, 2022, from https://www.nimh.nih.gov/.../seasonal-affective-disorder
 ---
 Những kỳ nghỉ lễ luôn được xem là khoảng thời gian thư giãn, đoàn tụ cùng gia đình, vui chơi với bạn bè, và trao nhau những món quà ý nghĩa. Nhưng thực tế thì không như những gì chúng ta thường nghĩ: Bạn lo lắng khi thấy bố mẹ về muộn hơn cùng vẻ mặt thất vọng, thở dài nhiều hơn và suy nghĩ thường trực về chuyện tiền bạc; hay bạn cảm thấy rằng mỗi ngày đang trôi chậm lại cùng với cảm giác chán nản, mệt mỏi, buồn ngủ, không muốn đoái hoài kể cả chuyện nghĩ ra tối nay phải ăn gì cho bớt chán đây. Chuyện gì đang xảy ra vậy?
 
