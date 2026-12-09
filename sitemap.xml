@@ -38,13 +38,13 @@
   </url>
   <url>
     <loc>https://quantamly.com/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://quantamly.com/blog/adhd/</loc>
-    <lastmod>2026-02-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -89,6 +89,12 @@
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://quantamly.com/blog/adhd/ai-cung-co-mot-chut-adhd/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://quantamly.com/blog/tham-van/nguoi-ho-tro-tam-ly-la-ai/</loc>
