@@ -635,7 +635,7 @@ def build_post(p, posts):
     {('<p class="tags">' + tags + '</p>') if tags else ''}
     {series_box}
     <div class="author">
-      <img src="/assets/portrait.jpg" alt="ThS. Vũ Anh Quân" width="72" height="72" loading="lazy">
+      <img src="/img/author.jpg" alt="ThS. Vũ Anh Quân" width="72" height="72" loading="lazy">
       <div>
         <p class="who" data-vi="ThS. Vũ Anh Quân" data-en="Quan Anh Vu, MSW">ThS. Vũ Anh Quân</p>
         {bi('p', 'Thạc sĩ Công tác Xã hội Lâm sàng (Hoa Kỳ). Tham vấn tâm lý, đào tạo và tư vấn chiến lược về sức khỏe tinh thần.', 'Master of Social Work, clinical (USA). Counseling, training and strategic consulting in mental health.', 'bio')}
