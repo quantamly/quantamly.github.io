@@ -12,9 +12,13 @@ body_en: |-
   ![How much is stress affecting you? — image 1/2](/img/blog/revomind/anh-huong-cua-stress-1.jpg)
 
   ![How much is stress affecting you? — image 2/2](/img/blog/revomind/anh-huong-cua-stress-2.jpg)
+
+  If you recognise a few of these signs in yourself, that's the moment to slow down and look after your sleep, meals and movement before they turn into a bigger problem. To understand stress from the ground up, read [What is stress, and why is it so scary?](/blog/cang-thang/stress-la-gi/)
 ---
 Hãy cùng tìm hiểu sơ về những ảnh hưởng này nhé
 
 ![Stress ảnh hưởng đến bạn ở mức nào? — hình 1/2](/img/blog/revomind/anh-huong-cua-stress-1.jpg)
 
 ![Stress ảnh hưởng đến bạn ở mức nào? — hình 2/2](/img/blog/revomind/anh-huong-cua-stress-2.jpg)
+
+Nếu bạn nhận ra mình ở vài dấu hiệu trên, đó là lúc nên chậm lại và chăm cho giấc ngủ, bữa ăn, vận động trước khi chúng thành vấn đề lớn hơn. Muốn hiểu stress từ gốc, bạn có thể đọc thêm bài [Stress là gì? Sao lại đáng sợ?](/blog/cang-thang/stress-la-gi/)

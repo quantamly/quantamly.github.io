@@ -17,6 +17,8 @@ body_en: |-
   ![Exam pressure — image 3/4](/img/blog/revomind/ap-luc-thi-cu-3.jpg)
 
   ![Exam pressure — image 4/4](/img/blog/revomind/ap-luc-thi-cu-4.jpg)
+
+  You don't need to use all six at once. Pick the one that suits you best and try it during this week of revision. [Tips for easing exam-season stress](/blog/cang-thang/meo-giam-cang-thang-mua-thi/) has a few more small ideas for the days right before an exam.
 ---
 Mỗi khi mùa thi cử đến gần là bạn lại vùi đầu trong sách vở cùng áp lực từ nhiều phía khiến bạn mệt mỏi, và kiệt sức. Từ đó dẫn đến việc chán nản trong học tập. Upmind xin chia sẻ 6 tips để kiểm soát được bản thân trước những áp lực đa phía giúp bạn tự tin hơn trong các mùa thi cử tới!
 
@@ -27,3 +29,5 @@ Mỗi khi mùa thi cử đến gần là bạn lại vùi đầu trong sách v�
 ![Áp lực thi cử — hình 3/4](/img/blog/revomind/ap-luc-thi-cu-3.jpg)
 
 ![Áp lực thi cử — hình 4/4](/img/blog/revomind/ap-luc-thi-cu-4.jpg)
+
+Bạn không cần áp dụng cả sáu cách cùng lúc. Hãy chọn một cách hợp với mình nhất và thử ngay trong tuần ôn thi này. Bài [Mẹo giảm căng thẳng mùa thi](/blog/cang-thang/meo-giam-cang-thang-mua-thi/) có thêm vài gợi ý nhỏ cho những ngày sát kỳ thi.
