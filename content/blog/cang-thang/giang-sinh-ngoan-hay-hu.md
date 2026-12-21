@@ -21,6 +21,8 @@ body_en: |-
 
   Once you've unhooked from the judgement, you return to your values. Values answer the question: how do I want the people I love to remember me? A Tết bonus is a goal; once you reach it, it's done, but values are something we can always pursue regardless of results. For example, "doing my work with integrity" can mean checking a report one more time even though you know your boss won't read to the last page. "Never stop learning" can mean asking a colleague how they handled a tricky case instead of pretending you already know. "Being a teammate people can rely on" can mean taking a difficult task off the plate of a new junior colleague. With family, "being a child who listens" can mean listening to your dad tell the same old story for the tenth time without pulling out your phone. "Being a present parent" can mean fifteen minutes reading your child a bedtime story, even on deadline days. "Being a friend people can count on" can mean a message checking in on a friend who's just lost their job. "Living healthily" can mean two runs a week, even on cold December days.
 
+  ![Have you been "nice" or "naughty" this Christmas?](/img/blog/fb/giang-sinh-ngoan-hay-hu-1.jpg)
+
   It may sound cheesy, but acting on your values has an evidence base in psychology. In 2005, psychologist David Creswell's team had 85 people write about a value that mattered to them before a stressful challenge, and found their levels of the stress hormone cortisol rose clearly less than those of the control group. A 2015 meta-analysis of 144 trials also found that people reminded of their values went on to change their health behaviours more. This is also why asking for a calligraphy character at the Temple of Literature still feels relevant to people long out of school: the word Health carries a far more lasting weight than a goal of losing 5 kilos that's abandoned by March.
 
   Tonight, before the Santa in your head gets a chance to check his book, try spending ten minutes with pen and paper:
@@ -33,8 +35,6 @@ body_en: |-
   There are eight weeks left until Tết, so to keep from running out of battery, schedule your days in time blocks. One block for work, one for preparing for Tết, one for family and one for yourself to recover, written clearly in your calendar like an important appointment with yourself.
 
   Happy Monday, and wishing everyone a warm and peaceful end of the year!
-
-  ![Have you been "nice" or "naughty" this Christmas?](/img/blog/fb/giang-sinh-ngoan-hay-hu-1.jpg)
 
   ## References
 
@@ -58,6 +58,8 @@ Liệu pháp Chấp nhận và Cam kết (Acceptance and Commitment Therapy, ACT
 
 Gỡ được lời phán xét rồi thì mình quay về với giá trị (values). Giá trị thì trả lời cho câu hỏi: mình muốn những người thân yêu nhớ về mình là người thế nào? Thưởng Tết là một mục tiêu, một khi đạt được thì hoàn thành, nhưng giá trị thì chúng ta có thể luôn luôn theo đuổi bất kể thành quả. Chẳng hạn "làm nghề tử tế" có thể là kiểm lại báo cáo thêm một lượt dù biết sếp chẳng đọc tới trang cuối. "Học hỏi không ngừng" có thể là hỏi lại đồng nghiệp cách họ xử lý một ca khó, thay vì giả vờ đã biết. "Là người đồng đội đáng tin" có thể là gánh giúp cậu em mới vào một đầu việc đang khó. Với gia đình, "là người con biết lắng nghe" có thể là ngồi nghe bố kể chuyện ngày xưa tới lần thứ mười mà không rút điện thoại ra. "Là người bố, người mẹ có mặt" có thể là mười lăm phút đọc truyện cho con trước giờ ngủ, kể cả những hôm có deadline. "Là người bạn đáng tin" có thể là một tin nhắn hỏi thăm đứa bạn vừa mất việc. "Sống khoẻ" có thể là hai buổi chạy bộ mỗi tuần, kể cả vào những ngày lạnh tháng 12.
 
+![Giáng sinh năm nay bạn "ngoan" hay "hư"?](/img/blog/fb/giang-sinh-ngoan-hay-hu-1.jpg)
+
 Nghe thì có vẻ sến, nhưng hành động theo giá trị có cơ sở thực chứng trong tâm lý. Năm 2005, nhóm của nhà tâm lý học David Creswell cho 85 người viết về giá trị quan trọng với mình trước khi bước vào một thử thách gây căng thẳng, và thấy hormones căng thẳng cortisol của họ tăng ít hơn rõ rệt so với nhóm đối chứng. Một phân tích tổng hợp năm 2015 trên 144 thử nghiệm còn thấy những người được nhắc về giá trị của mình thì về sau thay đổi hành vi sức khoẻ nhiều hơn. Đây cũng là lý do tại sao việc xin chữ ở Văn Miếu vẫn relevant với những người đã rời ghế nhà trường, bởi vì từ Sức khoẻ có sức nặng bền bỉ hơn nhiều một mục tiêu giảm 5 cân mà đến tháng 3 đã bỏ dở.
 
 Tối nay, trước khi ông già Noel trong đầu kịp check sổ, ta hãy thử dành mười phút với giấy bút:
@@ -70,8 +72,6 @@ Tối nay, trước khi ông già Noel trong đầu kịp check sổ, ta hãy th
 Từ giờ đến Tết là còn tám tuần nữa, vậy nên để không cạn pin thì hãy lịch trình ngày ra thành từng khối (time block). Một khối cho công việc, một khối cho chuẩn bị Tết, một khối cho gia đình và một khối cho bản thân để phục hồi, được ghi vào lịch rõ ràng như một cuộc hẹn quan trọng với chính mình.
 
 Happy Monday và chúc mọi người một mùa cuối năm thật ấm áp và an yên!
-
-![Giáng sinh năm nay bạn "ngoan" hay "hư"?](/img/blog/fb/giang-sinh-ngoan-hay-hu-1.jpg)
 
 ## Tham khảo
 

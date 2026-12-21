@@ -16,6 +16,8 @@ body_en: |-
   - Cynicism towards yourself and everything else: feeling distant and disconnected from your work or workplace, leading to a loss of interest and productivity.
   - Reduced effectiveness at work: going to work tired and sluggish, losing focus during working hours, sometimes snapping at colleagues, and often calling in sick.
 
+  ![Burnout at work at the end of the year](/img/blog/photos/cuoi-nam-roi-ban-co-on-khong.jpg)
+
   So what risk factors can cause burnout at work? Besides the obvious cause of a workload and stress level that exceed your own limits, psychology and mental health experts have identified a number of causes of burnout and grouped them into 3 main categories:
 
   - Psychological causes
@@ -61,6 +63,8 @@ Rất có thể là bạn đang trải qua tình trạng “kiệt sức trong c
 - Tình trạng kiệt sức: cảm giác mệt mỏi, kiệt quệ về cả thể chất lẫn tinh thần.
 - Cảm giác hoài nghi bản thân và mọi việc: cảm giác xa cách, mất liên kết với công việc hay nơi làm việc, gây ra tình trạng mất hứng thú và năng suất trong công việc.
 - Không hiệu quả trong công việc: đi làm trong trạng thái mệt mỏi, uể oải, mất tập trung trong giờ làm, đôi khi cáu bẳn với đồng nghiệp, và hay xin nghỉ ốm.
+
+![Kiệt sức trong công việc dịp cuối năm](/img/blog/photos/cuoi-nam-roi-ban-co-on-khong.jpg)
 
 Vậy những yếu tố nguy cơ nào có thể gây ra hội chứng kiệt sức trong công việc? Ngoài một nguyên nhân rõ ràng là do khối lượng công việc và mức độ căng thẳng đang vượt quá giới hạn của bản thân, các nhà chuyên gia về tâm lý và sức khỏe tinh thần đã tổng hợp được một số nguyên nhân gây ra tình trạng kiệt sức và nhóm chúng thành 3 nhóm yếu tố chính:
 

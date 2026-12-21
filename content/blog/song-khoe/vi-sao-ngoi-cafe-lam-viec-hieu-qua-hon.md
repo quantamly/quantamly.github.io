@@ -31,11 +31,11 @@ body_en: |-
 
   Quân summarised these methods in the image. As for Linh, she now goes to that café every morning, bringing her daily checklist and leaving her phone tucked away in her backpack. It turns out discipline also needs something to lean on, and that something can perfectly well sit outside your own head.
 
-  Happy Monday, and wishing everyone a productive and peaceful new week!
-
   ![Why is working at a café more productive than working at home? — image 2/3](/img/blog/fb/vi-sao-ngoi-cafe-lam-viec-hieu-qua-hon-2.jpg)
 
   ![Why is working at a café more productive than working at home? — image 3/3](/img/blog/fb/vi-sao-ngoi-cafe-lam-viec-hieu-qua-hon-3.jpg)
+
+  Happy Monday, and wishing everyone a productive and peaceful new week!
 ---
 Chín giờ sáng thứ Hai, quán cafe làm việc trên phố đã kín bàn. Mỗi bàn một chiếc laptop, chẳng ai quen ai nhưng ai cũng cắm cúi làm. Trong đó có Linh, 25 tuổi, ba tháng trước nghỉ việc ở ngân hàng sau bốn năm để ra ngoài làm riêng. Linh chọn làm việc ở nhà, trong không gian yên tĩnh sau khi bố mẹ đã đều đi làm ở cơ quan. Bạn mở máy từ tám giờ mà cho đến mười một giờ vẫn đang trong trạng thái chuẩn bị: trả lời các nhóm Zalo, dọn bàn làm việc, rồi lại nghỉ ngắn bằng cách xem các reels mà các bạn gửi rồi lại chìm vào đó. Cả tuần cứ lặp lại như vậy, thời gian rảnh thì nhiều trong khi công việc hoàn thành thì ít khiến Linh bắt đầu nghi ngờ bản thân, tự trách mình lười. Thế mà sáng nay khi ra quán cafe co-work cạnh nhà, bủa vây bởi tiếng đánh máy lách cách, thì trong chưa đầy hai tiếng Linh đã hoàn thành tất cả các việc trong checklist ngày của mình. Không có thay đổi nào lớn dẫn đến cải thiện về hiệu suất của Linh ngoài việc thay đổi bối cảnh (context).
 
@@ -60,8 +60,8 @@ Sau đây là những phương pháp được trích xuất từ những nghiên
 
 Quân tóm lại các phương pháp này trong ảnh. Còn bạn Linh thì giờ sáng nào cũng ra quán cafe ấy, mang theo checklist của ngày và để điện thoại nằm yên trong balo. Hoá ra kỷ luật cũng cần một chỗ để tựa vào và chỗ đó hoàn toàn có thể nằm ngoài đầu mình.
 
-Happy Monday và chúc mọi người một tuần mới hiệu quả và an yên!
-
 ![Vì sao ngồi cafe làm việc lại hiệu quả hơn ở nhà? — hình 2/3](/img/blog/fb/vi-sao-ngoi-cafe-lam-viec-hieu-qua-hon-2.jpg)
 
 ![Vì sao ngồi cafe làm việc lại hiệu quả hơn ở nhà? — hình 3/3](/img/blog/fb/vi-sao-ngoi-cafe-lam-viec-hieu-qua-hon-3.jpg)
+
+Happy Monday và chúc mọi người một tuần mới hiệu quả và an yên!

@@ -18,6 +18,8 @@ body_en: |-
 
   Silence in itself isn't automatically harmful. The harm comes when a person has no channel at all to release and process their emotions. A man who doesn't say much at the family dinner table but can still open up to a close friend after a game of pickleball is doing better than someone who has no one at all for some "real talk."
 
+  ![A man standing alone at dusk](/img/blog/photos/im-lang-la-vang.jpg)
+
   In a conversation with VOV World, Quân said that in men, silence and anger may look like opposites but can be the result of the same problem: emotions building up without finding a way out.
 
   Processing emotions effectively usually takes two things: getting the body out of a stressed state, and looking at what this thing really means to you that it bothers you so much. A cold beer after a football match can handle the first. The second is what takes time, and expertise.
@@ -39,6 +41,8 @@ Khuôn mẫu này vô hình chung không khuyến khích anh em đàn ông tìm 
 Và cái giá phải trả của cơ chế này thì không nhỏ. Nam giới c.h.ế.t vì 44 nhiều hơn nữ giới ở gần như mọi quốc gia, trong khi chỉ một số rất ít từng tìm tới sự hỗ trợ chuyên môn trong năm vừa rồi. Chính khoảng trống này mới là chỗ đáng lo.
 
 Bản thân việc im lặng không tự động gây hại. Cái tai hại là khi một người không có bất cứ kênh nào để giải toả và xử lý cảm xúc. Một người đàn ông ít nói trong bữa cơm nhà nhưng vẫn tâm sự được với một ông bạn thân sau trận pick vẫn ổn hơn một người không có một ai để "real talk."
+
+![Một người đàn ông đứng một mình lúc chiều tối](/img/blog/photos/im-lang-la-vang.jpg)
 
 Trong buổi trò chuyện với VOV World, Quân nói rằng ở đàn ông thì sự im lặng và cáu giận trông thì có vẻ đối lập nhưng có thể lại là hệ quả của cùng một vấn đề: khi cảm xúc dồn lại mà không tìm được lối ra.
 

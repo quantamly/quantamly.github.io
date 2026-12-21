@@ -17,8 +17,6 @@ body_en: |-
 
   How we enter this delicate conversation has a huge effect on whether someone who is struggling actually seeks professional support, and whether their situation gets worse. This is one of the skills Quân trained the first group of 30 champions in for TekCare, the Employee Wellbeing programme focused on mental health first aid for Techcombank Vietnam staff. Quân was very honoured to be recommended by Intellect to help Techcombank become the first organisation in the North to pilot this programme.
 
-  Thank you to all the participants, all experienced trainers, coaches and leaders at the bank, for listening attentively and taking part so actively throughout the course, and for letting this younger "specialist" accompany you on this deeply humane and practical journey. See you at the next technical supervision session, where we'll troubleshoot together and sharpen our skills after a period of practising on your own, preparing thoroughly before bringing the programme to the whole bank. TekCare Techcombank!
-
   ![When someone beside you isn't OK, would you notice? — image 2/7](/img/blog/fb/khi-nguoi-ben-canh-khong-on-2.jpg)
 
   ![When someone beside you isn't OK, would you notice? — image 3/7](/img/blog/fb/khi-nguoi-ben-canh-khong-on-3.jpg)
@@ -30,6 +28,8 @@ body_en: |-
   ![When someone beside you isn't OK, would you notice? — image 6/7](/img/blog/fb/khi-nguoi-ben-canh-khong-on-6.jpg)
 
   ![When someone beside you isn't OK, would you notice? — image 7/7](/img/blog/fb/khi-nguoi-ben-canh-khong-on-7.jpg)
+
+  Thank you to all the participants, all experienced trainers, coaches and leaders at the bank, for listening attentively and taking part so actively throughout the course, and for letting this younger "specialist" accompany you on this deeply humane and practical journey. See you at the next technical supervision session, where we'll troubleshoot together and sharpen our skills after a period of practising on your own, preparing thoroughly before bringing the programme to the whole bank. TekCare Techcombank!
 ---
 Bộ Y tế ước tính cứ 8 người thì có 1 người mắc một trong mười rối loạn tâm thần phổ biến, nhiều nhất là lạm dụng rượu bia, rồi tới lo âu và trầm cảm. Nghĩa là nếu nhìn quanh mình, từ gia đình, bạn bè, tới đồng nghiệp, hàng xóm, rất có thể đang có ít nhất một người âm thầm chật vật với sức khoẻ tinh thần của họ mà ta không hay biết. Trên phạm vi toàn cầu, các rối loạn tâm thần nằm trong nhóm nguyên nhân hàng đầu khiến người ta phải sống chung với bệnh tật, lấy đi của một người nhiều năm lao động, chất lượng cuộc sống, và những mối quan hệ gần gũi nhất.
 
@@ -40,8 +40,6 @@ Một hôm đi cafe, bạn để ý rằng người bạn thân của mình dạ
 Ở một viễn cảnh khác, bạn được công ty cử đi tham dự khoá tập huấn kỹ năng sơ cứu sức khoẻ tinh thần, chứng nhận bởi MHFA International. Sau 2 ngày tập huấn liên tục và nhiều giờ thực tập cùng giảng viên là các chuyên gia tham vấn, trị liệu tâm lý, bạn quyết định dùng những kỹ năng mới này để tiếp cận bạn mình. Bạn hỏi sâu hơn, nghe kỹ hơn, và đưa anh đến đúng người có chuyên môn để hỗ trợ anh. Vài tháng sau, anh đã dừng uống rượu, thay bằng việc chạy bộ để dễ ngủ hơn. Hai vợ chồng cũng đang tham gia tham vấn cặp đôi, học cách san sẻ với nhau mà không phải dùng tới những lời lẽ nặng nề trước mặt con.
 
 Cách chúng ta bước vào cuộc nói chuyện tế nhị này có tác động rất lớn tới việc một người đang gặp khó khăn có thực sự tìm tới sự hỗ trợ chuyên môn hay không, và hoàn cảnh của họ có trở nên trầm trọng hơn hay không. Đây chính là một trong những kỹ năng Quân đã đào tạo cho nhóm 30 champions đầu tiên của TekCare, chương trình Employee Wellbeing tập trung vào sơ cứu sức khoẻ tinh thần cho cán bộ nhân viên Techcombank Việt Nam. Mình rất vinh dự khi được Intellect tiến cử để hỗ trợ Techcombank trở thành đơn vị đầu tiên pilot chương trình này tại miền Bắc.
-
-Cảm ơn các anh chị học viên, đều là những giảng viên, coach, leader kỳ cựu của ngân hàng, đã chú tâm lắng nghe và tích cực tham gia suốt khoá học, cho phép người em "chuyên môn" này được đồng hành cùng mọi người trên chặng đường rất nhân văn và thiết thực này. Hẹn gặp lại anh chị ở phiên giám sát kỹ thuật tới, nơi chúng ta cùng nhau gỡ rối và mài lại kỹ năng sau một thời gian anh chị tự tập luyện, chuẩn bị thật kỹ trước khi đưa chương trình đến với toàn thể ngân hàng. TekCare Techcombank!
 
 ![Khi người bên cạnh không ổn, liệu bạn có nhận ra? — hình 2/7](/img/blog/fb/khi-nguoi-ben-canh-khong-on-2.jpg)
 
@@ -54,3 +52,5 @@ Cảm ơn các anh chị học viên, đều là những giảng viên, coach, l
 ![Khi người bên cạnh không ổn, liệu bạn có nhận ra? — hình 6/7](/img/blog/fb/khi-nguoi-ben-canh-khong-on-6.jpg)
 
 ![Khi người bên cạnh không ổn, liệu bạn có nhận ra? — hình 7/7](/img/blog/fb/khi-nguoi-ben-canh-khong-on-7.jpg)
+
+Cảm ơn các anh chị học viên, đều là những giảng viên, coach, leader kỳ cựu của ngân hàng, đã chú tâm lắng nghe và tích cực tham gia suốt khoá học, cho phép người em "chuyên môn" này được đồng hành cùng mọi người trên chặng đường rất nhân văn và thiết thực này. Hẹn gặp lại anh chị ở phiên giám sát kỹ thuật tới, nơi chúng ta cùng nhau gỡ rối và mài lại kỹ năng sau một thời gian anh chị tự tập luyện, chuẩn bị thật kỹ trước khi đưa chương trình đến với toàn thể ngân hàng. TekCare Techcombank!

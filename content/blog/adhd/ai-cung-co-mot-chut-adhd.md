@@ -19,6 +19,8 @@ body_en: |-
 
   There is currently no blood test, brain scan or single test that can diagnose ADHD. For adults, the person to see for a diagnosis is a psychiatrist, because a psychiatrist can both diagnose and prescribe and monitor medication if needed. Clinical psychologists and counsellors take part in assessment, therapy and skills coaching for managing ADHD.
 
+  ![A doctor talking with a patient during an appointment](/img/blog/photos/ai-cung-co-mot-chut-adhd.jpg)
+
   An assessment usually has three parts: talking about your current difficulties, going back over how you grew up from childhood, and completing a few scales such as the ASRS, developed by the WHO with Ronald Kessler's team in 2005. And that scale is only for screening. For adults, the hardest part is the questions about childhood, because few people remember clearly what they were like in third grade. At the same time, the doctor has to rule out other causes, because anxiety, depression, lack of sleep, trauma or substance use can all make a person struggle to concentrate, forget things or procrastinate. Sometimes they also occur alongside ADHD.
 
   In Hanoi, adults can be seen and assessed for ADHD at the Integrated Mental Health Care Centre of Vinmec Times City Hospital, or at the on-demand clinic of Hanoi Medical University Hospital. The Psychiatry Department of the Vietnam National Children's Hospital specialises in children and adolescents but may also see adults for assessment of ADHD and developmental disorders, so call ahead to ask.
@@ -56,6 +58,8 @@ Thật ra ai cũng sẽ thấy một vài dấu hiệu đấy ở mình, vì cá
 Vậy ranh giới nằm ở đâu? Theo tiêu chuẩn ICD-11 của WHO, một người chỉ được chẩn đoán ADHD khi có đủ cả bốn điều: các biểu hiện đã xuất hiện từ trước 12 tuổi, kéo dài ít nhất 6 tháng, xảy ra ở nhiều môi trường như ở nhà, ở trường, ở chỗ làm, và ảnh hưởng rõ rệt tới học tập, công việc hay các mối quan hệ (suy giảm chức năng). Điều thứ tư mới là "ngưỡng huyết áp" của ADHD, chẳng hạn trễ hạn tới mức bị kỷ luật, hay tháng nào cũng quên đóng tiền điện. Cũng có người đi làm rồi mới biết mình có ADHD, vì suốt những năm đi học đã có thời khoá biểu, bố mẹ và thầy cô âm thầm bù đắp giúp. Dấu hiệu thật ra đã có từ nhỏ, chỉ là bị che đi.
 
 Hiện chưa có xét nghiệm máu, chụp não hay bài test nào chẩn đoán được ADHD. Với người lớn, người nên tìm đến để chẩn đoán là bác sĩ tâm thần, vì bác sĩ vừa chẩn đoán được, vừa kê đơn và theo dõi thuốc được nếu cần. Nhà tâm lý lâm sàng hay nhà tham vấn thì cùng tham gia đánh giá, trị liệu, và huấn luyện kỹ năng quản lý ADHD.
+
+![Bác sĩ trò chuyện với người bệnh trong buổi khám](/img/blog/photos/ai-cung-co-mot-chut-adhd.jpg)
 
 Một buổi đánh giá thường có ba phần: hỏi chuyện về những khó khăn hiện tại, hỏi lại quá trình lớn lên từ nhỏ, và làm thêm vài thang đo như bảng ASRS do WHO cùng nhóm của Ronald Kessler xây dựng năm 2005. Mà bảng này cũng chỉ dùng để sàng lọc thôi. Với người lớn thì khó nhất lại là phần hỏi chuyện hồi nhỏ, vì ít ai nhớ rõ hồi lớp ba mình thế nào. Song song đó, bác sĩ phải loại trừ những nguyên nhân khác, vì lo âu, trầm cảm, thiếu ngủ, sang chấn hay dùng chất kích thích đều có thể khiến một người khó tập trung, hay quên, hay trì hoãn. Đôi khi chúng còn đi kèm với ADHD.
 
