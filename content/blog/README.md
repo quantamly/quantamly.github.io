@@ -68,6 +68,22 @@ Readers can leave a comment (name + text, no login) under every post. The commen
 
 **Setup:** the server is the Vercel project `quantamly-comments` (Neon database `quantamly-comments-db`, Singapore). It is served at `https://comments.quantamly.com` through a GoDaddy CNAME `comments` → `7e57e230650a6383.vercel-dns-017.com`; `quantamly-comments.vercel.app` also still works.
 
+## Weekly email (MailerLite)
+
+A sign-up box sits under every post, before the comments. It stays switched off, along with the privacy page (`/blog/quyen-rieng-tu/`), until `SIGNUP_ACTION` in `build_blog.py` holds the MailerLite form's address.
+
+**One-time setup:**
+1. Create a MailerLite account. In its settings, add and verify the domain `quantamly.com` with the DNS records MailerLite shows (added at GoDaddy). The domain has no mailbox, so set the reply-to address to one you read.
+2. Create an **embedded form** that asks for the email only, and turn on **double opt-in** for it.
+3. From the form's HTML code, copy the `action="https://assets.mailerlite.com/jsonp/…/subscribe"` address into `SIGNUP_ACTION`, rebuild and push.
+4. Sign up with your own address, confirm it, and check that you appear in the MailerLite list.
+
+**Every week:** duplicate last week’s MailerLite campaign, update it and send. Letter drafts live in `newsletter/`, which stays out of this public repo. The free plan (as of December 2026) allows 250 subscribers and 2,500 emails a month.
+
+**Sign-up page for sharing by hand (Zalo, Facebook):** `/blog/dang-ky/`. Keep its wording neutral: it must never suggest that a reader is a client.
+
+**Preview the box locally:** `python3 build_blog.py --signup=http://localhost:8000/x` (don't commit this output).
+
 ## Build
 
 ```bash

@@ -29,6 +29,13 @@ DRAFTS = "--drafts" in sys.argv
 COMMENTS_SERVER = "https://comments.quantamly.com"
 for _a in sys.argv:                      # local preview of the form: --comments=https://…
     if _a.startswith("--comments="): COMMENTS_SERVER = _a.split("=", 1)[1]
+# Weekly email sign-up (MailerLite, see content/blog/README.md): the form's action URL, e.g.
+# https://assets.mailerlite.com/jsonp/<account>/forms/<form>/subscribe. Empty = sign-up box and privacy page off.
+SIGNUP_ACTION = "https://assets.mailerlite.com/jsonp/2894178/forms/208250176042698055/subscribe"
+for _a in sys.argv:                      # local preview of the box: --signup=http://…
+    if _a.startswith("--signup="): SIGNUP_ACTION = _a.split("=", 1)[1]
+PRIVACY_URL = "/blog/quyen-rieng-tu/"
+SIGNUP_URL = "/blog/dang-ky/"
 
 # ----------------------------------------------------------------- taxonomy
 # Order = display order. Promote a tag to a category by adding it here and
@@ -291,6 +298,8 @@ def nav_html(p, active):
     lines.append("    </nav>")
     return "\n".join(lines)
 
+PRIVACY_LINK = f'\n    <a href="{PRIVACY_URL}" data-vi="Quyền riêng tư" data-en="Privacy">Quyền riêng tư</a>' if SIGNUP_ACTION else ""
+
 def page(title, desc, path, body, og_type="website", extra_head="", og_image=None, noindex=False):
     url = SITE + path
     img = og_image or f"{SITE}/og-cover.jpg"
@@ -346,7 +355,7 @@ def page(title, desc, path, body, og_type="website", extra_head="", og_image=Non
     <span data-vi="ThS. Vũ Anh Quân" data-en="Quan Anh Vu, MSW">ThS. Vũ Anh Quân</span>
   </div>
   <div class="fsoc">
-    <a href="/blog/feed.xml">RSS</a>
+    <a href="/blog/feed.xml">RSS</a>{PRIVACY_LINK}
     <a href="https://www.linkedin.com/in/quandennisvu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     <a href="https://www.facebook.com/quantamly92/" target="_blank" rel="noopener noreferrer">Facebook</a>
   </div>
@@ -561,6 +570,103 @@ def build_tag(key, posts):
 
 WALINE = "https://unpkg.com/@waline/client@v3/dist/"
 
+def signup_form():
+    """The email form itself, shared by the box under each post and the sign-up page."""
+    note_vi = f'Khi bấm Đăng ký, bạn đồng ý nhận email về bài viết mới, tối đa một email mỗi tuần, và có thể huỷ bất cứ lúc nào. <a href="{PRIVACY_URL}">Quyền riêng tư</a>'
+    note_en = f'By signing up, you agree to receive emails about new articles, at most one a week, and can unsubscribe at any time. <a href="{PRIVACY_URL}">Privacy</a>'
+    return f"""<form class="su-form" action="{esc(SIGNUP_ACTION)}" method="post">
+      <label for="su-email" data-vi="Email của bạn" data-en="Your email">Email của bạn</label>
+      <div class="su-row">
+        <input id="su-email" type="email" name="fields[email]" autocomplete="email" inputmode="email" placeholder="email@example.com" required>
+        <button type="submit" class="btn-cta" data-vi="Đăng ký" data-en="Sign up">Đăng ký</button>
+      </div>
+      <input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
+      <p class="su-note" data-vi="{esc(note_vi)}" data-en="{esc(note_en)}">{note_vi}</p>
+    </form>
+    <p class="su-status" role="status"></p>"""
+
+def signup_html():
+    """Weekly email sign-up under a post. Sends the address only, never which article it came from (health topics)."""
+    if not SIGNUP_ACTION:
+        return ""
+    return f"""<section class="signup post-col" id="nhan-bai-moi" aria-labelledby="su-h">
+  <div class="su-box">
+    <h2 id="su-h" class="su-title" data-vi="Nhận bài viết mới mỗi tuần" data-en="Get new articles each week">Nhận bài viết mới mỗi tuần</h2>
+    {bi('p', 'Để lại email, bạn sẽ nhận được thư khi có bài mới.', 'Leave your email and you’ll hear when there’s something new to read.', 'su-lead')}
+    {signup_form()}
+  </div>
+</section>
+"""
+
+def build_signup_page():
+    """Stand-alone sign-up page, for links shared by hand. Must never suggest that the reader is a client."""
+    if not SIGNUP_ACTION:
+        return
+    items = [("Vài gợi ý ngắn, kèm lý do, để bạn thử ngay trong tuần.", "A few short suggestions to try that week, and the reasons behind them."),
+             ("Bài viết mới trên trang, kèm đôi dòng Quân ghi thêm.", "New articles from the site, with a short note from Quân on each."),
+             ("Một bài tập nhỏ, chỉ cần mười phút với giấy bút.", "One small exercise: ten minutes, pen and paper.")]
+    lis = "\n".join("      " + bi("li", vi, en) for vi, en in items)
+    desc = "Mỗi tuần một lá thư ngắn của ThS. Vũ Anh Quân về tâm lý trong đời sống hằng ngày. Miễn phí, huỷ lúc nào cũng được."
+    body = f"""<section class="su-page">
+  <div class="post-col">
+    <img class="su-photo" src="/img/author.jpg" width="112" height="112" alt="ThS. Vũ Anh Quân">
+    {bi('p', 'Thư của ThS. Vũ Anh Quân', 'A letter from Quan Anh Vu, MSW', 'su-from')}
+    {bi('h1', 'Kể chuyện mỗi tuần', 'A story every week', 'post-title')}
+    {bi('p', 'Mỗi tuần một lá thư ngắn về tâm lý trong đời sống hằng ngày: chuyện đi làm, chuyện gia đình, chuyện khó tập trung.', 'One short letter a week about the psychology of everyday life: work, family, trouble focusing. Letters are in Vietnamese.', 'post-dek')}
+    <div class="su-box">
+    {signup_form()}
+    </div>
+    {bi('h2', 'Trong mỗi thư', 'In each letter', 'su-title')}
+    <ul class="su-list">
+{lis}
+    </ul>
+    {bi('p', 'Thư để chia sẻ kiến thức, không thay cho việc thăm khám hay điều trị.', 'The letters share knowledge and do not replace medical or psychological care.', 'su-note')}
+  </div>
+</section>"""
+    write(OUT / "dang-ky" / "index.html",
+          page("Kể chuyện mỗi tuần · ThS. Vũ Anh Quân", desc, SIGNUP_URL, body))
+
+def build_privacy():
+    if not SIGNUP_ACTION:
+        return
+    mail = '<a href="mailto:quan.dennis.vu@gmail.com">quan.dennis.vu@gmail.com</a>'
+    vi = f"""<h2>Email nhận bài viết mới</h2>
+<p>Khi bạn đăng ký, trang web chỉ thu thập địa chỉ email, để gửi cho bạn thông báo về bài viết mới, tối đa một email mỗi tuần. Bạn chỉ có tên trong danh sách sau khi bấm xác nhận trong email đầu tiên. Trang web không gửi kèm thông tin bạn đăng ký từ bài viết nào.</p>
+<p>Danh sách được lưu tại MailerLite, dịch vụ gửi email có máy chủ đặt ngoài Việt Nam. MailerLite cũng ghi lại thời điểm và địa chỉ IP khi bạn đăng ký, để làm bằng chứng cho sự đồng ý. Danh sách này không được bán hay chia sẻ cho bên nào khác, và không liên quan đến hồ sơ tham vấn.</p>
+<p>Khi bạn mở thư, MailerLite ghi lại thư nào được mở và vào lúc nào, qua một ảnh ẩn trong thư. Thông tin này giúp ThS. Vũ Anh Quân biết thư nào được quan tâm. Nếu không muốn, bạn có thể tắt tự động tải ảnh trong ứng dụng email.</p>
+<p>Email của bạn được giữ đến khi bạn huỷ đăng ký hoặc yêu cầu xoá. Email nào cũng có link huỷ đăng ký ở cuối thư.</p>
+<h2>Bình luận</h2>
+<p>Tên và nội dung bình luận bạn gửi được lưu trên máy chủ bình luận của trang web, và hiển thị công khai sau khi được duyệt. Bạn có thể dùng biệt danh.</p>
+<h2>Thống kê truy cập</h2>
+<p>Google Analytics chỉ chạy khi bạn bấm “Đồng ý” ở thông báo cookie. Nếu bạn từ chối, trang web không tải công cụ này.</p>
+<h2>Quyền của bạn</h2>
+<p>Bạn có thể yêu cầu xem, sửa hoặc xoá dữ liệu của mình, hoặc rút lại sự đồng ý bất cứ lúc nào, bằng cách viết cho ThS. Vũ Anh Quân tại {mail}.</p>"""
+    en = f"""<h2>New-article emails</h2>
+<p>When you sign up, this site collects only your email address, to let you know about new articles, at most once a week. You join the list only after you click the confirmation link in the first email. The site does not pass on which article you signed up from.</p>
+<p>The list is stored with MailerLite, an email service whose servers are outside Vietnam. MailerLite also records the time and IP address of your sign-up as proof of consent. The list is never sold or shared with anyone else, and it is separate from counseling records.</p>
+<p>When you open an email, MailerLite records which email was opened and when, using a hidden image. This helps Quan Anh Vu see which emails readers find useful. If you prefer not to be counted, turn off automatic image loading in your email app.</p>
+<p>Your address is kept until you unsubscribe or ask for it to be deleted. Every email has an unsubscribe link at the bottom.</p>
+<h2>Comments</h2>
+<p>The name and text of any comment you send are stored on this site’s comment server and shown publicly once approved. You are welcome to use a nickname.</p>
+<h2>Visitor statistics</h2>
+<p>Google Analytics runs only if you choose “Accept” in the cookie notice. If you decline, it is not loaded.</p>
+<h2>Your rights</h2>
+<p>You can ask to see, correct or delete your data, or withdraw your consent at any time, by writing to Quan Anh Vu at {mail}.</p>"""
+    body = f"""<article class="post" style="--cat:var(--green-mid)">
+  <header class="post-head"><div class="post-col">
+    <h1 class="post-title" data-vi="Quyền riêng tư" data-en="Privacy">Quyền riêng tư</h1>
+    {bi('p', 'Trang web lưu thông tin gì của bạn, để làm gì, và bạn xoá đi bằng cách nào.', 'What this site keeps about you, why, and how to have it deleted.', 'post-dek')}
+  </div></header>
+  <div class="post-col prose only-vi" lang="vi">
+{vi}
+  </div>
+  <div class="post-col prose only-en" lang="en">
+{en}
+  </div>
+</article>"""
+    write(OUT / "quyen-rieng-tu" / "index.html",
+          page("Quyền riêng tư · ThS. Vũ Anh Quân", "Trang web lưu thông tin gì của bạn, để làm gì, và bạn xoá đi bằng cách nào.", PRIVACY_URL, body))
+
 def comments_html(p):
     """Comment box under a post: name + comment only, no login. Loads Waline only when scrolled near."""
     if not COMMENTS_SERVER:
@@ -645,7 +751,7 @@ def build_post(p, posts):
     {bi('p', 'Bài viết mang tính giáo dục, không thay thế cho chẩn đoán hay điều trị chuyên môn. Nếu bạn hoặc người thân đang gặp nguy hiểm, hãy liên hệ ngay cơ sở y tế gần nhất.', 'This article is for education and does not replace professional diagnosis or treatment. If you or someone close to you is in danger, contact your nearest medical facility right away.', 'disclaimer')}
   </div>
 </article>
-{comments_html(p)}
+{signup_html()}{comments_html(p)}
 {rel_html}
 {CTA}"""
     write(OUT / p["cat"] / p["slug"] / "index.html",
@@ -733,6 +839,8 @@ def main():
     for t in TAGS: build_tag(t, posts)
     for p in posts:
         if not p["external"]: build_post(p, posts)
+    build_privacy()
+    build_signup_page()
     build_feed(posts)
     build_sitemap(posts)
     sync_root_pages(posts)

@@ -694,3 +694,26 @@ a:hover .ttl{color:var(--cat)}
 /* ===== bilingual article bodies: app.js sets <html lang> */
 html[lang="en"] .only-vi{display:none}
 html:not([lang="en"]) .only-en{display:none}
+/* ===== weekly email sign-up under a post */
+.signup{padding-bottom:72px;scroll-margin-top:90px}
+.su-box{background:var(--paper-alt);border-radius:var(--r);padding:32px}
+.su-title{font:600 24px/1.25 Platypi,Georgia,serif;color:var(--green);margin:0 0 8px}
+.su-lead{font:400 16px/1.6 Inter,sans-serif;color:var(--body);margin:0 0 20px}
+.su-form label{display:block;font:600 14px/1.4 Inter,sans-serif;color:var(--ink);margin:0 0 8px}
+.su-row{display:flex;gap:10px}
+.su-row input{flex:1;min-width:0;font:400 16px/1.2 Inter,sans-serif;color:var(--ink);background:#fff;border:1px solid var(--muted);border-radius:var(--r);padding:13px 14px}
+.su-row input:focus-visible,.su-row button:focus-visible{outline:2px solid var(--green-mid);outline-offset:2px}
+.su-row button{border:0;cursor:pointer}
+.su-row button:disabled{opacity:.6;cursor:default}
+.su-note{font:400 13px/1.6 Inter,sans-serif;color:var(--muted);margin:12px 0 0}
+.su-note a{color:var(--green-mid);text-decoration:underline}
+.su-status{font:500 15px/1.6 Inter,sans-serif;color:var(--green);margin:0}
+.su-status:not(:empty){margin-top:14px}
+.su-status.err{color:#8B3A2A}
+.su-page{padding:64px 0 88px}
+.su-photo{display:block;width:112px;height:112px;border-radius:50%;margin:0 0 20px}
+.su-from{font:600 14px/1.4 Inter,sans-serif;color:var(--green-mid);margin:0 0 10px}
+.su-page .su-box{margin:0 0 44px}
+.su-list{margin:0 0 28px;padding-left:20px;font:400 17px/1.65 Inter,sans-serif;color:var(--body)}
+.su-list li{margin:0 0 10px}
+@media(max-width:560px){.su-page{padding:40px 0 64px}.su-box{padding:24px 20px}.su-row{flex-direction:column}}

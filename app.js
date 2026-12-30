@@ -92,3 +92,31 @@
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   });
+
+  // ---------- Weekly email sign-up (MailerLite) ----------
+  document.querySelectorAll('.su-form').forEach(form=>{
+    const status = form.parentElement.querySelector('.su-status');
+    const btn = form.querySelector('button');
+    function say(vi, en, err){
+      status.dataset.vi = vi; status.dataset.en = en;
+      status.textContent = document.documentElement.lang === 'en' ? en : vi;
+      status.classList.toggle('err', !!err);
+    }
+    form.addEventListener('submit', async e=>{
+      e.preventDefault();
+      btn.disabled = true;
+      say('Đang gửi…', 'Sending…');
+      try{
+        const r = await fetch(form.action, { method:'POST', body:new FormData(form) });
+        const d = await r.json();
+        if(!r.ok || !d.success) throw new Error('signup failed');
+        form.hidden = true;
+        say('Còn một bước nữa: bạn mở hộp thư, tìm thư tiếng Anh có tiêu đề “Confirmation email” và bấm nút “Confirm your email”. Nếu chưa thấy thư, bạn xem thử mục Spam.',
+            'One more step: open the message titled “Confirmation email” in your inbox and click “Confirm your email”. If you don’t see it, check your spam folder.');
+      }catch(err){
+        say('Chưa đăng ký được. Bạn kiểm tra lại email rồi thử lần nữa nhé.',
+            'That didn’t go through. Please check your email address and try again.', true);
+      }
+      btn.disabled = false;
+    });
+  });
